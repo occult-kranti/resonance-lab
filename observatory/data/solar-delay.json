@@ -1,0 +1,822 @@
+{
+  "outcome": "Daily maximum Kp >= 5",
+  "lagDefinition": "outcome UTC day minus exposure UTC day",
+  "exposures": [
+    {
+      "name": "Solar halo CME",
+      "start": "1996-01-11",
+      "end": "2026-08-31",
+      "catalogDays": 11191,
+      "exposed": 927,
+      "unavailable": 23489,
+      "completeStormWindows": 11191,
+      "lags": [
+        {
+          "lag": -4,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 112,
+          "targetRate": 0.12321232123212321,
+          "controlRate": 0.133021635496883,
+          "effect": -0.009809314264759804,
+          "p": 0.2627,
+          "ci": [
+            -0.02731819278511764,
+            0.00702272060323003
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 115,
+            "targetRate": 0.125,
+            "controlRate": 0.11630434782608695,
+            "effect": 0.008695652173913047
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 59,
+            "targetRate": 0.15945945945945947,
+            "controlRate": 0.16587837837837838,
+            "effect": -0.006418918918918914
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 53,
+            "targetRate": 0.09833024118738404,
+            "controlRate": 0.11046691403834259,
+            "effect": -0.012136672850958562
+          },
+          "holm": 1.0,
+          "bh": 0.35640000000000005
+        },
+        {
+          "lag": -3,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 123,
+          "targetRate": 0.1353135313531353,
+          "controlRate": 0.12610011001100108,
+          "effect": 0.009213421342134216,
+          "p": 0.5261,
+          "ci": [
+            -0.017236926981503132,
+            0.03935483204578143
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 126,
+            "targetRate": 0.13695652173913042,
+            "controlRate": 0.12848731884057973,
+            "effect": 0.008469202898550734
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 64,
+            "targetRate": 0.17297297297297298,
+            "controlRate": 0.15101351351351353,
+            "effect": 0.021959459459459464
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 59,
+            "targetRate": 0.10946196660482375,
+            "controlRate": 0.10899814471243041,
+            "effect": 0.0004638218923933259
+          },
+          "holm": 1.0,
+          "bh": 0.5261
+        },
+        {
+          "lag": -2,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 137,
+          "targetRate": 0.15071507150715072,
+          "controlRate": 0.1083149981664833,
+          "effect": 0.04240007334066741,
+          "p": 0.0078,
+          "ci": [
+            0.016375518347604354,
+            0.06928207155257936
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 138,
+            "targetRate": 0.15,
+            "controlRate": 0.11906702898550724,
+            "effect": 0.030932971014492765
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 73,
+            "targetRate": 0.1972972972972973,
+            "controlRate": 0.1243243243243243,
+            "effect": 0.07297297297297299
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 64,
+            "targetRate": 0.11873840445269017,
+            "controlRate": 0.09732529375386517,
+            "effect": 0.021413110698824993
+          },
+          "holm": 0.078,
+          "bh": 0.0156
+        },
+        {
+          "lag": -1,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 112,
+          "targetRate": 0.12321232123212321,
+          "controlRate": 0.10813164649798312,
+          "effect": 0.015080674734140083,
+          "p": 0.3168,
+          "ci": [
+            -0.013440469036172154,
+            0.04330184554076959
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 113,
+            "targetRate": 0.12282608695652174,
+            "controlRate": 0.12196557971014493,
+            "effect": 0.0008605072463768186
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 63,
+            "targetRate": 0.17027027027027028,
+            "controlRate": 0.1347972972972973,
+            "effect": 0.03547297297297298
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 49,
+            "targetRate": 0.09090909090909091,
+            "controlRate": 0.08982683982683982,
+            "effect": 0.0010822510822510879
+          },
+          "holm": 1.0,
+          "bh": 0.35640000000000005
+        },
+        {
+          "lag": 0,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 120,
+          "targetRate": 0.132013201320132,
+          "controlRate": 0.11482398239823982,
+          "effect": 0.017189218921892194,
+          "p": 0.2924,
+          "ci": [
+            -0.01215133172030401,
+            0.049597851371142324
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 122,
+            "targetRate": 0.13260869565217392,
+            "controlRate": 0.1282608695652174,
+            "effect": 0.004347826086956529
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 70,
+            "targetRate": 0.1891891891891892,
+            "controlRate": 0.14020270270270271,
+            "effect": 0.04898648648648649
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 50,
+            "targetRate": 0.09276437847866419,
+            "controlRate": 0.09740259740259741,
+            "effect": -0.004638218923933203
+          },
+          "holm": 1.0,
+          "bh": 0.35640000000000005
+        },
+        {
+          "lag": 1,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 143,
+          "targetRate": 0.1573157315731573,
+          "controlRate": 0.10038503850385039,
+          "effect": 0.05693069306930693,
+          "p": 0.0003,
+          "ci": [
+            0.03171320960013184,
+            0.08297477413102675
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 144,
+            "targetRate": 0.1565217391304348,
+            "controlRate": 0.11743659420289854,
+            "effect": 0.039085144927536244
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 84,
+            "targetRate": 0.22702702702702704,
+            "controlRate": 0.12533783783783783,
+            "effect": 0.10168918918918919
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 59,
+            "targetRate": 0.10946196660482375,
+            "controlRate": 0.08325602968460111,
+            "effect": 0.02620593692022264
+          },
+          "holm": 0.0036,
+          "bh": 0.0007714285714285713
+        },
+        {
+          "lag": 2,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 195,
+          "targetRate": 0.2145214521452145,
+          "controlRate": 0.10533553355335533,
+          "effect": 0.10918591859185918,
+          "p": 0.0001,
+          "ci": [
+            0.07449062825613338,
+            0.14779917960388217
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 195,
+            "targetRate": 0.21195652173913043,
+            "controlRate": 0.10407608695652174,
+            "effect": 0.10788043478260871
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 112,
+            "targetRate": 0.3027027027027027,
+            "controlRate": 0.1253378378378378,
+            "effect": 0.17736486486486486
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 83,
+            "targetRate": 0.15398886827458255,
+            "controlRate": 0.09160482374768089,
+            "effect": 0.06238404452690168
+          },
+          "holm": 0.0018000000000000002,
+          "bh": 0.00030000000000000003
+        },
+        {
+          "lag": 3,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 207,
+          "targetRate": 0.22772277227722773,
+          "controlRate": 0.09850568390172351,
+          "effect": 0.12921708837550422,
+          "p": 0.0001,
+          "ci": [
+            0.09635006877933507,
+            0.163260713042926
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 207,
+            "targetRate": 0.225,
+            "controlRate": 0.09868659420289853,
+            "effect": 0.12631340579710146
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 110,
+            "targetRate": 0.2972972972972973,
+            "controlRate": 0.12398648648648648,
+            "effect": 0.17331081081081082
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 97,
+            "targetRate": 0.17996289424860853,
+            "controlRate": 0.08101422387136673,
+            "effect": 0.09894867037724181
+          },
+          "holm": 0.0018000000000000002,
+          "bh": 0.00030000000000000003
+        },
+        {
+          "lag": 4,
+          "eligible": 909,
+          "pairs": 2666,
+          "years": 31,
+          "targetHits": 172,
+          "targetRate": 0.18921892189218922,
+          "controlRate": 0.10286028602860287,
+          "effect": 0.08635863586358637,
+          "p": 0.0001,
+          "ci": [
+            0.05421018106817141,
+            0.12524476854292105
+          ],
+          "nonweekly": {
+            "eligible": 920,
+            "pairs": 2649,
+            "years": 31,
+            "targetHits": 178,
+            "targetRate": 0.1934782608695652,
+            "controlRate": 0.10208333333333332,
+            "effect": 0.09139492753623189
+          },
+          "through2010": {
+            "eligible": 370,
+            "pairs": 1130,
+            "years": 15,
+            "targetHits": 97,
+            "targetRate": 0.26216216216216215,
+            "controlRate": 0.12364864864864865,
+            "effect": 0.13851351351351351
+          },
+          "from2011": {
+            "eligible": 539,
+            "pairs": 1536,
+            "years": 16,
+            "targetHits": 75,
+            "targetRate": 0.1391465677179963,
+            "controlRate": 0.08858998144712431,
+            "effect": 0.05055658627087199
+          },
+          "holm": 0.0018000000000000002,
+          "bh": 0.00030000000000000003
+        }
+      ]
+    },
+    {
+      "name": "ICME onset",
+      "start": "1996-05-27",
+      "end": "2026-07-04",
+      "catalogDays": 10996,
+      "exposed": 637,
+      "unavailable": 23684,
+      "completeStormWindows": 10996,
+      "lags": [
+        {
+          "lag": -4,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 87,
+          "targetRate": 0.13722397476340695,
+          "controlRate": 0.12197686645636172,
+          "effect": 0.01524710830704522,
+          "p": 0.3056,
+          "ci": [
+            -0.012126008533868296,
+            0.041437293296765314
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 87,
+            "targetRate": 0.13722397476340695,
+            "controlRate": 0.14629337539432177,
+            "effect": -0.009069400630914819
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 60,
+            "targetRate": 0.18181818181818182,
+            "controlRate": 0.1472222222222222,
+            "effect": 0.0345959595959596
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 27,
+            "targetRate": 0.08881578947368421,
+            "controlRate": 0.09457236842105263,
+            "effect": -0.0057565789473684155
+          },
+          "holm": 1.0,
+          "bh": 0.35640000000000005
+        },
+        {
+          "lag": -3,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 80,
+          "targetRate": 0.12618296529968454,
+          "controlRate": 0.11895373291272343,
+          "effect": 0.007229232386961097,
+          "p": 0.5122,
+          "ci": [
+            -0.013935922925137522,
+            0.028438851183110084
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 80,
+            "targetRate": 0.12618296529968454,
+            "controlRate": 0.12769453207150366,
+            "effect": -0.0015115667718191288
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 50,
+            "targetRate": 0.15151515151515152,
+            "controlRate": 0.14558080808080806,
+            "effect": 0.005934343434343441
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 30,
+            "targetRate": 0.09868421052631579,
+            "controlRate": 0.09004934210526316,
+            "effect": 0.008634868421052638
+          },
+          "holm": 1.0,
+          "bh": 0.5261
+        },
+        {
+          "lag": -2,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 92,
+          "targetRate": 0.14511041009463724,
+          "controlRate": 0.11763932702418506,
+          "effect": 0.027471083070452162,
+          "p": 0.0551,
+          "ci": [
+            0.0015121554635128226,
+            0.052833924432840795
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 92,
+            "targetRate": 0.14511041009463724,
+            "controlRate": 0.12460567823343849,
+            "effect": 0.020504731861198746
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 61,
+            "targetRate": 0.18484848484848485,
+            "controlRate": 0.14078282828282826,
+            "effect": 0.04406565656565657
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 31,
+            "targetRate": 0.10197368421052631,
+            "controlRate": 0.09251644736842106,
+            "effect": 0.009457236842105268
+          },
+          "holm": 0.4959,
+          "bh": 0.09918
+        },
+        {
+          "lag": -1,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 125,
+          "targetRate": 0.1971608832807571,
+          "controlRate": 0.11297318611987382,
+          "effect": 0.0841876971608833,
+          "p": 0.0001,
+          "ci": [
+            0.06174585137085138,
+            0.10612189309747769
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 125,
+            "targetRate": 0.1971608832807571,
+            "controlRate": 0.11100157728706625,
+            "effect": 0.08615930599369086
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 71,
+            "targetRate": 0.21515151515151515,
+            "controlRate": 0.13888888888888887,
+            "effect": 0.07626262626262627
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 54,
+            "targetRate": 0.17763157894736842,
+            "controlRate": 0.08484100877192982,
+            "effect": 0.09279057017543861
+          },
+          "holm": 0.0018000000000000002,
+          "bh": 0.00030000000000000003
+        },
+        {
+          "lag": 0,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 269,
+          "targetRate": 0.4242902208201893,
+          "controlRate": 0.09299421661409042,
+          "effect": 0.3312960042060989,
+          "p": 0.0001,
+          "ci": [
+            0.2813796261009485,
+            0.37667531497705464
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 269,
+            "targetRate": 0.4242902208201893,
+            "controlRate": 0.09029968454258674,
+            "effect": 0.33399053627760256
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 155,
+            "targetRate": 0.4696969696969697,
+            "controlRate": 0.10441919191919191,
+            "effect": 0.3652777777777778
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 114,
+            "targetRate": 0.375,
+            "controlRate": 0.0805921052631579,
+            "effect": 0.2944078947368421
+          },
+          "holm": 0.0018000000000000002,
+          "bh": 0.00030000000000000003
+        },
+        {
+          "lag": 1,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 201,
+          "targetRate": 0.31703470031545744,
+          "controlRate": 0.09818611987381703,
+          "effect": 0.21884858044164038,
+          "p": 0.0001,
+          "ci": [
+            0.18642856683142825,
+            0.24717296440462197
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 201,
+            "targetRate": 0.31703470031545744,
+            "controlRate": 0.10442954784437433,
+            "effect": 0.2126051524710831
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 120,
+            "targetRate": 0.36363636363636365,
+            "controlRate": 0.11666666666666667,
+            "effect": 0.24696969696969698
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 81,
+            "targetRate": 0.26644736842105265,
+            "controlRate": 0.078125,
+            "effect": 0.18832236842105263
+          },
+          "holm": 0.0018000000000000002,
+          "bh": 0.00030000000000000003
+        },
+        {
+          "lag": 2,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 114,
+          "targetRate": 0.17981072555205047,
+          "controlRate": 0.11829652996845423,
+          "effect": 0.06151419558359623,
+          "p": 0.0011,
+          "ci": [
+            0.032732927924647395,
+            0.09303328744495264
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 114,
+            "targetRate": 0.17981072555205047,
+            "controlRate": 0.11941377497371188,
+            "effect": 0.0603969505783386
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 72,
+            "targetRate": 0.21818181818181817,
+            "controlRate": 0.13712121212121212,
+            "effect": 0.08106060606060607
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 42,
+            "targetRate": 0.13815789473684212,
+            "controlRate": 0.09786184210526315,
+            "effect": 0.040296052631578955
+          },
+          "holm": 0.012100000000000001,
+          "bh": 0.002475
+        },
+        {
+          "lag": 3,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 89,
+          "targetRate": 0.14037854889589904,
+          "controlRate": 0.11993953732912722,
+          "effect": 0.020439011566771824,
+          "p": 0.2758,
+          "ci": [
+            -0.012378609362317116,
+            0.05855408584556794
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 89,
+            "targetRate": 0.14037854889589904,
+            "controlRate": 0.11816508937960041,
+            "effect": 0.022213459516298637
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 55,
+            "targetRate": 0.16666666666666666,
+            "controlRate": 0.14507575757575758,
+            "effect": 0.0215909090909091
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 34,
+            "targetRate": 0.1118421052631579,
+            "controlRate": 0.09265350877192982,
+            "effect": 0.019188596491228078
+          },
+          "holm": 1.0,
+          "bh": 0.35640000000000005
+        },
+        {
+          "lag": 4,
+          "eligible": 634,
+          "pairs": 2193,
+          "years": 31,
+          "targetHits": 66,
+          "targetRate": 0.10410094637223975,
+          "controlRate": 0.12263406940063092,
+          "effect": -0.018533123028391163,
+          "p": 0.1546,
+          "ci": [
+            -0.043626196616212067,
+            0.006197266139380602
+          ],
+          "nonweekly": {
+            "eligible": 634,
+            "pairs": 2166,
+            "years": 31,
+            "targetHits": 66,
+            "targetRate": 0.10410094637223975,
+            "controlRate": 0.14182439537329125,
+            "effect": -0.03772344900105152
+          },
+          "through2010": {
+            "eligible": 330,
+            "pairs": 1099,
+            "years": 15,
+            "targetHits": 47,
+            "targetRate": 0.14242424242424243,
+            "controlRate": 0.14482323232323233,
+            "effect": -0.002398989898989893
+          },
+          "from2011": {
+            "eligible": 304,
+            "pairs": 1094,
+            "years": 16,
+            "targetHits": 19,
+            "targetRate": 0.0625,
+            "controlRate": 0.09854714912280702,
+            "effect": -0.036047149122807015
+          },
+          "holm": 1.0,
+          "bh": 0.25298181818181814
+        }
+      ]
+    }
+  ],
+  "draws": 9999,
+  "seed": 7301
+}

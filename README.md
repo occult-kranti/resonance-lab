@@ -9,6 +9,12 @@ breathing-mode resonance.
 **Educational simulator. Physics is idealized and energy-conserving — measured output
 is always less than input. Not a real measurement device.**
 
+## Schumann Resonance Research Observatory
+
+[Open the observatory](https://occult-kranti.github.io/resonance-lab/observatory/) · [Read the study](observatory/docs/findings.md) · [Rebuild and audit](observatory/README.md)
+
+The observatory is a standalone static research application. Its dated station products, calendar controls and measurement gaps are independent of the educational simulator. The connected site and [Study Atlas](https://occult-kranti.github.io/resonance-lab/study-atlas/) are published from `gh-pages`.
+
 ## Features
 
 - **16 pages**: Lab Overview · Operator Console · 3D Chamber & Stage (React Three Fiber) ·

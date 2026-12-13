@@ -1,0 +1,130 @@
+[
+  {
+    "title": "ELF Electromagnetic Waves from Lightning: The Schumann Resonances",
+    "authors": "Price",
+    "year": 2016,
+    "url": "https://doi.org/10.3390/atmos7090116",
+    "note": "Introductory review of lightning excitation, the global cavity and the limits of inferring source strength.",
+    "status": "Abstract reviewed"
+  },
+  {
+    "title": "Schumann resonance data processing programs and four-year measurements from Sierra Nevada ELF station",
+    "authors": "Salinas, Rodríguez-Camacho, Portí et al.",
+    "year": 2022,
+    "url": "https://doi.org/10.1016/j.cageo.2022.105148",
+    "note": "Raw Sierra Nevada sampling, timing drift and processing. Section 2.2 lists gaps that differ from the deposited file inventory.",
+    "status": "Full text, methods inspected"
+  },
+  {
+    "title": "On the Need of a Unified Methodology for Processing Schumann Resonance Measurements",
+    "authors": "Rodríguez‐Camacho, Fornieles, Carrión et al.",
+    "year": 2018,
+    "url": "https://doi.org/10.1029/2018jd029462",
+    "note": "Methods can move a fitted peak. Compare the fitting band, field component and estimator before combining stations.",
+    "status": "Abstract and thesis chapter 3"
+  },
+  {
+    "title": "Four Year Study of the Schumann Resonance Regular Variations Using the Sierra Nevada Station Ground‐Based Magnetometers",
+    "authors": "Rodríguez‐Camacho, Salinas, Carrión et al.",
+    "year": 2022,
+    "url": "https://doi.org/10.1029/2021jd036051",
+    "note": "The four-year study uses three fitted modes, daily and seasonal variation and band-integrated power. The spreadsheet archive extends longer.",
+    "status": "Abstract and thesis chapter 7"
+  },
+  {
+    "title": "Analysis of the Sierra Nevada ELF station recordings: a contribution to the study of the Schumann Resonances",
+    "authors": "Jesús Rodríguez Camacho",
+    "year": 2022,
+    "url": "https://digibug.ugr.es/handle/10481/80703?show=full",
+    "note": "Chapter 6 explains time rounding and quality masks. The introduction flags a technical failure in 2017. The published interpolation routine is excluded here.",
+    "status": "Thesis, selected chapters reviewed"
+  },
+  {
+    "title": "Measurements of atmospheric electricity in the Széchenyi István Geophysical Observatory, Hungary",
+    "authors": "Bór, Sátori, Barta et al.",
+    "year": 2020,
+    "url": "https://doi.org/10.5194/hgss-11-53-2020",
+    "note": "Historical account of Nagycenk. The ball antenna, induction coils and calibration methods clarify why different field components need separate comparisons.",
+    "status": "Full text, instrumentation inspected"
+  },
+  {
+    "title": "Electromagnetic Seasons in Schumann Resonance Records",
+    "authors": "Koloskov, Nickolaenko, Yampolski et al.",
+    "year": 2022,
+    "url": "https://doi.org/10.1029/2022jd036582",
+    "note": "Polar records show seasonal behavior of first-mode peaks. The abstract gives a northern latitude for an Antarctic station. Verify location independently.",
+    "status": "Abstract reviewed"
+  },
+  {
+    "title": "Solar Cycle-Modulated Deformation of the Earth–Ionosphere Cavity",
+    "authors": "Bozóki, Sátori, Williams et al.",
+    "year": 2021,
+    "url": "https://doi.org/10.3389/feart.2021.689127",
+    "note": "Explores solar cycle effects on the polar cavity as an alternative to attributing all regional intensity changes to stronger lightning.",
+    "status": "Abstract and data availability reviewed"
+  },
+  {
+    "title": "Impact of Solar Activity on Schumann Resonance: Model and Experiment",
+    "authors": "Nickolaenko, Hayakawa, Koloskov",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/atmos16060648",
+    "note": "Models conductivity profiles for solar activity levels using an Antarctic record. Treat characteristic heights as model-dependent quantities.",
+    "status": "Abstract reviewed"
+  },
+  {
+    "title": "Schumann Resonance Frequency Increase Following Recurrent Solar Wind Stream Onsets",
+    "authors": "Tacza, Sátori, Neska et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1029/2026ea005271",
+    "note": "The authors study 173 solar wind proxy onsets with epoch composites, bootstrap and calendar controls. Data catalogue checked, no independent event replication here.",
+    "status": "Abstract reviewed"
+  },
+  {
+    "title": "First observations of the transient luminous event effect on ionospheric Schumann resonance, based on the China Seismo-Electromagnetic Satellite",
+    "authors": "Qiu, Wang, Lu et al.",
+    "year": 2024,
+    "url": "https://doi.org/10.5194/acp-24-8519-2024",
+    "note": "Satellite electric fields and luminous events in a case study. Those measurements have different geometry and signal-to-noise limits from ground stations.",
+    "status": "Abstract reviewed"
+  },
+  {
+    "title": "Distinguishing ionospheric models using Schumann resonance spectra",
+    "authors": "Williams, Mushtak, Nickolaenko",
+    "year": 2006,
+    "url": "https://doi.org/10.1029/2005jd006944",
+    "note": "Compares waveguide parameters and what spectral fitting can recover from a modeled cavity.",
+    "status": "Abstract reviewed"
+  },
+  {
+    "title": "Reconstruction of Global Lightning Activity Based on Schumann Resonance Measurements: Model Description and Synthetic Tests",
+    "authors": "Prácser, Bozóki, Sátori et al.",
+    "year": 2019,
+    "url": "https://doi.org/10.1029/2018rs006772",
+    "note": "A multistation inversion evaluated using synthetic data. Source reconstruction requires assumptions beyond a single observed peak.",
+    "status": "Abstract reviewed"
+  },
+  {
+    "title": "Modeling Schumann resonances with schupy",
+    "authors": "Bozóki, Prácser, Sátori et al.",
+    "year": 2019,
+    "url": "https://doi.org/10.1016/j.jastp.2019.105144",
+    "note": "A potential modeling reference for a follow-up test of source distance and field geometry.",
+    "status": "Bibliography only"
+  },
+  {
+    "title": "ELF propagation parameters for uniform models of the Earth–ionosphere waveguide",
+    "authors": "Mushtak, Williams",
+    "year": 2002,
+    "url": "https://doi.org/10.1016/s1364-6826(02)00222-5",
+    "note": "Waveguide propagation reference for complex conductivity models.",
+    "status": "Bibliography only"
+  },
+  {
+    "title": "Monitoring Schumann resonances—I. Methodology",
+    "authors": "Satori, Szendröi, Verö",
+    "year": 1996,
+    "url": "https://doi.org/10.1016/0021-9169(95)00145-x",
+    "note": "Historical methodology cited by the Nagycenk station deposit.",
+    "status": "Bibliography only"
+  }
+]

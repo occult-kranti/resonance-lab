@@ -1,0 +1,2969 @@
+cohort,label,event,days,covered,unavailable,coincident
+replication,1/1,Astro Jupiter retrograde,65,65,0,19
+replication,1/1,Astro Jupiter turns direct,65,65,0,0
+replication,1/1,Astro Jupiter turns retrograde,65,65,0,0
+replication,1/1,Astro Mars retrograde,65,65,0,10
+replication,1/1,Astro Mars turns direct,65,65,0,1
+replication,1/1,Astro Mars turns retrograde,65,65,0,0
+replication,1/1,Astro Mercury retrograde,65,65,0,12
+replication,1/1,Astro Mercury turns direct,65,65,0,0
+replication,1/1,Astro Mercury turns retrograde,65,65,0,0
+replication,1/1,Astro Neptune retrograde,65,65,0,0
+replication,1/1,Astro Neptune turns direct,65,65,0,0
+replication,1/1,Astro Neptune turns retrograde,65,65,0,0
+replication,1/1,Astro Saturn retrograde,65,65,0,20
+replication,1/1,Astro Saturn turns direct,65,65,0,0
+replication,1/1,Astro Saturn turns retrograde,65,65,0,0
+replication,1/1,Astro Sidereal ingress,65,65,0,8
+replication,1/1,Astro Tropical ingress,65,65,0,10
+replication,1/1,Astro Uranus retrograde,65,65,0,15
+replication,1/1,Astro Uranus turns direct,65,65,0,0
+replication,1/1,Astro Uranus turns retrograde,65,65,0,0
+replication,1/1,Astro Venus retrograde,65,65,0,6
+replication,1/1,Astro Venus turns direct,65,65,0,0
+replication,1/1,Astro Venus turns retrograde,65,65,0,0
+replication,1/1,Christmas,65,65,0,0
+replication,1/1,Dongzhi,65,65,0,0
+replication,1/1,Lunar Amavasya,65,65,0,3
+replication,1/1,Lunar Buddha Purnima,65,25,40,0
+replication,1/1,Lunar Chaitra Navaratri,65,25,40,0
+replication,1/1,Lunar Diwali,65,25,40,0
+replication,1/1,Lunar Eid al-Adha,65,65,0,0
+replication,1/1,Lunar Eid al-Fitr,65,65,0,1
+replication,1/1,Lunar Ekadashi,65,65,0,4
+replication,1/1,Lunar Good Friday,65,65,0,0
+replication,1/1,Lunar Guru Purnima,65,25,40,0
+replication,1/1,Lunar Gyalpo Losar,65,16,49,0
+replication,1/1,Lunar Hanukkah,65,65,0,0
+replication,1/1,Lunar Holi,65,25,40,0
+replication,1/1,Lunar Laylat al-Qadr,65,6,59,0
+replication,1/1,Lunar Maha Kumbh Mela,65,1,64,0
+replication,1/1,Lunar Maha Shivaratri,65,25,40,0
+replication,1/1,Lunar Muharram,65,65,0,5
+replication,1/1,Lunar New Year,65,65,0,0
+replication,1/1,Lunar Orthodox Easter,65,65,0,0
+replication,1/1,Lunar Passover,65,65,0,0
+replication,1/1,Lunar Pentecost,65,65,0,0
+replication,1/1,Lunar Purnima,65,65,0,1
+replication,1/1,Lunar Ramadan,65,65,0,5
+replication,1/1,Lunar Rosh Hashanah,65,65,0,0
+replication,1/1,Lunar Sharad Navaratri,65,25,40,0
+replication,1/1,Lunar Vesak,65,65,0,0
+replication,1/1,Lunar Western Easter,65,65,0,0
+replication,1/1,Lunar Yom Kippur,65,65,0,0
+replication,1/1,Makar Sankranti,65,25,40,0
+replication,10/10,Astro Jupiter retrograde,65,65,0,20
+replication,10/10,Astro Jupiter turns direct,65,65,0,0
+replication,10/10,Astro Jupiter turns retrograde,65,65,0,0
+replication,10/10,Astro Mars retrograde,65,65,0,4
+replication,10/10,Astro Mars turns direct,65,65,0,0
+replication,10/10,Astro Mars turns retrograde,65,65,0,0
+replication,10/10,Astro Mercury retrograde,65,65,0,12
+replication,10/10,Astro Mercury turns direct,65,65,0,0
+replication,10/10,Astro Mercury turns retrograde,65,65,0,1
+replication,10/10,Astro Neptune retrograde,65,65,0,28
+replication,10/10,Astro Neptune turns direct,65,65,0,0
+replication,10/10,Astro Neptune turns retrograde,65,65,0,0
+replication,10/10,Astro Saturn retrograde,65,65,0,25
+replication,10/10,Astro Saturn turns direct,65,65,0,0
+replication,10/10,Astro Saturn turns retrograde,65,65,0,0
+replication,10/10,Astro Sidereal ingress,65,65,0,8
+replication,10/10,Astro Tropical ingress,65,65,0,11
+replication,10/10,Astro Uranus retrograde,65,65,0,29
+replication,10/10,Astro Uranus turns direct,65,65,0,1
+replication,10/10,Astro Uranus turns retrograde,65,65,0,0
+replication,10/10,Astro Venus retrograde,65,65,0,2
+replication,10/10,Astro Venus turns direct,65,65,0,0
+replication,10/10,Astro Venus turns retrograde,65,65,0,1
+replication,10/10,Christmas,65,65,0,0
+replication,10/10,Dongzhi,65,65,0,0
+replication,10/10,Lunar Amavasya,65,65,0,1
+replication,10/10,Lunar Buddha Purnima,65,25,40,0
+replication,10/10,Lunar Chaitra Navaratri,65,25,40,0
+replication,10/10,Lunar Diwali,65,25,40,0
+replication,10/10,Lunar Eid al-Adha,65,65,0,0
+replication,10/10,Lunar Eid al-Fitr,65,65,0,0
+replication,10/10,Lunar Ekadashi,65,65,0,5
+replication,10/10,Lunar Good Friday,65,65,0,0
+replication,10/10,Lunar Guru Purnima,65,25,40,0
+replication,10/10,Lunar Gyalpo Losar,65,16,49,0
+replication,10/10,Lunar Hanukkah,65,65,0,0
+replication,10/10,Lunar Holi,65,25,40,0
+replication,10/10,Lunar Laylat al-Qadr,65,6,59,0
+replication,10/10,Lunar Maha Kumbh Mela,65,1,64,0
+replication,10/10,Lunar Maha Shivaratri,65,25,40,0
+replication,10/10,Lunar Muharram,65,65,0,5
+replication,10/10,Lunar New Year,65,65,0,0
+replication,10/10,Lunar Orthodox Easter,65,65,0,0
+replication,10/10,Lunar Passover,65,65,0,0
+replication,10/10,Lunar Pentecost,65,65,0,0
+replication,10/10,Lunar Purnima,65,65,0,2
+replication,10/10,Lunar Ramadan,65,65,0,6
+replication,10/10,Lunar Rosh Hashanah,65,65,0,0
+replication,10/10,Lunar Sharad Navaratri,65,25,40,1
+replication,10/10,Lunar Vesak,65,65,0,0
+replication,10/10,Lunar Western Easter,65,65,0,0
+replication,10/10,Lunar Yom Kippur,65,65,0,1
+replication,10/10,Makar Sankranti,65,25,40,0
+replication,11/11,Astro Jupiter retrograde,65,65,0,20
+replication,11/11,Astro Jupiter turns direct,65,65,0,0
+replication,11/11,Astro Jupiter turns retrograde,65,65,0,1
+replication,11/11,Astro Mars retrograde,65,65,0,6
+replication,11/11,Astro Mars turns direct,65,65,0,0
+replication,11/11,Astro Mars turns retrograde,65,65,0,0
+replication,11/11,Astro Mercury retrograde,65,65,0,12
+replication,11/11,Astro Mercury turns direct,65,65,0,0
+replication,11/11,Astro Mercury turns retrograde,65,65,0,1
+replication,11/11,Astro Neptune retrograde,65,65,0,13
+replication,11/11,Astro Neptune turns direct,65,65,0,1
+replication,11/11,Astro Neptune turns retrograde,65,65,0,0
+replication,11/11,Astro Saturn retrograde,65,65,0,22
+replication,11/11,Astro Saturn turns direct,65,65,0,0
+replication,11/11,Astro Saturn turns retrograde,65,65,0,0
+replication,11/11,Astro Sidereal ingress,65,65,0,4
+replication,11/11,Astro Tropical ingress,65,65,0,8
+replication,11/11,Astro Uranus retrograde,65,65,0,22
+replication,11/11,Astro Uranus turns direct,65,65,0,1
+replication,11/11,Astro Uranus turns retrograde,65,65,0,0
+replication,11/11,Astro Venus retrograde,65,65,0,8
+replication,11/11,Astro Venus turns direct,65,65,0,0
+replication,11/11,Astro Venus turns retrograde,65,65,0,0
+replication,11/11,Christmas,65,65,0,0
+replication,11/11,Dongzhi,65,65,0,0
+replication,11/11,Lunar Amavasya,65,65,0,3
+replication,11/11,Lunar Buddha Purnima,65,25,40,0
+replication,11/11,Lunar Chaitra Navaratri,65,25,40,0
+replication,11/11,Lunar Diwali,65,25,40,1
+replication,11/11,Lunar Eid al-Adha,65,65,0,0
+replication,11/11,Lunar Eid al-Fitr,65,65,0,0
+replication,11/11,Lunar Ekadashi,65,65,0,6
+replication,11/11,Lunar Good Friday,65,65,0,0
+replication,11/11,Lunar Guru Purnima,65,25,40,0
+replication,11/11,Lunar Gyalpo Losar,65,16,49,0
+replication,11/11,Lunar Hanukkah,65,65,0,0
+replication,11/11,Lunar Holi,65,25,40,0
+replication,11/11,Lunar Laylat al-Qadr,65,6,59,0
+replication,11/11,Lunar Maha Kumbh Mela,65,1,64,0
+replication,11/11,Lunar Maha Shivaratri,65,25,40,0
+replication,11/11,Lunar Muharram,65,65,0,6
+replication,11/11,Lunar New Year,65,65,0,0
+replication,11/11,Lunar Orthodox Easter,65,65,0,0
+replication,11/11,Lunar Passover,65,65,0,0
+replication,11/11,Lunar Pentecost,65,65,0,0
+replication,11/11,Lunar Purnima,65,65,0,1
+replication,11/11,Lunar Ramadan,65,65,0,6
+replication,11/11,Lunar Rosh Hashanah,65,65,0,0
+replication,11/11,Lunar Sharad Navaratri,65,25,40,0
+replication,11/11,Lunar Vesak,65,65,0,0
+replication,11/11,Lunar Western Easter,65,65,0,0
+replication,11/11,Lunar Yom Kippur,65,65,0,0
+replication,11/11,Makar Sankranti,65,25,40,0
+replication,12/12,Astro Jupiter retrograde,65,65,0,21
+replication,12/12,Astro Jupiter turns direct,65,65,0,0
+replication,12/12,Astro Jupiter turns retrograde,65,65,0,0
+replication,12/12,Astro Mars retrograde,65,65,0,6
+replication,12/12,Astro Mars turns direct,65,65,0,0
+replication,12/12,Astro Mars turns retrograde,65,65,0,1
+replication,12/12,Astro Mercury retrograde,65,65,0,13
+replication,12/12,Astro Mercury turns direct,65,65,0,1
+replication,12/12,Astro Mercury turns retrograde,65,65,0,1
+replication,12/12,Astro Neptune retrograde,65,65,0,0
+replication,12/12,Astro Neptune turns direct,65,65,0,0
+replication,12/12,Astro Neptune turns retrograde,65,65,0,0
+replication,12/12,Astro Saturn retrograde,65,65,0,20
+replication,12/12,Astro Saturn turns direct,65,65,0,0
+replication,12/12,Astro Saturn turns retrograde,65,65,0,0
+replication,12/12,Astro Sidereal ingress,65,65,0,3
+replication,12/12,Astro Tropical ingress,65,65,0,14
+replication,12/12,Astro Uranus retrograde,65,65,0,16
+replication,12/12,Astro Uranus turns direct,65,65,0,0
+replication,12/12,Astro Uranus turns retrograde,65,65,0,0
+replication,12/12,Astro Venus retrograde,65,65,0,0
+replication,12/12,Astro Venus turns direct,65,65,0,0
+replication,12/12,Astro Venus turns retrograde,65,65,0,0
+replication,12/12,Christmas,65,65,0,0
+replication,12/12,Dongzhi,65,65,0,0
+replication,12/12,Lunar Amavasya,65,65,0,3
+replication,12/12,Lunar Buddha Purnima,65,25,40,0
+replication,12/12,Lunar Chaitra Navaratri,65,25,40,0
+replication,12/12,Lunar Diwali,65,25,40,0
+replication,12/12,Lunar Eid al-Adha,65,65,0,0
+replication,12/12,Lunar Eid al-Fitr,65,65,0,0
+replication,12/12,Lunar Ekadashi,65,65,0,3
+replication,12/12,Lunar Good Friday,65,65,0,0
+replication,12/12,Lunar Guru Purnima,65,25,40,0
+replication,12/12,Lunar Gyalpo Losar,65,16,49,0
+replication,12/12,Lunar Hanukkah,65,65,0,2
+replication,12/12,Lunar Holi,65,25,40,0
+replication,12/12,Lunar Laylat al-Qadr,65,6,59,0
+replication,12/12,Lunar Maha Kumbh Mela,65,1,64,0
+replication,12/12,Lunar Maha Shivaratri,65,25,40,0
+replication,12/12,Lunar Muharram,65,65,0,6
+replication,12/12,Lunar New Year,65,65,0,0
+replication,12/12,Lunar Orthodox Easter,65,65,0,0
+replication,12/12,Lunar Passover,65,65,0,0
+replication,12/12,Lunar Pentecost,65,65,0,0
+replication,12/12,Lunar Purnima,65,65,0,4
+replication,12/12,Lunar Ramadan,65,65,0,5
+replication,12/12,Lunar Rosh Hashanah,65,65,0,0
+replication,12/12,Lunar Sharad Navaratri,65,25,40,0
+replication,12/12,Lunar Vesak,65,65,0,0
+replication,12/12,Lunar Western Easter,65,65,0,0
+replication,12/12,Lunar Yom Kippur,65,65,0,0
+replication,12/12,Makar Sankranti,65,25,40,0
+replication,2/2,Astro Jupiter retrograde,65,65,0,20
+replication,2/2,Astro Jupiter turns direct,65,65,0,0
+replication,2/2,Astro Jupiter turns retrograde,65,65,0,1
+replication,2/2,Astro Mars retrograde,65,65,0,10
+replication,2/2,Astro Mars turns direct,65,65,0,0
+replication,2/2,Astro Mars turns retrograde,65,65,0,0
+replication,2/2,Astro Mercury retrograde,65,65,0,13
+replication,2/2,Astro Mercury turns direct,65,65,0,0
+replication,2/2,Astro Mercury turns retrograde,65,65,0,1
+replication,2/2,Astro Neptune retrograde,65,65,0,0
+replication,2/2,Astro Neptune turns direct,65,65,0,0
+replication,2/2,Astro Neptune turns retrograde,65,65,0,0
+replication,2/2,Astro Saturn retrograde,65,65,0,20
+replication,2/2,Astro Saturn turns direct,65,65,0,0
+replication,2/2,Astro Saturn turns retrograde,65,65,0,0
+replication,2/2,Astro Sidereal ingress,65,65,0,8
+replication,2/2,Astro Tropical ingress,65,65,0,12
+replication,2/2,Astro Uranus retrograde,65,65,0,14
+replication,2/2,Astro Uranus turns direct,65,65,0,0
+replication,2/2,Astro Uranus turns retrograde,65,65,0,0
+replication,2/2,Astro Venus retrograde,65,65,0,6
+replication,2/2,Astro Venus turns direct,65,65,0,0
+replication,2/2,Astro Venus turns retrograde,65,65,0,0
+replication,2/2,Christmas,65,65,0,0
+replication,2/2,Dongzhi,65,65,0,0
+replication,2/2,Lunar Amavasya,65,65,0,0
+replication,2/2,Lunar Buddha Purnima,65,25,40,0
+replication,2/2,Lunar Chaitra Navaratri,65,25,40,0
+replication,2/2,Lunar Diwali,65,25,40,0
+replication,2/2,Lunar Eid al-Adha,65,65,0,0
+replication,2/2,Lunar Eid al-Fitr,65,65,0,1
+replication,2/2,Lunar Ekadashi,65,65,0,5
+replication,2/2,Lunar Good Friday,65,65,0,0
+replication,2/2,Lunar Guru Purnima,65,25,40,0
+replication,2/2,Lunar Gyalpo Losar,65,16,49,0
+replication,2/2,Lunar Hanukkah,65,65,0,0
+replication,2/2,Lunar Holi,65,25,40,0
+replication,2/2,Lunar Laylat al-Qadr,65,6,59,0
+replication,2/2,Lunar Maha Kumbh Mela,65,1,64,1
+replication,2/2,Lunar Maha Shivaratri,65,25,40,0
+replication,2/2,Lunar Muharram,65,65,0,5
+replication,2/2,Lunar New Year,65,65,0,2
+replication,2/2,Lunar Orthodox Easter,65,65,0,0
+replication,2/2,Lunar Passover,65,65,0,0
+replication,2/2,Lunar Pentecost,65,65,0,0
+replication,2/2,Lunar Purnima,65,65,0,3
+replication,2/2,Lunar Ramadan,65,65,0,5
+replication,2/2,Lunar Rosh Hashanah,65,65,0,0
+replication,2/2,Lunar Sharad Navaratri,65,25,40,0
+replication,2/2,Lunar Vesak,65,65,0,0
+replication,2/2,Lunar Western Easter,65,65,0,0
+replication,2/2,Lunar Yom Kippur,65,65,0,0
+replication,2/2,Makar Sankranti,65,25,40,0
+replication,3/3,Astro Jupiter retrograde,65,65,0,19
+replication,3/3,Astro Jupiter turns direct,65,65,0,0
+replication,3/3,Astro Jupiter turns retrograde,65,65,0,0
+replication,3/3,Astro Mars retrograde,65,65,0,9
+replication,3/3,Astro Mars turns direct,65,65,0,0
+replication,3/3,Astro Mars turns retrograde,65,65,0,0
+replication,3/3,Astro Mercury retrograde,65,65,0,12
+replication,3/3,Astro Mercury turns direct,65,65,0,0
+replication,3/3,Astro Mercury turns retrograde,65,65,0,0
+replication,3/3,Astro Neptune retrograde,65,65,0,10
+replication,3/3,Astro Neptune turns direct,65,65,0,0
+replication,3/3,Astro Neptune turns retrograde,65,65,0,1
+replication,3/3,Astro Saturn retrograde,65,65,0,21
+replication,3/3,Astro Saturn turns direct,65,65,0,0
+replication,3/3,Astro Saturn turns retrograde,65,65,0,0
+replication,3/3,Astro Sidereal ingress,65,65,0,8
+replication,3/3,Astro Tropical ingress,65,65,0,9
+replication,3/3,Astro Uranus retrograde,65,65,0,20
+replication,3/3,Astro Uranus turns direct,65,65,0,0
+replication,3/3,Astro Uranus turns retrograde,65,65,0,0
+replication,3/3,Astro Venus retrograde,65,65,0,1
+replication,3/3,Astro Venus turns direct,65,65,0,0
+replication,3/3,Astro Venus turns retrograde,65,65,0,0
+replication,3/3,Christmas,65,65,0,0
+replication,3/3,Dongzhi,65,65,0,0
+replication,3/3,Lunar Amavasya,65,65,0,2
+replication,3/3,Lunar Buddha Purnima,65,25,40,0
+replication,3/3,Lunar Chaitra Navaratri,65,25,40,0
+replication,3/3,Lunar Diwali,65,25,40,0
+replication,3/3,Lunar Eid al-Adha,65,65,0,0
+replication,3/3,Lunar Eid al-Fitr,65,65,0,0
+replication,3/3,Lunar Ekadashi,65,65,0,4
+replication,3/3,Lunar Good Friday,65,65,0,0
+replication,3/3,Lunar Guru Purnima,65,25,40,0
+replication,3/3,Lunar Gyalpo Losar,65,16,49,1
+replication,3/3,Lunar Hanukkah,65,65,0,0
+replication,3/3,Lunar Holi,65,25,40,0
+replication,3/3,Lunar Laylat al-Qadr,65,6,59,0
+replication,3/3,Lunar Maha Kumbh Mela,65,1,64,0
+replication,3/3,Lunar Maha Shivaratri,65,25,40,0
+replication,3/3,Lunar Muharram,65,65,0,5
+replication,3/3,Lunar New Year,65,65,0,0
+replication,3/3,Lunar Orthodox Easter,65,65,0,0
+replication,3/3,Lunar Passover,65,65,0,0
+replication,3/3,Lunar Pentecost,65,65,0,0
+replication,3/3,Lunar Purnima,65,65,0,2
+replication,3/3,Lunar Ramadan,65,65,0,5
+replication,3/3,Lunar Rosh Hashanah,65,65,0,0
+replication,3/3,Lunar Sharad Navaratri,65,25,40,0
+replication,3/3,Lunar Vesak,65,65,0,0
+replication,3/3,Lunar Western Easter,65,65,0,0
+replication,3/3,Lunar Yom Kippur,65,65,0,0
+replication,3/3,Makar Sankranti,65,25,40,0
+replication,4/4,Astro Jupiter retrograde,65,65,0,19
+replication,4/4,Astro Jupiter turns direct,65,65,0,1
+replication,4/4,Astro Jupiter turns retrograde,65,65,0,0
+replication,4/4,Astro Mars retrograde,65,65,0,8
+replication,4/4,Astro Mars turns direct,65,65,0,0
+replication,4/4,Astro Mars turns retrograde,65,65,0,0
+replication,4/4,Astro Mercury retrograde,65,65,0,12
+replication,4/4,Astro Mercury turns direct,65,65,0,2
+replication,4/4,Astro Mercury turns retrograde,65,65,0,1
+replication,4/4,Astro Neptune retrograde,65,65,0,24
+replication,4/4,Astro Neptune turns direct,65,65,0,0
+replication,4/4,Astro Neptune turns retrograde,65,65,0,0
+replication,4/4,Astro Saturn retrograde,65,65,0,22
+replication,4/4,Astro Saturn turns direct,65,65,0,0
+replication,4/4,Astro Saturn turns retrograde,65,65,0,0
+replication,4/4,Astro Sidereal ingress,65,65,0,5
+replication,4/4,Astro Tropical ingress,65,65,0,7
+replication,4/4,Astro Uranus retrograde,65,65,0,27
+replication,4/4,Astro Uranus turns direct,65,65,0,0
+replication,4/4,Astro Uranus turns retrograde,65,65,0,1
+replication,4/4,Astro Venus retrograde,65,65,0,9
+replication,4/4,Astro Venus turns direct,65,65,0,0
+replication,4/4,Astro Venus turns retrograde,65,65,0,0
+replication,4/4,Christmas,65,65,0,0
+replication,4/4,Dongzhi,65,65,0,0
+replication,4/4,Lunar Amavasya,65,65,0,3
+replication,4/4,Lunar Buddha Purnima,65,25,40,0
+replication,4/4,Lunar Chaitra Navaratri,65,25,40,1
+replication,4/4,Lunar Diwali,65,25,40,0
+replication,4/4,Lunar Eid al-Adha,65,65,0,0
+replication,4/4,Lunar Eid al-Fitr,65,65,0,1
+replication,4/4,Lunar Ekadashi,65,65,0,4
+replication,4/4,Lunar Good Friday,65,65,0,2
+replication,4/4,Lunar Guru Purnima,65,25,40,0
+replication,4/4,Lunar Gyalpo Losar,65,16,49,0
+replication,4/4,Lunar Hanukkah,65,65,0,0
+replication,4/4,Lunar Holi,65,25,40,0
+replication,4/4,Lunar Laylat al-Qadr,65,6,59,0
+replication,4/4,Lunar Maha Kumbh Mela,65,1,64,0
+replication,4/4,Lunar Maha Shivaratri,65,25,40,0
+replication,4/4,Lunar Muharram,65,65,0,5
+replication,4/4,Lunar New Year,65,65,0,0
+replication,4/4,Lunar Orthodox Easter,65,65,0,1
+replication,4/4,Lunar Passover,65,65,0,2
+replication,4/4,Lunar Pentecost,65,65,0,0
+replication,4/4,Lunar Purnima,65,65,0,2
+replication,4/4,Lunar Ramadan,65,65,0,5
+replication,4/4,Lunar Rosh Hashanah,65,65,0,0
+replication,4/4,Lunar Sharad Navaratri,65,25,40,0
+replication,4/4,Lunar Vesak,65,65,0,0
+replication,4/4,Lunar Western Easter,65,65,0,3
+replication,4/4,Lunar Yom Kippur,65,65,0,0
+replication,4/4,Makar Sankranti,65,25,40,0
+replication,5/5,Astro Jupiter retrograde,65,65,0,19
+replication,5/5,Astro Jupiter turns direct,65,65,0,1
+replication,5/5,Astro Jupiter turns retrograde,65,65,0,0
+replication,5/5,Astro Mars retrograde,65,65,0,7
+replication,5/5,Astro Mars turns direct,65,65,0,0
+replication,5/5,Astro Mars turns retrograde,65,65,0,0
+replication,5/5,Astro Mercury retrograde,65,65,0,12
+replication,5/5,Astro Mercury turns direct,65,65,0,1
+replication,5/5,Astro Mercury turns retrograde,65,65,0,0
+replication,5/5,Astro Neptune retrograde,65,65,0,38
+replication,5/5,Astro Neptune turns direct,65,65,0,0
+replication,5/5,Astro Neptune turns retrograde,65,65,0,0
+replication,5/5,Astro Saturn retrograde,65,65,0,23
+replication,5/5,Astro Saturn turns direct,65,65,0,0
+replication,5/5,Astro Saturn turns retrograde,65,65,0,0
+replication,5/5,Astro Sidereal ingress,65,65,0,6
+replication,5/5,Astro Tropical ingress,65,65,0,5
+replication,5/5,Astro Uranus retrograde,65,65,0,33
+replication,5/5,Astro Uranus turns direct,65,65,0,0
+replication,5/5,Astro Uranus turns retrograde,65,65,0,1
+replication,5/5,Astro Venus retrograde,65,65,0,0
+replication,5/5,Astro Venus turns direct,65,65,0,0
+replication,5/5,Astro Venus turns retrograde,65,65,0,0
+replication,5/5,Christmas,65,65,0,0
+replication,5/5,Dongzhi,65,65,0,0
+replication,5/5,Lunar Amavasya,65,65,0,3
+replication,5/5,Lunar Buddha Purnima,65,25,40,1
+replication,5/5,Lunar Chaitra Navaratri,65,25,40,0
+replication,5/5,Lunar Diwali,65,25,40,0
+replication,5/5,Lunar Eid al-Adha,65,65,0,0
+replication,5/5,Lunar Eid al-Fitr,65,65,0,0
+replication,5/5,Lunar Ekadashi,65,65,0,4
+replication,5/5,Lunar Good Friday,65,65,0,0
+replication,5/5,Lunar Guru Purnima,65,25,40,0
+replication,5/5,Lunar Gyalpo Losar,65,16,49,0
+replication,5/5,Lunar Hanukkah,65,65,0,0
+replication,5/5,Lunar Holi,65,25,40,0
+replication,5/5,Lunar Laylat al-Qadr,65,6,59,0
+replication,5/5,Lunar Maha Kumbh Mela,65,1,64,0
+replication,5/5,Lunar Maha Shivaratri,65,25,40,0
+replication,5/5,Lunar Muharram,65,65,0,5
+replication,5/5,Lunar New Year,65,65,0,0
+replication,5/5,Lunar Orthodox Easter,65,65,0,3
+replication,5/5,Lunar Passover,65,65,0,0
+replication,5/5,Lunar Pentecost,65,65,0,0
+replication,5/5,Lunar Purnima,65,65,0,1
+replication,5/5,Lunar Ramadan,65,65,0,5
+replication,5/5,Lunar Rosh Hashanah,65,65,0,0
+replication,5/5,Lunar Sharad Navaratri,65,25,40,0
+replication,5/5,Lunar Vesak,65,65,0,1
+replication,5/5,Lunar Western Easter,65,65,0,0
+replication,5/5,Lunar Yom Kippur,65,65,0,0
+replication,5/5,Makar Sankranti,65,25,40,0
+replication,6/6,Astro Jupiter retrograde,65,65,0,19
+replication,6/6,Astro Jupiter turns direct,65,65,0,0
+replication,6/6,Astro Jupiter turns retrograde,65,65,0,0
+replication,6/6,Astro Mars retrograde,65,65,0,4
+replication,6/6,Astro Mars turns direct,65,65,0,0
+replication,6/6,Astro Mars turns retrograde,65,65,0,0
+replication,6/6,Astro Mercury retrograde,65,65,0,12
+replication,6/6,Astro Mercury turns direct,65,65,0,0
+replication,6/6,Astro Mercury turns retrograde,65,65,0,1
+replication,6/6,Astro Neptune retrograde,65,65,0,52
+replication,6/6,Astro Neptune turns direct,65,65,0,0
+replication,6/6,Astro Neptune turns retrograde,65,65,0,0
+replication,6/6,Astro Saturn retrograde,65,65,0,26
+replication,6/6,Astro Saturn turns direct,65,65,0,0
+replication,6/6,Astro Saturn turns retrograde,65,65,0,0
+replication,6/6,Astro Sidereal ingress,65,65,0,10
+replication,6/6,Astro Tropical ingress,65,65,0,14
+replication,6/6,Astro Uranus retrograde,65,65,0,34
+replication,6/6,Astro Uranus turns direct,65,65,0,0
+replication,6/6,Astro Uranus turns retrograde,65,65,0,0
+replication,6/6,Astro Venus retrograde,65,65,0,8
+replication,6/6,Astro Venus turns direct,65,65,0,0
+replication,6/6,Astro Venus turns retrograde,65,65,0,0
+replication,6/6,Christmas,65,65,0,0
+replication,6/6,Dongzhi,65,65,0,0
+replication,6/6,Lunar Amavasya,65,65,0,2
+replication,6/6,Lunar Buddha Purnima,65,25,40,0
+replication,6/6,Lunar Chaitra Navaratri,65,25,40,0
+replication,6/6,Lunar Diwali,65,25,40,0
+replication,6/6,Lunar Eid al-Adha,65,65,0,1
+replication,6/6,Lunar Eid al-Fitr,65,65,0,0
+replication,6/6,Lunar Ekadashi,65,65,0,5
+replication,6/6,Lunar Good Friday,65,65,0,0
+replication,6/6,Lunar Guru Purnima,65,25,40,0
+replication,6/6,Lunar Gyalpo Losar,65,16,49,0
+replication,6/6,Lunar Hanukkah,65,65,0,0
+replication,6/6,Lunar Holi,65,25,40,0
+replication,6/6,Lunar Laylat al-Qadr,65,6,59,0
+replication,6/6,Lunar Maha Kumbh Mela,65,1,64,0
+replication,6/6,Lunar Maha Shivaratri,65,25,40,0
+replication,6/6,Lunar Muharram,65,65,0,5
+replication,6/6,Lunar New Year,65,65,0,0
+replication,6/6,Lunar Orthodox Easter,65,65,0,0
+replication,6/6,Lunar Passover,65,65,0,0
+replication,6/6,Lunar Pentecost,65,65,0,2
+replication,6/6,Lunar Purnima,65,65,0,2
+replication,6/6,Lunar Ramadan,65,65,0,6
+replication,6/6,Lunar Rosh Hashanah,65,65,0,0
+replication,6/6,Lunar Sharad Navaratri,65,25,40,0
+replication,6/6,Lunar Vesak,65,65,0,0
+replication,6/6,Lunar Western Easter,65,65,0,0
+replication,6/6,Lunar Yom Kippur,65,65,0,0
+replication,6/6,Makar Sankranti,65,25,40,0
+replication,7/7,Astro Jupiter retrograde,65,65,0,18
+replication,7/7,Astro Jupiter turns direct,65,65,0,0
+replication,7/7,Astro Jupiter turns retrograde,65,65,0,1
+replication,7/7,Astro Mars retrograde,65,65,0,4
+replication,7/7,Astro Mars turns direct,65,65,0,0
+replication,7/7,Astro Mars turns retrograde,65,65,0,0
+replication,7/7,Astro Mercury retrograde,65,65,0,12
+replication,7/7,Astro Mercury turns direct,65,65,0,0
+replication,7/7,Astro Mercury turns retrograde,65,65,0,1
+replication,7/7,Astro Neptune retrograde,65,65,0,65
+replication,7/7,Astro Neptune turns direct,65,65,0,0
+replication,7/7,Astro Neptune turns retrograde,65,65,0,0
+replication,7/7,Astro Saturn retrograde,65,65,0,29
+replication,7/7,Astro Saturn turns direct,65,65,0,0
+replication,7/7,Astro Saturn turns retrograde,65,65,0,0
+replication,7/7,Astro Sidereal ingress,65,65,0,6
+replication,7/7,Astro Tropical ingress,65,65,0,4
+replication,7/7,Astro Uranus retrograde,65,65,0,35
+replication,7/7,Astro Uranus turns direct,65,65,0,1
+replication,7/7,Astro Uranus turns retrograde,65,65,0,0
+replication,7/7,Astro Venus retrograde,65,65,0,2
+replication,7/7,Astro Venus turns direct,65,65,0,0
+replication,7/7,Astro Venus turns retrograde,65,65,0,0
+replication,7/7,Christmas,65,65,0,0
+replication,7/7,Dongzhi,65,65,0,0
+replication,7/7,Lunar Amavasya,65,65,0,2
+replication,7/7,Lunar Buddha Purnima,65,25,40,0
+replication,7/7,Lunar Chaitra Navaratri,65,25,40,0
+replication,7/7,Lunar Diwali,65,25,40,0
+replication,7/7,Lunar Eid al-Adha,65,65,0,0
+replication,7/7,Lunar Eid al-Fitr,65,65,0,0
+replication,7/7,Lunar Ekadashi,65,65,0,4
+replication,7/7,Lunar Good Friday,65,65,0,0
+replication,7/7,Lunar Guru Purnima,65,25,40,1
+replication,7/7,Lunar Gyalpo Losar,65,16,49,0
+replication,7/7,Lunar Hanukkah,65,65,0,0
+replication,7/7,Lunar Holi,65,25,40,0
+replication,7/7,Lunar Laylat al-Qadr,65,6,59,0
+replication,7/7,Lunar Maha Kumbh Mela,65,1,64,0
+replication,7/7,Lunar Maha Shivaratri,65,25,40,0
+replication,7/7,Lunar Muharram,65,65,0,6
+replication,7/7,Lunar New Year,65,65,0,0
+replication,7/7,Lunar Orthodox Easter,65,65,0,0
+replication,7/7,Lunar Passover,65,65,0,0
+replication,7/7,Lunar Pentecost,65,65,0,0
+replication,7/7,Lunar Purnima,65,65,0,2
+replication,7/7,Lunar Ramadan,65,65,0,5
+replication,7/7,Lunar Rosh Hashanah,65,65,0,0
+replication,7/7,Lunar Sharad Navaratri,65,25,40,0
+replication,7/7,Lunar Vesak,65,65,0,0
+replication,7/7,Lunar Western Easter,65,65,0,0
+replication,7/7,Lunar Yom Kippur,65,65,0,0
+replication,7/7,Makar Sankranti,65,25,40,0
+replication,8/8,Astro Jupiter retrograde,65,65,0,18
+replication,8/8,Astro Jupiter turns direct,65,65,0,0
+replication,8/8,Astro Jupiter turns retrograde,65,65,0,0
+replication,8/8,Astro Mars retrograde,65,65,0,4
+replication,8/8,Astro Mars turns direct,65,65,0,0
+replication,8/8,Astro Mars turns retrograde,65,65,0,0
+replication,8/8,Astro Mercury retrograde,65,65,0,13
+replication,8/8,Astro Mercury turns direct,65,65,0,1
+replication,8/8,Astro Mercury turns retrograde,65,65,0,0
+replication,8/8,Astro Neptune retrograde,65,65,0,56
+replication,8/8,Astro Neptune turns direct,65,65,0,0
+replication,8/8,Astro Neptune turns retrograde,65,65,0,0
+replication,8/8,Astro Saturn retrograde,65,65,0,29
+replication,8/8,Astro Saturn turns direct,65,65,0,0
+replication,8/8,Astro Saturn turns retrograde,65,65,0,0
+replication,8/8,Astro Sidereal ingress,65,65,0,5
+replication,8/8,Astro Tropical ingress,65,65,0,11
+replication,8/8,Astro Uranus retrograde,65,65,0,37
+replication,8/8,Astro Uranus turns direct,65,65,0,0
+replication,8/8,Astro Uranus turns retrograde,65,65,0,0
+replication,8/8,Astro Venus retrograde,65,65,0,7
+replication,8/8,Astro Venus turns direct,65,65,0,0
+replication,8/8,Astro Venus turns retrograde,65,65,0,1
+replication,8/8,Christmas,65,65,0,0
+replication,8/8,Dongzhi,65,65,0,0
+replication,8/8,Lunar Amavasya,65,65,0,3
+replication,8/8,Lunar Buddha Purnima,65,25,40,0
+replication,8/8,Lunar Chaitra Navaratri,65,25,40,0
+replication,8/8,Lunar Diwali,65,25,40,0
+replication,8/8,Lunar Eid al-Adha,65,65,0,0
+replication,8/8,Lunar Eid al-Fitr,65,65,0,1
+replication,8/8,Lunar Ekadashi,65,65,0,5
+replication,8/8,Lunar Good Friday,65,65,0,0
+replication,8/8,Lunar Guru Purnima,65,25,40,0
+replication,8/8,Lunar Gyalpo Losar,65,16,49,0
+replication,8/8,Lunar Hanukkah,65,65,0,0
+replication,8/8,Lunar Holi,65,25,40,0
+replication,8/8,Lunar Laylat al-Qadr,65,6,59,0
+replication,8/8,Lunar Maha Kumbh Mela,65,1,64,0
+replication,8/8,Lunar Maha Shivaratri,65,25,40,0
+replication,8/8,Lunar Muharram,65,65,0,5
+replication,8/8,Lunar New Year,65,65,0,0
+replication,8/8,Lunar Orthodox Easter,65,65,0,0
+replication,8/8,Lunar Passover,65,65,0,0
+replication,8/8,Lunar Pentecost,65,65,0,0
+replication,8/8,Lunar Purnima,65,65,0,3
+replication,8/8,Lunar Ramadan,65,65,0,5
+replication,8/8,Lunar Rosh Hashanah,65,65,0,0
+replication,8/8,Lunar Sharad Navaratri,65,25,40,0
+replication,8/8,Lunar Vesak,65,65,0,0
+replication,8/8,Lunar Western Easter,65,65,0,0
+replication,8/8,Lunar Yom Kippur,65,65,0,0
+replication,8/8,Makar Sankranti,65,25,40,0
+replication,9/9,Astro Jupiter retrograde,65,65,0,19
+replication,9/9,Astro Jupiter turns direct,65,65,0,0
+replication,9/9,Astro Jupiter turns retrograde,65,65,0,0
+replication,9/9,Astro Mars retrograde,65,65,0,3
+replication,9/9,Astro Mars turns direct,65,65,0,1
+replication,9/9,Astro Mars turns retrograde,65,65,0,1
+replication,9/9,Astro Mercury retrograde,65,65,0,14
+replication,9/9,Astro Mercury turns direct,65,65,0,0
+replication,9/9,Astro Mercury turns retrograde,65,65,0,0
+replication,9/9,Astro Neptune retrograde,65,65,0,42
+replication,9/9,Astro Neptune turns direct,65,65,0,1
+replication,9/9,Astro Neptune turns retrograde,65,65,0,0
+replication,9/9,Astro Saturn retrograde,65,65,0,28
+replication,9/9,Astro Saturn turns direct,65,65,0,0
+replication,9/9,Astro Saturn turns retrograde,65,65,0,0
+replication,9/9,Astro Sidereal ingress,65,65,0,7
+replication,9/9,Astro Tropical ingress,65,65,0,9
+replication,9/9,Astro Uranus retrograde,65,65,0,37
+replication,9/9,Astro Uranus turns direct,65,65,0,0
+replication,9/9,Astro Uranus turns retrograde,65,65,0,0
+replication,9/9,Astro Venus retrograde,65,65,0,5
+replication,9/9,Astro Venus turns direct,65,65,0,0
+replication,9/9,Astro Venus turns retrograde,65,65,0,0
+replication,9/9,Christmas,65,65,0,0
+replication,9/9,Dongzhi,65,65,0,0
+replication,9/9,Lunar Amavasya,65,65,0,4
+replication,9/9,Lunar Buddha Purnima,65,25,40,0
+replication,9/9,Lunar Chaitra Navaratri,65,25,40,0
+replication,9/9,Lunar Diwali,65,25,40,0
+replication,9/9,Lunar Eid al-Adha,65,65,0,0
+replication,9/9,Lunar Eid al-Fitr,65,65,0,0
+replication,9/9,Lunar Ekadashi,65,65,0,3
+replication,9/9,Lunar Good Friday,65,65,0,0
+replication,9/9,Lunar Guru Purnima,65,25,40,0
+replication,9/9,Lunar Gyalpo Losar,65,16,49,0
+replication,9/9,Lunar Hanukkah,65,65,0,0
+replication,9/9,Lunar Holi,65,25,40,0
+replication,9/9,Lunar Laylat al-Qadr,65,6,59,0
+replication,9/9,Lunar Maha Kumbh Mela,65,1,64,0
+replication,9/9,Lunar Maha Shivaratri,65,25,40,0
+replication,9/9,Lunar Muharram,65,65,0,5
+replication,9/9,Lunar New Year,65,65,0,0
+replication,9/9,Lunar Orthodox Easter,65,65,0,0
+replication,9/9,Lunar Passover,65,65,0,0
+replication,9/9,Lunar Pentecost,65,65,0,0
+replication,9/9,Lunar Purnima,65,65,0,2
+replication,9/9,Lunar Ramadan,65,65,0,6
+replication,9/9,Lunar Rosh Hashanah,65,65,0,3
+replication,9/9,Lunar Sharad Navaratri,65,25,40,0
+replication,9/9,Lunar Vesak,65,65,0,0
+replication,9/9,Lunar Western Easter,65,65,0,0
+replication,9/9,Lunar Yom Kippur,65,65,0,0
+replication,9/9,Makar Sankranti,65,25,40,0
+replication,All,Astro Jupiter retrograde,23741,23741,0,7153
+replication,All,Astro Jupiter turns direct,23741,23741,0,59
+replication,All,Astro Jupiter turns retrograde,23741,23741,0,60
+replication,All,Astro Mars retrograde,23741,23741,0,2250
+replication,All,Astro Mars turns direct,23741,23741,0,31
+replication,All,Astro Mars turns retrograde,23741,23741,0,30
+replication,All,Astro Mercury retrograde,23741,23741,0,4555
+replication,All,Astro Mercury turns direct,23741,23741,0,205
+replication,All,Astro Mercury turns retrograde,23741,23741,0,205
+replication,All,Astro Neptune retrograde,23741,23741,0,10388
+replication,All,Astro Neptune turns direct,23741,23741,0,65
+replication,All,Astro Neptune turns retrograde,23741,23741,0,65
+replication,All,Astro Saturn retrograde,23741,23741,0,8683
+replication,All,Astro Saturn turns direct,23741,23741,0,63
+replication,All,Astro Saturn turns retrograde,23741,23741,0,63
+replication,All,Astro Sidereal ingress,23741,23741,0,3067
+replication,All,Astro Tropical ingress,23741,23741,0,3060
+replication,All,Astro Uranus retrograde,23741,23741,0,9837
+replication,All,Astro Uranus turns direct,23741,23741,0,64
+replication,All,Astro Uranus turns retrograde,23741,23741,0,64
+replication,All,Astro Venus retrograde,23741,23741,0,1727
+replication,All,Astro Venus turns direct,23741,23741,0,41
+replication,All,Astro Venus turns retrograde,23741,23741,0,41
+replication,All,Christmas,23741,23741,0,65
+replication,All,Dongzhi,23741,23741,0,65
+replication,All,Lunar Amavasya,23741,23741,0,803
+replication,All,Lunar Buddha Purnima,23741,9131,14610,25
+replication,All,Lunar Chaitra Navaratri,23741,9131,14610,25
+replication,All,Lunar Diwali,23741,9131,14610,25
+replication,All,Lunar Eid al-Adha,23741,23741,0,67
+replication,All,Lunar Eid al-Fitr,23741,23741,0,67
+replication,All,Lunar Ekadashi,23741,23741,0,1590
+replication,All,Lunar Good Friday,23741,23741,0,65
+replication,All,Lunar Guru Purnima,23741,9131,14610,25
+replication,All,Lunar Gyalpo Losar,23741,5844,17897,16
+replication,All,Lunar Hanukkah,23741,23741,0,65
+replication,All,Lunar Holi,23741,9131,14610,25
+replication,All,Lunar Laylat al-Qadr,23741,2192,21549,6
+replication,All,Lunar Maha Kumbh Mela,23741,365,23376,45
+replication,All,Lunar Maha Shivaratri,23741,9131,14610,25
+replication,All,Lunar Muharram,23741,23741,0,1979
+replication,All,Lunar New Year,23741,23741,0,65
+replication,All,Lunar Orthodox Easter,23741,23741,0,65
+replication,All,Lunar Passover,23741,23741,0,65
+replication,All,Lunar Pentecost,23741,23741,0,65
+replication,All,Lunar Purnima,23741,23741,0,806
+replication,All,Lunar Ramadan,23741,23741,0,1987
+replication,All,Lunar Rosh Hashanah,23741,23741,0,65
+replication,All,Lunar Sharad Navaratri,23741,9131,14610,25
+replication,All,Lunar Vesak,23741,23741,0,65
+replication,All,Lunar Western Easter,23741,23741,0,65
+replication,All,Lunar Yom Kippur,23741,23741,0,65
+replication,All,Makar Sankranti,23741,9131,14610,25
+replication,Fibonacci,Astro Jupiter retrograde,2275,2275,0,678
+replication,Fibonacci,Astro Jupiter turns direct,2275,2275,0,4
+replication,Fibonacci,Astro Jupiter turns retrograde,2275,2275,0,3
+replication,Fibonacci,Astro Mars retrograde,2275,2275,0,274
+replication,Fibonacci,Astro Mars turns direct,2275,2275,0,2
+replication,Fibonacci,Astro Mars turns retrograde,2275,2275,0,3
+replication,Fibonacci,Astro Mercury retrograde,2275,2275,0,431
+replication,Fibonacci,Astro Mercury turns direct,2275,2275,0,23
+replication,Fibonacci,Astro Mercury turns retrograde,2275,2275,0,16
+replication,Fibonacci,Astro Neptune retrograde,2275,2275,0,756
+replication,Fibonacci,Astro Neptune turns direct,2275,2275,0,4
+replication,Fibonacci,Astro Neptune turns retrograde,2275,2275,0,6
+replication,Fibonacci,Astro Saturn retrograde,2275,2275,0,790
+replication,Fibonacci,Astro Saturn turns direct,2275,2275,0,6
+replication,Fibonacci,Astro Saturn turns retrograde,2275,2275,0,5
+replication,Fibonacci,Astro Sidereal ingress,2275,2275,0,257
+replication,Fibonacci,Astro Tropical ingress,2275,2275,0,322
+replication,Fibonacci,Astro Uranus retrograde,2275,2275,0,843
+replication,Fibonacci,Astro Uranus turns direct,2275,2275,0,2
+replication,Fibonacci,Astro Uranus turns retrograde,2275,2275,0,9
+replication,Fibonacci,Astro Venus retrograde,2275,2275,0,147
+replication,Fibonacci,Astro Venus turns direct,2275,2275,0,5
+replication,Fibonacci,Astro Venus turns retrograde,2275,2275,0,8
+replication,Fibonacci,Christmas,2275,2275,0,0
+replication,Fibonacci,Dongzhi,2275,2275,0,0
+replication,Fibonacci,Lunar Amavasya,2275,2275,0,67
+replication,Fibonacci,Lunar Buddha Purnima,2275,875,1400,6
+replication,Fibonacci,Lunar Chaitra Navaratri,2275,875,1400,1
+replication,Fibonacci,Lunar Diwali,2275,875,1400,0
+replication,Fibonacci,Lunar Eid al-Adha,2275,2275,0,7
+replication,Fibonacci,Lunar Eid al-Fitr,2275,2275,0,10
+replication,Fibonacci,Lunar Ekadashi,2275,2275,0,149
+replication,Fibonacci,Lunar Good Friday,2275,2275,0,1
+replication,Fibonacci,Lunar Guru Purnima,2275,875,1400,0
+replication,Fibonacci,Lunar Gyalpo Losar,2275,560,1715,5
+replication,Fibonacci,Lunar Hanukkah,2275,2275,0,0
+replication,Fibonacci,Lunar Holi,2275,875,1400,6
+replication,Fibonacci,Lunar Laylat al-Qadr,2275,210,2065,0
+replication,Fibonacci,Lunar Maha Kumbh Mela,2275,35,2240,9
+replication,Fibonacci,Lunar Maha Shivaratri,2275,875,1400,8
+replication,Fibonacci,Lunar Muharram,2275,2275,0,190
+replication,Fibonacci,Lunar New Year,2275,2275,0,14
+replication,Fibonacci,Lunar Orthodox Easter,2275,2275,0,9
+replication,Fibonacci,Lunar Passover,2275,2275,0,0
+replication,Fibonacci,Lunar Pentecost,2275,2275,0,2
+replication,Fibonacci,Lunar Purnima,2275,2275,0,78
+replication,Fibonacci,Lunar Ramadan,2275,2275,0,186
+replication,Fibonacci,Lunar Rosh Hashanah,2275,2275,0,0
+replication,Fibonacci,Lunar Sharad Navaratri,2275,875,1400,0
+replication,Fibonacci,Lunar Vesak,2275,2275,0,8
+replication,Fibonacci,Lunar Western Easter,2275,2275,0,0
+replication,Fibonacci,Lunar Yom Kippur,2275,2275,0,0
+replication,Fibonacci,Makar Sankranti,2275,875,1400,0
+replication,Palindrome,Astro Jupiter retrograde,5,5,0,1
+replication,Palindrome,Astro Jupiter turns direct,5,5,0,0
+replication,Palindrome,Astro Jupiter turns retrograde,5,5,0,0
+replication,Palindrome,Astro Mars retrograde,5,5,0,1
+replication,Palindrome,Astro Mars turns direct,5,5,0,0
+replication,Palindrome,Astro Mars turns retrograde,5,5,0,0
+replication,Palindrome,Astro Mercury retrograde,5,5,0,2
+replication,Palindrome,Astro Mercury turns direct,5,5,0,0
+replication,Palindrome,Astro Mercury turns retrograde,5,5,0,0
+replication,Palindrome,Astro Neptune retrograde,5,5,0,2
+replication,Palindrome,Astro Neptune turns direct,5,5,0,0
+replication,Palindrome,Astro Neptune turns retrograde,5,5,0,0
+replication,Palindrome,Astro Saturn retrograde,5,5,0,1
+replication,Palindrome,Astro Saturn turns direct,5,5,0,0
+replication,Palindrome,Astro Saturn turns retrograde,5,5,0,0
+replication,Palindrome,Astro Sidereal ingress,5,5,0,1
+replication,Palindrome,Astro Tropical ingress,5,5,0,1
+replication,Palindrome,Astro Uranus retrograde,5,5,0,3
+replication,Palindrome,Astro Uranus turns direct,5,5,0,0
+replication,Palindrome,Astro Uranus turns retrograde,5,5,0,0
+replication,Palindrome,Astro Venus retrograde,5,5,0,0
+replication,Palindrome,Astro Venus turns direct,5,5,0,0
+replication,Palindrome,Astro Venus turns retrograde,5,5,0,0
+replication,Palindrome,Christmas,5,5,0,0
+replication,Palindrome,Dongzhi,5,5,0,0
+replication,Palindrome,Lunar Amavasya,5,5,0,0
+replication,Palindrome,Lunar Buddha Purnima,5,5,0,0
+replication,Palindrome,Lunar Chaitra Navaratri,5,5,0,0
+replication,Palindrome,Lunar Diwali,5,5,0,0
+replication,Palindrome,Lunar Eid al-Adha,5,5,0,0
+replication,Palindrome,Lunar Eid al-Fitr,5,5,0,0
+replication,Palindrome,Lunar Ekadashi,5,5,0,0
+replication,Palindrome,Lunar Good Friday,5,5,0,0
+replication,Palindrome,Lunar Guru Purnima,5,5,0,0
+replication,Palindrome,Lunar Gyalpo Losar,5,4,1,0
+replication,Palindrome,Lunar Hanukkah,5,5,0,0
+replication,Palindrome,Lunar Holi,5,5,0,0
+replication,Palindrome,Lunar Laylat al-Qadr,5,2,3,0
+replication,Palindrome,Lunar Maha Kumbh Mela,5,0,5,0
+replication,Palindrome,Lunar Maha Shivaratri,5,5,0,0
+replication,Palindrome,Lunar Muharram,5,5,0,1
+replication,Palindrome,Lunar New Year,5,5,0,0
+replication,Palindrome,Lunar Orthodox Easter,5,5,0,0
+replication,Palindrome,Lunar Passover,5,5,0,0
+replication,Palindrome,Lunar Pentecost,5,5,0,0
+replication,Palindrome,Lunar Purnima,5,5,0,1
+replication,Palindrome,Lunar Ramadan,5,5,0,0
+replication,Palindrome,Lunar Rosh Hashanah,5,5,0,0
+replication,Palindrome,Lunar Sharad Navaratri,5,5,0,0
+replication,Palindrome,Lunar Vesak,5,5,0,0
+replication,Palindrome,Lunar Western Easter,5,5,0,0
+replication,Palindrome,Lunar Yom Kippur,5,5,0,0
+replication,Palindrome,Makar Sankranti,5,5,0,0
+replication,Repeated date,Astro Jupiter retrograde,780,780,0,231
+replication,Repeated date,Astro Jupiter turns direct,780,780,0,2
+replication,Repeated date,Astro Jupiter turns retrograde,780,780,0,3
+replication,Repeated date,Astro Mars retrograde,780,780,0,75
+replication,Repeated date,Astro Mars turns direct,780,780,0,2
+replication,Repeated date,Astro Mars turns retrograde,780,780,0,2
+replication,Repeated date,Astro Mercury retrograde,780,780,0,149
+replication,Repeated date,Astro Mercury turns direct,780,780,0,5
+replication,Repeated date,Astro Mercury turns retrograde,780,780,0,7
+replication,Repeated date,Astro Neptune retrograde,780,780,0,328
+replication,Repeated date,Astro Neptune turns direct,780,780,0,2
+replication,Repeated date,Astro Neptune turns retrograde,780,780,0,1
+replication,Repeated date,Astro Saturn retrograde,780,780,0,285
+replication,Repeated date,Astro Saturn turns direct,780,780,0,0
+replication,Repeated date,Astro Saturn turns retrograde,780,780,0,0
+replication,Repeated date,Astro Sidereal ingress,780,780,0,78
+replication,Repeated date,Astro Tropical ingress,780,780,0,114
+replication,Repeated date,Astro Uranus retrograde,780,780,0,319
+replication,Repeated date,Astro Uranus turns direct,780,780,0,3
+replication,Repeated date,Astro Uranus turns retrograde,780,780,0,2
+replication,Repeated date,Astro Venus retrograde,780,780,0,54
+replication,Repeated date,Astro Venus turns direct,780,780,0,0
+replication,Repeated date,Astro Venus turns retrograde,780,780,0,2
+replication,Repeated date,Christmas,780,780,0,0
+replication,Repeated date,Dongzhi,780,780,0,0
+replication,Repeated date,Lunar Amavasya,780,780,0,29
+replication,Repeated date,Lunar Buddha Purnima,780,300,480,1
+replication,Repeated date,Lunar Chaitra Navaratri,780,300,480,1
+replication,Repeated date,Lunar Diwali,780,300,480,1
+replication,Repeated date,Lunar Eid al-Adha,780,780,0,1
+replication,Repeated date,Lunar Eid al-Fitr,780,780,0,4
+replication,Repeated date,Lunar Ekadashi,780,780,0,52
+replication,Repeated date,Lunar Good Friday,780,780,0,2
+replication,Repeated date,Lunar Guru Purnima,780,300,480,1
+replication,Repeated date,Lunar Gyalpo Losar,780,192,588,1
+replication,Repeated date,Lunar Hanukkah,780,780,0,2
+replication,Repeated date,Lunar Holi,780,300,480,0
+replication,Repeated date,Lunar Laylat al-Qadr,780,72,708,0
+replication,Repeated date,Lunar Maha Kumbh Mela,780,12,768,1
+replication,Repeated date,Lunar Maha Shivaratri,780,300,480,0
+replication,Repeated date,Lunar Muharram,780,780,0,63
+replication,Repeated date,Lunar New Year,780,780,0,2
+replication,Repeated date,Lunar Orthodox Easter,780,780,0,4
+replication,Repeated date,Lunar Passover,780,780,0,2
+replication,Repeated date,Lunar Pentecost,780,780,0,2
+replication,Repeated date,Lunar Purnima,780,780,0,25
+replication,Repeated date,Lunar Ramadan,780,780,0,64
+replication,Repeated date,Lunar Rosh Hashanah,780,780,0,3
+replication,Repeated date,Lunar Sharad Navaratri,780,300,480,1
+replication,Repeated date,Lunar Vesak,780,780,0,1
+replication,Repeated date,Lunar Western Easter,780,780,0,3
+replication,Repeated date,Lunar Yom Kippur,780,780,0,1
+replication,Repeated date,Makar Sankranti,780,300,480,0
+replication,Root 1,Astro Jupiter retrograde,2637,2637,0,798
+replication,Root 1,Astro Jupiter turns direct,2637,2637,0,6
+replication,Root 1,Astro Jupiter turns retrograde,2637,2637,0,8
+replication,Root 1,Astro Mars retrograde,2637,2637,0,250
+replication,Root 1,Astro Mars turns direct,2637,2637,0,3
+replication,Root 1,Astro Mars turns retrograde,2637,2637,0,2
+replication,Root 1,Astro Mercury retrograde,2637,2637,0,503
+replication,Root 1,Astro Mercury turns direct,2637,2637,0,17
+replication,Root 1,Astro Mercury turns retrograde,2637,2637,0,28
+replication,Root 1,Astro Neptune retrograde,2637,2637,0,1157
+replication,Root 1,Astro Neptune turns direct,2637,2637,0,4
+replication,Root 1,Astro Neptune turns retrograde,2637,2637,0,9
+replication,Root 1,Astro Saturn retrograde,2637,2637,0,969
+replication,Root 1,Astro Saturn turns direct,2637,2637,0,4
+replication,Root 1,Astro Saturn turns retrograde,2637,2637,0,9
+replication,Root 1,Astro Sidereal ingress,2637,2637,0,344
+replication,Root 1,Astro Tropical ingress,2637,2637,0,328
+replication,Root 1,Astro Uranus retrograde,2637,2637,0,1096
+replication,Root 1,Astro Uranus turns direct,2637,2637,0,9
+replication,Root 1,Astro Uranus turns retrograde,2637,2637,0,6
+replication,Root 1,Astro Venus retrograde,2637,2637,0,193
+replication,Root 1,Astro Venus turns direct,2637,2637,0,3
+replication,Root 1,Astro Venus turns retrograde,2637,2637,0,6
+replication,Root 1,Christmas,2637,2637,0,8
+replication,Root 1,Dongzhi,2637,2637,0,7
+replication,Root 1,Lunar Amavasya,2637,2637,0,171
+replication,Root 1,Lunar Buddha Purnima,2637,1017,1620,3
+replication,Root 1,Lunar Chaitra Navaratri,2637,1017,1620,0
+replication,Root 1,Lunar Diwali,2637,1017,1620,4
+replication,Root 1,Lunar Eid al-Adha,2637,2637,0,9
+replication,Root 1,Lunar Eid al-Fitr,2637,2637,0,5
+replication,Root 1,Lunar Ekadashi,2637,2637,0,147
+replication,Root 1,Lunar Good Friday,2637,2637,0,9
+replication,Root 1,Lunar Guru Purnima,2637,1017,1620,2
+replication,Root 1,Lunar Gyalpo Losar,2637,651,1986,0
+replication,Root 1,Lunar Hanukkah,2637,2637,0,5
+replication,Root 1,Lunar Holi,2637,1017,1620,1
+replication,Root 1,Lunar Laylat al-Qadr,2637,245,2392,2
+replication,Root 1,Lunar Maha Kumbh Mela,2637,39,2598,5
+replication,Root 1,Lunar Maha Shivaratri,2637,1017,1620,9
+replication,Root 1,Lunar Muharram,2637,2637,0,222
+replication,Root 1,Lunar New Year,2637,2637,0,16
+replication,Root 1,Lunar Orthodox Easter,2637,2637,0,3
+replication,Root 1,Lunar Passover,2637,2637,0,0
+replication,Root 1,Lunar Pentecost,2637,2637,0,9
+replication,Root 1,Lunar Purnima,2637,2637,0,6
+replication,Root 1,Lunar Ramadan,2637,2637,0,222
+replication,Root 1,Lunar Rosh Hashanah,2637,2637,0,7
+replication,Root 1,Lunar Sharad Navaratri,2637,1017,1620,0
+replication,Root 1,Lunar Vesak,2637,2637,0,0
+replication,Root 1,Lunar Western Easter,2637,2637,0,9
+replication,Root 1,Lunar Yom Kippur,2637,2637,0,12
+replication,Root 1,Makar Sankranti,2637,1017,1620,2
+replication,Root 2,Astro Jupiter retrograde,2639,2639,0,798
+replication,Root 2,Astro Jupiter turns direct,2639,2639,0,5
+replication,Root 2,Astro Jupiter turns retrograde,2639,2639,0,6
+replication,Root 2,Astro Mars retrograde,2639,2639,0,253
+replication,Root 2,Astro Mars turns direct,2639,2639,0,7
+replication,Root 2,Astro Mars turns retrograde,2639,2639,0,4
+replication,Root 2,Astro Mercury retrograde,2639,2639,0,497
+replication,Root 2,Astro Mercury turns direct,2639,2639,0,24
+replication,Root 2,Astro Mercury turns retrograde,2639,2639,0,22
+replication,Root 2,Astro Neptune retrograde,2639,2639,0,1155
+replication,Root 2,Astro Neptune turns direct,2639,2639,0,6
+replication,Root 2,Astro Neptune turns retrograde,2639,2639,0,2
+replication,Root 2,Astro Saturn retrograde,2639,2639,0,969
+replication,Root 2,Astro Saturn turns direct,2639,2639,0,7
+replication,Root 2,Astro Saturn turns retrograde,2639,2639,0,8
+replication,Root 2,Astro Sidereal ingress,2639,2639,0,339
+replication,Root 2,Astro Tropical ingress,2639,2639,0,347
+replication,Root 2,Astro Uranus retrograde,2639,2639,0,1091
+replication,Root 2,Astro Uranus turns direct,2639,2639,0,6
+replication,Root 2,Astro Uranus turns retrograde,2639,2639,0,6
+replication,Root 2,Astro Venus retrograde,2639,2639,0,192
+replication,Root 2,Astro Venus turns direct,2639,2639,0,6
+replication,Root 2,Astro Venus turns retrograde,2639,2639,0,5
+replication,Root 2,Christmas,2639,2639,0,7
+replication,Root 2,Dongzhi,2639,2639,0,8
+replication,Root 2,Lunar Amavasya,2639,2639,0,208
+replication,Root 2,Lunar Buddha Purnima,2639,1016,1623,0
+replication,Root 2,Lunar Chaitra Navaratri,2639,1016,1623,2
+replication,Root 2,Lunar Diwali,2639,1016,1623,8
+replication,Root 2,Lunar Eid al-Adha,2639,2639,0,19
+replication,Root 2,Lunar Eid al-Fitr,2639,2639,0,14
+replication,Root 2,Lunar Ekadashi,2639,2639,0,188
+replication,Root 2,Lunar Good Friday,2639,2639,0,5
+replication,Root 2,Lunar Guru Purnima,2639,1016,1623,0
+replication,Root 2,Lunar Gyalpo Losar,2639,651,1988,3
+replication,Root 2,Lunar Hanukkah,2639,2639,0,1
+replication,Root 2,Lunar Holi,2639,1016,1623,0
+replication,Root 2,Lunar Laylat al-Qadr,2639,247,2392,1
+replication,Root 2,Lunar Maha Kumbh Mela,2639,41,2598,4
+replication,Root 2,Lunar Maha Shivaratri,2639,1016,1623,0
+replication,Root 2,Lunar Muharram,2639,2639,0,218
+replication,Root 2,Lunar New Year,2639,2639,0,11
+replication,Root 2,Lunar Orthodox Easter,2639,2639,0,5
+replication,Root 2,Lunar Passover,2639,2639,0,0
+replication,Root 2,Lunar Pentecost,2639,2639,0,10
+replication,Root 2,Lunar Purnima,2639,2639,0,5
+replication,Root 2,Lunar Ramadan,2639,2639,0,225
+replication,Root 2,Lunar Rosh Hashanah,2639,2639,0,19
+replication,Root 2,Lunar Sharad Navaratri,2639,1016,1623,1
+replication,Root 2,Lunar Vesak,2639,2639,0,0
+replication,Root 2,Lunar Western Easter,2639,2639,0,9
+replication,Root 2,Lunar Yom Kippur,2639,2639,0,22
+replication,Root 2,Makar Sankranti,2639,1016,1623,4
+replication,Root 3,Astro Jupiter retrograde,2640,2640,0,796
+replication,Root 3,Astro Jupiter turns direct,2640,2640,0,7
+replication,Root 3,Astro Jupiter turns retrograde,2640,2640,0,3
+replication,Root 3,Astro Mars retrograde,2640,2640,0,245
+replication,Root 3,Astro Mars turns direct,2640,2640,0,4
+replication,Root 3,Astro Mars turns retrograde,2640,2640,0,5
+replication,Root 3,Astro Mercury retrograde,2640,2640,0,505
+replication,Root 3,Astro Mercury turns direct,2640,2640,0,23
+replication,Root 3,Astro Mercury turns retrograde,2640,2640,0,28
+replication,Root 3,Astro Neptune retrograde,2640,2640,0,1150
+replication,Root 3,Astro Neptune turns direct,2640,2640,0,11
+replication,Root 3,Astro Neptune turns retrograde,2640,2640,0,9
+replication,Root 3,Astro Saturn retrograde,2640,2640,0,962
+replication,Root 3,Astro Saturn turns direct,2640,2640,0,11
+replication,Root 3,Astro Saturn turns retrograde,2640,2640,0,7
+replication,Root 3,Astro Sidereal ingress,2640,2640,0,332
+replication,Root 3,Astro Tropical ingress,2640,2640,0,345
+replication,Root 3,Astro Uranus retrograde,2640,2640,0,1090
+replication,Root 3,Astro Uranus turns direct,2640,2640,0,8
+replication,Root 3,Astro Uranus turns retrograde,2640,2640,0,8
+replication,Root 3,Astro Venus retrograde,2640,2640,0,193
+replication,Root 3,Astro Venus turns direct,2640,2640,0,6
+replication,Root 3,Astro Venus turns retrograde,2640,2640,0,4
+replication,Root 3,Christmas,2640,2640,0,7
+replication,Root 3,Dongzhi,2640,2640,0,6
+replication,Root 3,Lunar Amavasya,2640,2640,0,158
+replication,Root 3,Lunar Buddha Purnima,2640,1016,1624,0
+replication,Root 3,Lunar Chaitra Navaratri,2640,1016,1624,7
+replication,Root 3,Lunar Diwali,2640,1016,1624,6
+replication,Root 3,Lunar Eid al-Adha,2640,2640,0,11
+replication,Root 3,Lunar Eid al-Fitr,2640,2640,0,13
+replication,Root 3,Lunar Ekadashi,2640,2640,0,214
+replication,Root 3,Lunar Good Friday,2640,2640,0,2
+replication,Root 3,Lunar Guru Purnima,2640,1016,1624,0
+replication,Root 3,Lunar Gyalpo Losar,2640,651,1989,9
+replication,Root 3,Lunar Hanukkah,2640,2640,0,0
+replication,Root 3,Lunar Holi,2640,1016,1624,0
+replication,Root 3,Lunar Laylat al-Qadr,2640,246,2394,2
+replication,Root 3,Lunar Maha Kumbh Mela,2640,42,2598,5
+replication,Root 3,Lunar Maha Shivaratri,2640,1016,1624,0
+replication,Root 3,Lunar Muharram,2640,2640,0,218
+replication,Root 3,Lunar New Year,2640,2640,0,5
+replication,Root 3,Lunar Orthodox Easter,2640,2640,0,10
+replication,Root 3,Lunar Passover,2640,2640,0,0
+replication,Root 3,Lunar Pentecost,2640,2640,0,7
+replication,Root 3,Lunar Purnima,2640,2640,0,22
+replication,Root 3,Lunar Ramadan,2640,2640,0,220
+replication,Root 3,Lunar Rosh Hashanah,2640,2640,0,17
+replication,Root 3,Lunar Sharad Navaratri,2640,1016,1624,8
+replication,Root 3,Lunar Vesak,2640,2640,0,0
+replication,Root 3,Lunar Western Easter,2640,2640,0,9
+replication,Root 3,Lunar Yom Kippur,2640,2640,0,17
+replication,Root 3,Makar Sankranti,2640,1016,1624,3
+replication,Root 3/6/9,Astro Jupiter retrograde,7914,7914,0,2382
+replication,Root 3/6/9,Astro Jupiter turns direct,7914,7914,0,18
+replication,Root 3/6/9,Astro Jupiter turns retrograde,7914,7914,0,21
+replication,Root 3/6/9,Astro Mars retrograde,7914,7914,0,745
+replication,Root 3/6/9,Astro Mars turns direct,7914,7914,0,8
+replication,Root 3/6/9,Astro Mars turns retrograde,7914,7914,0,11
+replication,Root 3/6/9,Astro Mercury retrograde,7914,7914,0,1517
+replication,Root 3/6/9,Astro Mercury turns direct,7914,7914,0,75
+replication,Root 3/6/9,Astro Mercury turns retrograde,7914,7914,0,66
+replication,Root 3/6/9,Astro Neptune retrograde,7914,7914,0,3463
+replication,Root 3/6/9,Astro Neptune turns direct,7914,7914,0,23
+replication,Root 3/6/9,Astro Neptune turns retrograde,7914,7914,0,20
+replication,Root 3/6/9,Astro Saturn retrograde,7914,7914,0,2885
+replication,Root 3/6/9,Astro Saturn turns direct,7914,7914,0,25
+replication,Root 3/6/9,Astro Saturn turns retrograde,7914,7914,0,13
+replication,Root 3/6/9,Astro Sidereal ingress,7914,7914,0,1046
+replication,Root 3/6/9,Astro Tropical ingress,7914,7914,0,1005
+replication,Root 3/6/9,Astro Uranus retrograde,7914,7914,0,3275
+replication,Root 3/6/9,Astro Uranus turns direct,7914,7914,0,17
+replication,Root 3/6/9,Astro Uranus turns retrograde,7914,7914,0,24
+replication,Root 3/6/9,Astro Venus retrograde,7914,7914,0,575
+replication,Root 3/6/9,Astro Venus turns direct,7914,7914,0,14
+replication,Root 3/6/9,Astro Venus turns retrograde,7914,7914,0,12
+replication,Root 3/6/9,Christmas,7914,7914,0,22
+replication,Root 3/6/9,Dongzhi,7914,7914,0,21
+replication,Root 3/6/9,Lunar Amavasya,7914,7914,0,263
+replication,Root 3/6/9,Lunar Buddha Purnima,7914,3044,4870,7
+replication,Root 3/6/9,Lunar Chaitra Navaratri,7914,3044,4870,9
+replication,Root 3/6/9,Lunar Diwali,7914,3044,4870,6
+replication,Root 3/6/9,Lunar Eid al-Adha,7914,7914,0,22
+replication,Root 3/6/9,Lunar Eid al-Fitr,7914,7914,0,22
+replication,Root 3/6/9,Lunar Ekadashi,7914,7914,0,526
+replication,Root 3/6/9,Lunar Good Friday,7914,7914,0,19
+replication,Root 3/6/9,Lunar Guru Purnima,7914,3044,4870,6
+replication,Root 3/6/9,Lunar Gyalpo Losar,7914,1949,5965,10
+replication,Root 3/6/9,Lunar Hanukkah,7914,7914,0,19
+replication,Root 3/6/9,Lunar Holi,7914,3044,4870,10
+replication,Root 3/6/9,Lunar Laylat al-Qadr,7914,731,7183,2
+replication,Root 3/6/9,Lunar Maha Kumbh Mela,7914,122,7792,15
+replication,Root 3/6/9,Lunar Maha Shivaratri,7914,3044,4870,12
+replication,Root 3/6/9,Lunar Muharram,7914,7914,0,658
+replication,Root 3/6/9,Lunar New Year,7914,7914,0,19
+replication,Root 3/6/9,Lunar Orthodox Easter,7914,7914,0,26
+replication,Root 3/6/9,Lunar Passover,7914,7914,0,21
+replication,Root 3/6/9,Lunar Pentecost,7914,7914,0,21
+replication,Root 3/6/9,Lunar Purnima,7914,7914,0,273
+replication,Root 3/6/9,Lunar Ramadan,7914,7914,0,657
+replication,Root 3/6/9,Lunar Rosh Hashanah,7914,7914,0,20
+replication,Root 3/6/9,Lunar Sharad Navaratri,7914,3044,4870,8
+replication,Root 3/6/9,Lunar Vesak,7914,7914,0,24
+replication,Root 3/6/9,Lunar Western Easter,7914,7914,0,25
+replication,Root 3/6/9,Lunar Yom Kippur,7914,7914,0,21
+replication,Root 3/6/9,Makar Sankranti,7914,3044,4870,7
+replication,Root 4,Astro Jupiter retrograde,2640,2640,0,795
+replication,Root 4,Astro Jupiter turns direct,2640,2640,0,7
+replication,Root 4,Astro Jupiter turns retrograde,2640,2640,0,4
+replication,Root 4,Astro Mars retrograde,2640,2640,0,247
+replication,Root 4,Astro Mars turns direct,2640,2640,0,2
+replication,Root 4,Astro Mars turns retrograde,2640,2640,0,4
+replication,Root 4,Astro Mercury retrograde,2640,2640,0,510
+replication,Root 4,Astro Mercury turns direct,2640,2640,0,25
+replication,Root 4,Astro Mercury turns retrograde,2640,2640,0,21
+replication,Root 4,Astro Neptune retrograde,2640,2640,0,1148
+replication,Root 4,Astro Neptune turns direct,2640,2640,0,9
+replication,Root 4,Astro Neptune turns retrograde,2640,2640,0,10
+replication,Root 4,Astro Saturn retrograde,2640,2640,0,963
+replication,Root 4,Astro Saturn turns direct,2640,2640,0,3
+replication,Root 4,Astro Saturn turns retrograde,2640,2640,0,7
+replication,Root 4,Astro Sidereal ingress,2640,2640,0,346
+replication,Root 4,Astro Tropical ingress,2640,2640,0,350
+replication,Root 4,Astro Uranus retrograde,2640,2640,0,1093
+replication,Root 4,Astro Uranus turns direct,2640,2640,0,6
+replication,Root 4,Astro Uranus turns retrograde,2640,2640,0,8
+replication,Root 4,Astro Venus retrograde,2640,2640,0,193
+replication,Root 4,Astro Venus turns direct,2640,2640,0,4
+replication,Root 4,Astro Venus turns retrograde,2640,2640,0,4
+replication,Root 4,Christmas,2640,2640,0,7
+replication,Root 4,Dongzhi,2640,2640,0,7
+replication,Root 4,Lunar Amavasya,2640,2640,0,90
+replication,Root 4,Lunar Buddha Purnima,2640,1013,1627,0
+replication,Root 4,Lunar Chaitra Navaratri,2640,1013,1627,4
+replication,Root 4,Lunar Diwali,2640,1013,1627,7
+replication,Root 4,Lunar Eid al-Adha,2640,2640,0,9
+replication,Root 4,Lunar Eid al-Fitr,2640,2640,0,14
+replication,Root 4,Lunar Ekadashi,2640,2640,0,183
+replication,Root 4,Lunar Good Friday,2640,2640,0,6
+replication,Root 4,Lunar Guru Purnima,2640,1013,1627,0
+replication,Root 4,Lunar Gyalpo Losar,2640,648,1992,3
+replication,Root 4,Lunar Hanukkah,2640,2640,0,0
+replication,Root 4,Lunar Holi,2640,1013,1627,0
+replication,Root 4,Lunar Laylat al-Qadr,2640,243,2397,1
+replication,Root 4,Lunar Maha Kumbh Mela,2640,41,2599,5
+replication,Root 4,Lunar Maha Shivaratri,2640,1013,1627,0
+replication,Root 4,Lunar Muharram,2640,2640,0,219
+replication,Root 4,Lunar New Year,2640,2640,0,0
+replication,Root 4,Lunar Orthodox Easter,2640,2640,0,9
+replication,Root 4,Lunar Passover,2640,2640,0,3
+replication,Root 4,Lunar Pentecost,2640,2640,0,6
+replication,Root 4,Lunar Purnima,2640,2640,0,58
+replication,Root 4,Lunar Ramadan,2640,2640,0,221
+replication,Root 4,Lunar Rosh Hashanah,2640,2640,0,12
+replication,Root 4,Lunar Sharad Navaratri,2640,1013,1627,11
+replication,Root 4,Lunar Vesak,2640,2640,0,3
+replication,Root 4,Lunar Western Easter,2640,2640,0,5
+replication,Root 4,Lunar Yom Kippur,2640,2640,0,8
+replication,Root 4,Makar Sankranti,2640,1013,1627,4
+replication,Root 5,Astro Jupiter retrograde,2639,2639,0,790
+replication,Root 5,Astro Jupiter turns direct,2639,2639,0,7
+replication,Root 5,Astro Jupiter turns retrograde,2639,2639,0,6
+replication,Root 5,Astro Mars retrograde,2639,2639,0,249
+replication,Root 5,Astro Mars turns direct,2639,2639,0,4
+replication,Root 5,Astro Mars turns retrograde,2639,2639,0,2
+replication,Root 5,Astro Mercury retrograde,2639,2639,0,507
+replication,Root 5,Astro Mercury turns direct,2639,2639,0,21
+replication,Root 5,Astro Mercury turns retrograde,2639,2639,0,26
+replication,Root 5,Astro Neptune retrograde,2639,2639,0,1152
+replication,Root 5,Astro Neptune turns direct,2639,2639,0,5
+replication,Root 5,Astro Neptune turns retrograde,2639,2639,0,8
+replication,Root 5,Astro Saturn retrograde,2639,2639,0,969
+replication,Root 5,Astro Saturn turns direct,2639,2639,0,9
+replication,Root 5,Astro Saturn turns retrograde,2639,2639,0,7
+replication,Root 5,Astro Sidereal ingress,2639,2639,0,325
+replication,Root 5,Astro Tropical ingress,2639,2639,0,334
+replication,Root 5,Astro Uranus retrograde,2639,2639,0,1090
+replication,Root 5,Astro Uranus turns direct,2639,2639,0,10
+replication,Root 5,Astro Uranus turns retrograde,2639,2639,0,5
+replication,Root 5,Astro Venus retrograde,2639,2639,0,194
+replication,Root 5,Astro Venus turns direct,2639,2639,0,5
+replication,Root 5,Astro Venus turns retrograde,2639,2639,0,4
+replication,Root 5,Christmas,2639,2639,0,7
+replication,Root 5,Dongzhi,2639,2639,0,8
+replication,Root 5,Lunar Amavasya,2639,2639,0,21
+replication,Root 5,Lunar Buddha Purnima,2639,1013,1626,0
+replication,Root 5,Lunar Chaitra Navaratri,2639,1013,1626,10
+replication,Root 5,Lunar Diwali,2639,1013,1626,0
+replication,Root 5,Lunar Eid al-Adha,2639,2639,0,4
+replication,Root 5,Lunar Eid al-Fitr,2639,2639,0,10
+replication,Root 5,Lunar Ekadashi,2639,2639,0,139
+replication,Root 5,Lunar Good Friday,2639,2639,0,5
+replication,Root 5,Lunar Guru Purnima,2639,1013,1626,0
+replication,Root 5,Lunar Gyalpo Losar,2639,647,1992,0
+replication,Root 5,Lunar Hanukkah,2639,2639,0,3
+replication,Root 5,Lunar Holi,2639,1013,1626,0
+replication,Root 5,Lunar Laylat al-Qadr,2639,241,2398,0
+replication,Root 5,Lunar Maha Kumbh Mela,2639,42,2597,6
+replication,Root 5,Lunar Maha Shivaratri,2639,1013,1626,0
+replication,Root 5,Lunar Muharram,2639,2639,0,217
+replication,Root 5,Lunar New Year,2639,2639,0,0
+replication,Root 5,Lunar Orthodox Easter,2639,2639,0,9
+replication,Root 5,Lunar Passover,2639,2639,0,11
+replication,Root 5,Lunar Pentecost,2639,2639,0,7
+replication,Root 5,Lunar Purnima,2639,2639,0,141
+replication,Root 5,Lunar Ramadan,2639,2639,0,221
+replication,Root 5,Lunar Rosh Hashanah,2639,2639,0,7
+replication,Root 5,Lunar Sharad Navaratri,2639,1013,1626,5
+replication,Root 5,Lunar Vesak,2639,2639,0,11
+replication,Root 5,Lunar Western Easter,2639,2639,0,3
+replication,Root 5,Lunar Yom Kippur,2639,2639,0,2
+replication,Root 5,Makar Sankranti,2639,1013,1626,2
+replication,Root 6,Astro Jupiter retrograde,2638,2638,0,790
+replication,Root 6,Astro Jupiter turns direct,2638,2638,0,6
+replication,Root 6,Astro Jupiter turns retrograde,2638,2638,0,11
+replication,Root 6,Astro Mars retrograde,2638,2638,0,251
+replication,Root 6,Astro Mars turns direct,2638,2638,0,1
+replication,Root 6,Astro Mars turns retrograde,2638,2638,0,3
+replication,Root 6,Astro Mercury retrograde,2638,2638,0,511
+replication,Root 6,Astro Mercury turns direct,2638,2638,0,25
+replication,Root 6,Astro Mercury turns retrograde,2638,2638,0,18
+replication,Root 6,Astro Neptune retrograde,2638,2638,0,1157
+replication,Root 6,Astro Neptune turns direct,2638,2638,0,5
+replication,Root 6,Astro Neptune turns retrograde,2638,2638,0,4
+replication,Root 6,Astro Saturn retrograde,2638,2638,0,959
+replication,Root 6,Astro Saturn turns direct,2638,2638,0,7
+replication,Root 6,Astro Saturn turns retrograde,2638,2638,0,4
+replication,Root 6,Astro Sidereal ingress,2638,2638,0,351
+replication,Root 6,Astro Tropical ingress,2638,2638,0,344
+replication,Root 6,Astro Uranus retrograde,2638,2638,0,1093
+replication,Root 6,Astro Uranus turns direct,2638,2638,0,4
+replication,Root 6,Astro Uranus turns retrograde,2638,2638,0,6
+replication,Root 6,Astro Venus retrograde,2638,2638,0,190
+replication,Root 6,Astro Venus turns direct,2638,2638,0,3
+replication,Root 6,Astro Venus turns retrograde,2638,2638,0,4
+replication,Root 6,Christmas,2638,2638,0,7
+replication,Root 6,Dongzhi,2638,2638,0,8
+replication,Root 6,Lunar Amavasya,2638,2638,0,2
+replication,Root 6,Lunar Buddha Purnima,2638,1012,1626,1
+replication,Root 6,Lunar Chaitra Navaratri,2638,1012,1626,2
+replication,Root 6,Lunar Diwali,2638,1012,1626,0
+replication,Root 6,Lunar Eid al-Adha,2638,2638,0,2
+replication,Root 6,Lunar Eid al-Fitr,2638,2638,0,4
+replication,Root 6,Lunar Ekadashi,2638,2638,0,156
+replication,Root 6,Lunar Good Friday,2638,2638,0,8
+replication,Root 6,Lunar Guru Purnima,2638,1012,1626,3
+replication,Root 6,Lunar Gyalpo Losar,2638,647,1991,0
+replication,Root 6,Lunar Hanukkah,2638,2638,0,6
+replication,Root 6,Lunar Holi,2638,1012,1626,0
+replication,Root 6,Lunar Laylat al-Qadr,2638,240,2398,0
+replication,Root 6,Lunar Maha Kumbh Mela,2638,40,2598,5
+replication,Root 6,Lunar Maha Shivaratri,2638,1012,1626,0
+replication,Root 6,Lunar Muharram,2638,2638,0,218
+replication,Root 6,Lunar New Year,2638,2638,0,0
+replication,Root 6,Lunar Orthodox Easter,2638,2638,0,10
+replication,Root 6,Lunar Passover,2638,2638,0,15
+replication,Root 6,Lunar Pentecost,2638,2638,0,4
+replication,Root 6,Lunar Purnima,2638,2638,0,202
+replication,Root 6,Lunar Ramadan,2638,2638,0,222
+replication,Root 6,Lunar Rosh Hashanah,2638,2638,0,2
+replication,Root 6,Lunar Sharad Navaratri,2638,1012,1626,0
+replication,Root 6,Lunar Vesak,2638,2638,0,19
+replication,Root 6,Lunar Western Easter,2638,2638,0,6
+replication,Root 6,Lunar Yom Kippur,2638,2638,0,0
+replication,Root 6,Makar Sankranti,2638,1012,1626,2
+replication,Root 7,Astro Jupiter retrograde,2636,2636,0,794
+replication,Root 7,Astro Jupiter turns direct,2636,2636,0,8
+replication,Root 7,Astro Jupiter turns retrograde,2636,2636,0,8
+replication,Root 7,Astro Mars retrograde,2636,2636,0,254
+replication,Root 7,Astro Mars turns direct,2636,2636,0,2
+replication,Root 7,Astro Mars turns retrograde,2636,2636,0,4
+replication,Root 7,Astro Mercury retrograde,2636,2636,0,510
+replication,Root 7,Astro Mercury turns direct,2636,2636,0,20
+replication,Root 7,Astro Mercury turns retrograde,2636,2636,0,22
+replication,Root 7,Astro Neptune retrograde,2636,2636,0,1157
+replication,Root 7,Astro Neptune turns direct,2636,2636,0,10
+replication,Root 7,Astro Neptune turns retrograde,2636,2636,0,6
+replication,Root 7,Astro Saturn retrograde,2636,2636,0,963
+replication,Root 7,Astro Saturn turns direct,2636,2636,0,6
+replication,Root 7,Astro Saturn turns retrograde,2636,2636,0,10
+replication,Root 7,Astro Sidereal ingress,2636,2636,0,333
+replication,Root 7,Astro Tropical ingress,2636,2636,0,349
+replication,Root 7,Astro Uranus retrograde,2636,2636,0,1098
+replication,Root 7,Astro Uranus turns direct,2636,2636,0,8
+replication,Root 7,Astro Uranus turns retrograde,2636,2636,0,10
+replication,Root 7,Astro Venus retrograde,2636,2636,0,190
+replication,Root 7,Astro Venus turns direct,2636,2636,0,5
+replication,Root 7,Astro Venus turns retrograde,2636,2636,0,5
+replication,Root 7,Christmas,2636,2636,0,7
+replication,Root 7,Dongzhi,2636,2636,0,7
+replication,Root 7,Lunar Amavasya,2636,2636,0,13
+replication,Root 7,Lunar Buddha Purnima,2636,1013,1623,4
+replication,Root 7,Lunar Chaitra Navaratri,2636,1013,1623,0
+replication,Root 7,Lunar Diwali,2636,1013,1623,0
+replication,Root 7,Lunar Eid al-Adha,2636,2636,0,1
+replication,Root 7,Lunar Eid al-Fitr,2636,2636,0,1
+replication,Root 7,Lunar Ekadashi,2636,2636,0,199
+replication,Root 7,Lunar Good Friday,2636,2636,0,10
+replication,Root 7,Lunar Guru Purnima,2636,1013,1623,3
+replication,Root 7,Lunar Gyalpo Losar,2636,648,1988,0
+replication,Root 7,Lunar Hanukkah,2636,2636,0,17
+replication,Root 7,Lunar Holi,2636,1013,1623,7
+replication,Root 7,Lunar Laylat al-Qadr,2636,242,2394,0
+replication,Root 7,Lunar Maha Kumbh Mela,2636,41,2595,5
+replication,Root 7,Lunar Maha Shivaratri,2636,1013,1623,0
+replication,Root 7,Lunar Muharram,2636,2636,0,219
+replication,Root 7,Lunar New Year,2636,2636,0,7
+replication,Root 7,Lunar Orthodox Easter,2636,2636,0,9
+replication,Root 7,Lunar Passover,2636,2636,0,16
+replication,Root 7,Lunar Pentecost,2636,2636,0,4
+replication,Root 7,Lunar Purnima,2636,2636,0,192
+replication,Root 7,Lunar Ramadan,2636,2636,0,220
+replication,Root 7,Lunar Rosh Hashanah,2636,2636,0,0
+replication,Root 7,Lunar Sharad Navaratri,2636,1013,1623,0
+replication,Root 7,Lunar Vesak,2636,2636,0,16
+replication,Root 7,Lunar Western Easter,2636,2636,0,7
+replication,Root 7,Lunar Yom Kippur,2636,2636,0,0
+replication,Root 7,Makar Sankranti,2636,1013,1623,3
+replication,Root 8,Astro Jupiter retrograde,2636,2636,0,796
+replication,Root 8,Astro Jupiter turns direct,2636,2636,0,8
+replication,Root 8,Astro Jupiter turns retrograde,2636,2636,0,7
+replication,Root 8,Astro Mars retrograde,2636,2636,0,252
+replication,Root 8,Astro Mars turns direct,2636,2636,0,5
+replication,Root 8,Astro Mars turns retrograde,2636,2636,0,3
+replication,Root 8,Astro Mercury retrograde,2636,2636,0,511
+replication,Root 8,Astro Mercury turns direct,2636,2636,0,23
+replication,Root 8,Astro Mercury turns retrograde,2636,2636,0,20
+replication,Root 8,Astro Neptune retrograde,2636,2636,0,1156
+replication,Root 8,Astro Neptune turns direct,2636,2636,0,8
+replication,Root 8,Astro Neptune turns retrograde,2636,2636,0,10
+replication,Root 8,Astro Saturn retrograde,2636,2636,0,965
+replication,Root 8,Astro Saturn turns direct,2636,2636,0,9
+replication,Root 8,Astro Saturn turns retrograde,2636,2636,0,9
+replication,Root 8,Astro Sidereal ingress,2636,2636,0,334
+replication,Root 8,Astro Tropical ingress,2636,2636,0,347
+replication,Root 8,Astro Uranus retrograde,2636,2636,0,1094
+replication,Root 8,Astro Uranus turns direct,2636,2636,0,8
+replication,Root 8,Astro Uranus turns retrograde,2636,2636,0,5
+replication,Root 8,Astro Venus retrograde,2636,2636,0,190
+replication,Root 8,Astro Venus turns direct,2636,2636,0,4
+replication,Root 8,Astro Venus turns retrograde,2636,2636,0,5
+replication,Root 8,Christmas,2636,2636,0,7
+replication,Root 8,Dongzhi,2636,2636,0,7
+replication,Root 8,Lunar Amavasya,2636,2636,0,37
+replication,Root 8,Lunar Buddha Purnima,2636,1015,1621,11
+replication,Root 8,Lunar Chaitra Navaratri,2636,1015,1621,0
+replication,Root 8,Lunar Diwali,2636,1015,1621,0
+replication,Root 8,Lunar Eid al-Adha,2636,2636,0,3
+replication,Root 8,Lunar Eid al-Fitr,2636,2636,0,1
+replication,Root 8,Lunar Ekadashi,2636,2636,0,208
+replication,Root 8,Lunar Good Friday,2636,2636,0,11
+replication,Root 8,Lunar Guru Purnima,2636,1015,1621,14
+replication,Root 8,Lunar Gyalpo Losar,2636,650,1986,0
+replication,Root 8,Lunar Hanukkah,2636,2636,0,20
+replication,Root 8,Lunar Holi,2636,1015,1621,7
+replication,Root 8,Lunar Laylat al-Qadr,2636,243,2393,0
+replication,Root 8,Lunar Maha Kumbh Mela,2636,39,2597,5
+replication,Root 8,Lunar Maha Shivaratri,2636,1015,1621,4
+replication,Root 8,Lunar Muharram,2636,2636,0,226
+replication,Root 8,Lunar New Year,2636,2636,0,12
+replication,Root 8,Lunar Orthodox Easter,2636,2636,0,4
+replication,Root 8,Lunar Passover,2636,2636,0,14
+replication,Root 8,Lunar Pentecost,2636,2636,0,8
+replication,Root 8,Lunar Purnima,2636,2636,0,131
+replication,Root 8,Lunar Ramadan,2636,2636,0,221
+replication,Root 8,Lunar Rosh Hashanah,2636,2636,0,0
+replication,Root 8,Lunar Sharad Navaratri,2636,1015,1621,0
+replication,Root 8,Lunar Vesak,2636,2636,0,11
+replication,Root 8,Lunar Western Easter,2636,2636,0,7
+replication,Root 8,Lunar Yom Kippur,2636,2636,0,0
+replication,Root 8,Makar Sankranti,2636,1015,1621,3
+replication,Root 9,Astro Jupiter retrograde,2636,2636,0,796
+replication,Root 9,Astro Jupiter turns direct,2636,2636,0,5
+replication,Root 9,Astro Jupiter turns retrograde,2636,2636,0,7
+replication,Root 9,Astro Mars retrograde,2636,2636,0,249
+replication,Root 9,Astro Mars turns direct,2636,2636,0,3
+replication,Root 9,Astro Mars turns retrograde,2636,2636,0,3
+replication,Root 9,Astro Mercury retrograde,2636,2636,0,501
+replication,Root 9,Astro Mercury turns direct,2636,2636,0,27
+replication,Root 9,Astro Mercury turns retrograde,2636,2636,0,20
+replication,Root 9,Astro Neptune retrograde,2636,2636,0,1156
+replication,Root 9,Astro Neptune turns direct,2636,2636,0,7
+replication,Root 9,Astro Neptune turns retrograde,2636,2636,0,7
+replication,Root 9,Astro Saturn retrograde,2636,2636,0,964
+replication,Root 9,Astro Saturn turns direct,2636,2636,0,7
+replication,Root 9,Astro Saturn turns retrograde,2636,2636,0,2
+replication,Root 9,Astro Sidereal ingress,2636,2636,0,363
+replication,Root 9,Astro Tropical ingress,2636,2636,0,316
+replication,Root 9,Astro Uranus retrograde,2636,2636,0,1092
+replication,Root 9,Astro Uranus turns direct,2636,2636,0,5
+replication,Root 9,Astro Uranus turns retrograde,2636,2636,0,10
+replication,Root 9,Astro Venus retrograde,2636,2636,0,192
+replication,Root 9,Astro Venus turns direct,2636,2636,0,5
+replication,Root 9,Astro Venus turns retrograde,2636,2636,0,4
+replication,Root 9,Christmas,2636,2636,0,8
+replication,Root 9,Dongzhi,2636,2636,0,7
+replication,Root 9,Lunar Amavasya,2636,2636,0,103
+replication,Root 9,Lunar Buddha Purnima,2636,1016,1620,6
+replication,Root 9,Lunar Chaitra Navaratri,2636,1016,1620,0
+replication,Root 9,Lunar Diwali,2636,1016,1620,0
+replication,Root 9,Lunar Eid al-Adha,2636,2636,0,9
+replication,Root 9,Lunar Eid al-Fitr,2636,2636,0,5
+replication,Root 9,Lunar Ekadashi,2636,2636,0,156
+replication,Root 9,Lunar Good Friday,2636,2636,0,9
+replication,Root 9,Lunar Guru Purnima,2636,1016,1620,3
+replication,Root 9,Lunar Gyalpo Losar,2636,651,1985,1
+replication,Root 9,Lunar Hanukkah,2636,2636,0,13
+replication,Root 9,Lunar Holi,2636,1016,1620,10
+replication,Root 9,Lunar Laylat al-Qadr,2636,245,2391,0
+replication,Root 9,Lunar Maha Kumbh Mela,2636,40,2596,5
+replication,Root 9,Lunar Maha Shivaratri,2636,1016,1620,12
+replication,Root 9,Lunar Muharram,2636,2636,0,222
+replication,Root 9,Lunar New Year,2636,2636,0,14
+replication,Root 9,Lunar Orthodox Easter,2636,2636,0,6
+replication,Root 9,Lunar Passover,2636,2636,0,6
+replication,Root 9,Lunar Pentecost,2636,2636,0,10
+replication,Root 9,Lunar Purnima,2636,2636,0,49
+replication,Root 9,Lunar Ramadan,2636,2636,0,215
+replication,Root 9,Lunar Rosh Hashanah,2636,2636,0,1
+replication,Root 9,Lunar Sharad Navaratri,2636,1016,1620,0
+replication,Root 9,Lunar Vesak,2636,2636,0,5
+replication,Root 9,Lunar Western Easter,2636,2636,0,10
+replication,Root 9,Lunar Yom Kippur,2636,2636,0,4
+replication,Root 9,Makar Sankranti,2636,1016,1620,2
+replication,Year AAAA,Astro Jupiter retrograde,0,0,0,0
+replication,Year AAAA,Astro Jupiter turns direct,0,0,0,0
+replication,Year AAAA,Astro Jupiter turns retrograde,0,0,0,0
+replication,Year AAAA,Astro Mars retrograde,0,0,0,0
+replication,Year AAAA,Astro Mars turns direct,0,0,0,0
+replication,Year AAAA,Astro Mars turns retrograde,0,0,0,0
+replication,Year AAAA,Astro Mercury retrograde,0,0,0,0
+replication,Year AAAA,Astro Mercury turns direct,0,0,0,0
+replication,Year AAAA,Astro Mercury turns retrograde,0,0,0,0
+replication,Year AAAA,Astro Neptune retrograde,0,0,0,0
+replication,Year AAAA,Astro Neptune turns direct,0,0,0,0
+replication,Year AAAA,Astro Neptune turns retrograde,0,0,0,0
+replication,Year AAAA,Astro Saturn retrograde,0,0,0,0
+replication,Year AAAA,Astro Saturn turns direct,0,0,0,0
+replication,Year AAAA,Astro Saturn turns retrograde,0,0,0,0
+replication,Year AAAA,Astro Sidereal ingress,0,0,0,0
+replication,Year AAAA,Astro Tropical ingress,0,0,0,0
+replication,Year AAAA,Astro Uranus retrograde,0,0,0,0
+replication,Year AAAA,Astro Uranus turns direct,0,0,0,0
+replication,Year AAAA,Astro Uranus turns retrograde,0,0,0,0
+replication,Year AAAA,Astro Venus retrograde,0,0,0,0
+replication,Year AAAA,Astro Venus turns direct,0,0,0,0
+replication,Year AAAA,Astro Venus turns retrograde,0,0,0,0
+replication,Year AAAA,Christmas,0,0,0,0
+replication,Year AAAA,Dongzhi,0,0,0,0
+replication,Year AAAA,Lunar Amavasya,0,0,0,0
+replication,Year AAAA,Lunar Buddha Purnima,0,0,0,0
+replication,Year AAAA,Lunar Chaitra Navaratri,0,0,0,0
+replication,Year AAAA,Lunar Diwali,0,0,0,0
+replication,Year AAAA,Lunar Eid al-Adha,0,0,0,0
+replication,Year AAAA,Lunar Eid al-Fitr,0,0,0,0
+replication,Year AAAA,Lunar Ekadashi,0,0,0,0
+replication,Year AAAA,Lunar Good Friday,0,0,0,0
+replication,Year AAAA,Lunar Guru Purnima,0,0,0,0
+replication,Year AAAA,Lunar Gyalpo Losar,0,0,0,0
+replication,Year AAAA,Lunar Hanukkah,0,0,0,0
+replication,Year AAAA,Lunar Holi,0,0,0,0
+replication,Year AAAA,Lunar Laylat al-Qadr,0,0,0,0
+replication,Year AAAA,Lunar Maha Kumbh Mela,0,0,0,0
+replication,Year AAAA,Lunar Maha Shivaratri,0,0,0,0
+replication,Year AAAA,Lunar Muharram,0,0,0,0
+replication,Year AAAA,Lunar New Year,0,0,0,0
+replication,Year AAAA,Lunar Orthodox Easter,0,0,0,0
+replication,Year AAAA,Lunar Passover,0,0,0,0
+replication,Year AAAA,Lunar Pentecost,0,0,0,0
+replication,Year AAAA,Lunar Purnima,0,0,0,0
+replication,Year AAAA,Lunar Ramadan,0,0,0,0
+replication,Year AAAA,Lunar Rosh Hashanah,0,0,0,0
+replication,Year AAAA,Lunar Sharad Navaratri,0,0,0,0
+replication,Year AAAA,Lunar Vesak,0,0,0,0
+replication,Year AAAA,Lunar Western Easter,0,0,0,0
+replication,Year AAAA,Lunar Yom Kippur,0,0,0,0
+replication,Year AAAA,Makar Sankranti,0,0,0,0
+replication,Year ABAB,Astro Jupiter retrograde,366,366,0,121
+replication,Year ABAB,Astro Jupiter turns direct,366,366,0,1
+replication,Year ABAB,Astro Jupiter turns retrograde,366,366,0,1
+replication,Year ABAB,Astro Mars retrograde,366,366,0,65
+replication,Year ABAB,Astro Mars turns direct,366,366,0,1
+replication,Year ABAB,Astro Mars turns retrograde,366,366,0,1
+replication,Year ABAB,Astro Mercury retrograde,366,366,0,67
+replication,Year ABAB,Astro Mercury turns direct,366,366,0,3
+replication,Year ABAB,Astro Mercury turns retrograde,366,366,0,3
+replication,Year ABAB,Astro Neptune retrograde,366,366,0,159
+replication,Year ABAB,Astro Neptune turns direct,366,366,0,1
+replication,Year ABAB,Astro Neptune turns retrograde,366,366,0,1
+replication,Year ABAB,Astro Saturn retrograde,366,366,0,141
+replication,Year ABAB,Astro Saturn turns direct,366,366,0,1
+replication,Year ABAB,Astro Saturn turns retrograde,366,366,0,1
+replication,Year ABAB,Astro Sidereal ingress,366,366,0,43
+replication,Year ABAB,Astro Tropical ingress,366,366,0,45
+replication,Year ABAB,Astro Uranus retrograde,366,366,0,148
+replication,Year ABAB,Astro Uranus turns direct,366,366,0,1
+replication,Year ABAB,Astro Uranus turns retrograde,366,366,0,1
+replication,Year ABAB,Astro Venus retrograde,366,366,0,43
+replication,Year ABAB,Astro Venus turns direct,366,366,0,1
+replication,Year ABAB,Astro Venus turns retrograde,366,366,0,1
+replication,Year ABAB,Christmas,366,366,0,1
+replication,Year ABAB,Dongzhi,366,366,0,1
+replication,Year ABAB,Lunar Amavasya,366,366,0,13
+replication,Year ABAB,Lunar Buddha Purnima,366,366,0,1
+replication,Year ABAB,Lunar Chaitra Navaratri,366,366,0,1
+replication,Year ABAB,Lunar Diwali,366,366,0,1
+replication,Year ABAB,Lunar Eid al-Adha,366,366,0,1
+replication,Year ABAB,Lunar Eid al-Fitr,366,366,0,1
+replication,Year ABAB,Lunar Ekadashi,366,366,0,26
+replication,Year ABAB,Lunar Good Friday,366,366,0,1
+replication,Year ABAB,Lunar Guru Purnima,366,366,0,1
+replication,Year ABAB,Lunar Gyalpo Losar,366,366,0,1
+replication,Year ABAB,Lunar Hanukkah,366,366,0,1
+replication,Year ABAB,Lunar Holi,366,366,0,1
+replication,Year ABAB,Lunar Laylat al-Qadr,366,366,0,1
+replication,Year ABAB,Lunar Maha Kumbh Mela,366,0,366,0
+replication,Year ABAB,Lunar Maha Shivaratri,366,366,0,1
+replication,Year ABAB,Lunar Muharram,366,366,0,29
+replication,Year ABAB,Lunar New Year,366,366,0,1
+replication,Year ABAB,Lunar Orthodox Easter,366,366,0,1
+replication,Year ABAB,Lunar Passover,366,366,0,1
+replication,Year ABAB,Lunar Pentecost,366,366,0,1
+replication,Year ABAB,Lunar Purnima,366,366,0,13
+replication,Year ABAB,Lunar Ramadan,366,366,0,30
+replication,Year ABAB,Lunar Rosh Hashanah,366,366,0,1
+replication,Year ABAB,Lunar Sharad Navaratri,366,366,0,1
+replication,Year ABAB,Lunar Vesak,366,366,0,1
+replication,Year ABAB,Lunar Western Easter,366,366,0,1
+replication,Year ABAB,Lunar Yom Kippur,366,366,0,1
+replication,Year ABAB,Makar Sankranti,366,366,0,1
+extended,1/1,Astro Jupiter retrograde,95,95,0,28
+extended,1/1,Astro Jupiter turns direct,95,95,0,0
+extended,1/1,Astro Jupiter turns retrograde,95,95,0,0
+extended,1/1,Astro Mars retrograde,95,95,0,12
+extended,1/1,Astro Mars turns direct,95,95,0,1
+extended,1/1,Astro Mars turns retrograde,95,95,0,0
+extended,1/1,Astro Mercury retrograde,95,95,0,17
+extended,1/1,Astro Mercury turns direct,95,95,0,0
+extended,1/1,Astro Mercury turns retrograde,95,95,0,1
+extended,1/1,Astro Neptune retrograde,95,95,0,11
+extended,1/1,Astro Neptune turns direct,95,95,0,0
+extended,1/1,Astro Neptune turns retrograde,95,95,0,1
+extended,1/1,Astro Saturn retrograde,95,95,0,30
+extended,1/1,Astro Saturn turns direct,95,95,0,0
+extended,1/1,Astro Saturn turns retrograde,95,95,0,0
+extended,1/1,Astro Sidereal ingress,95,95,0,12
+extended,1/1,Astro Tropical ingress,95,95,0,14
+extended,1/1,Astro Uranus retrograde,95,95,0,43
+extended,1/1,Astro Uranus turns direct,95,95,0,0
+extended,1/1,Astro Uranus turns retrograde,95,95,0,0
+extended,1/1,Astro Venus retrograde,95,95,0,6
+extended,1/1,Astro Venus turns direct,95,95,0,0
+extended,1/1,Astro Venus turns retrograde,95,95,0,0
+extended,1/1,Christmas,95,95,0,0
+extended,1/1,Dongzhi,95,95,0,0
+extended,1/1,Lunar Amavasya,95,95,0,5
+extended,1/1,Lunar Buddha Purnima,95,26,69,0
+extended,1/1,Lunar Chaitra Navaratri,95,26,69,0
+extended,1/1,Lunar Diwali,95,26,69,0
+extended,1/1,Lunar Eid al-Adha,95,95,0,0
+extended,1/1,Lunar Eid al-Fitr,95,95,0,1
+extended,1/1,Lunar Ekadashi,95,95,0,7
+extended,1/1,Lunar Good Friday,95,95,0,0
+extended,1/1,Lunar Guru Purnima,95,26,69,0
+extended,1/1,Lunar Gyalpo Losar,95,17,78,0
+extended,1/1,Lunar Hanukkah,95,95,0,0
+extended,1/1,Lunar Holi,95,26,69,0
+extended,1/1,Lunar Laylat al-Qadr,95,7,88,0
+extended,1/1,Lunar Maha Kumbh Mela,95,1,94,0
+extended,1/1,Lunar Maha Shivaratri,95,26,69,0
+extended,1/1,Lunar Muharram,95,95,0,8
+extended,1/1,Lunar New Year,95,95,0,0
+extended,1/1,Lunar Orthodox Easter,95,95,0,0
+extended,1/1,Lunar Passover,95,95,0,0
+extended,1/1,Lunar Pentecost,95,95,0,0
+extended,1/1,Lunar Purnima,95,95,0,1
+extended,1/1,Lunar Ramadan,95,95,0,8
+extended,1/1,Lunar Rosh Hashanah,95,95,0,0
+extended,1/1,Lunar Sharad Navaratri,95,26,69,0
+extended,1/1,Lunar Vesak,95,95,0,0
+extended,1/1,Lunar Western Easter,95,95,0,0
+extended,1/1,Lunar Yom Kippur,95,95,0,0
+extended,1/1,Makar Sankranti,95,26,69,0
+extended,10/10,Astro Jupiter retrograde,95,95,0,27
+extended,10/10,Astro Jupiter turns direct,95,95,0,0
+extended,10/10,Astro Jupiter turns retrograde,95,95,0,1
+extended,10/10,Astro Mars retrograde,95,95,0,6
+extended,10/10,Astro Mars turns direct,95,95,0,1
+extended,10/10,Astro Mars turns retrograde,95,95,0,1
+extended,10/10,Astro Mercury retrograde,95,95,0,17
+extended,10/10,Astro Mercury turns direct,95,95,0,1
+extended,10/10,Astro Mercury turns retrograde,95,95,0,1
+extended,10/10,Astro Neptune retrograde,95,95,0,29
+extended,10/10,Astro Neptune turns direct,95,95,0,0
+extended,10/10,Astro Neptune turns retrograde,95,95,0,0
+extended,10/10,Astro Saturn retrograde,95,95,0,37
+extended,10/10,Astro Saturn turns direct,95,95,0,0
+extended,10/10,Astro Saturn turns retrograde,95,95,0,0
+extended,10/10,Astro Sidereal ingress,95,95,0,11
+extended,10/10,Astro Tropical ingress,95,95,0,16
+extended,10/10,Astro Uranus retrograde,95,95,0,47
+extended,10/10,Astro Uranus turns direct,95,95,0,1
+extended,10/10,Astro Uranus turns retrograde,95,95,0,0
+extended,10/10,Astro Venus retrograde,95,95,0,3
+extended,10/10,Astro Venus turns direct,95,95,0,0
+extended,10/10,Astro Venus turns retrograde,95,95,0,1
+extended,10/10,Christmas,95,95,0,0
+extended,10/10,Dongzhi,95,95,0,0
+extended,10/10,Lunar Amavasya,95,95,0,3
+extended,10/10,Lunar Buddha Purnima,95,26,69,0
+extended,10/10,Lunar Chaitra Navaratri,95,26,69,0
+extended,10/10,Lunar Diwali,95,26,69,0
+extended,10/10,Lunar Eid al-Adha,95,95,0,0
+extended,10/10,Lunar Eid al-Fitr,95,95,0,0
+extended,10/10,Lunar Ekadashi,95,95,0,7
+extended,10/10,Lunar Good Friday,95,95,0,0
+extended,10/10,Lunar Guru Purnima,95,26,69,0
+extended,10/10,Lunar Gyalpo Losar,95,17,78,0
+extended,10/10,Lunar Hanukkah,95,95,0,0
+extended,10/10,Lunar Holi,95,26,69,0
+extended,10/10,Lunar Laylat al-Qadr,95,7,88,0
+extended,10/10,Lunar Maha Kumbh Mela,95,1,94,0
+extended,10/10,Lunar Maha Shivaratri,95,26,69,0
+extended,10/10,Lunar Muharram,95,95,0,7
+extended,10/10,Lunar New Year,95,95,0,0
+extended,10/10,Lunar Orthodox Easter,95,95,0,0
+extended,10/10,Lunar Passover,95,95,0,0
+extended,10/10,Lunar Pentecost,95,95,0,0
+extended,10/10,Lunar Purnima,95,95,0,3
+extended,10/10,Lunar Ramadan,95,95,0,9
+extended,10/10,Lunar Rosh Hashanah,95,95,0,0
+extended,10/10,Lunar Sharad Navaratri,95,26,69,1
+extended,10/10,Lunar Vesak,95,95,0,0
+extended,10/10,Lunar Western Easter,95,95,0,0
+extended,10/10,Lunar Yom Kippur,95,95,0,3
+extended,10/10,Makar Sankranti,95,26,69,0
+extended,11/11,Astro Jupiter retrograde,95,95,0,26
+extended,11/11,Astro Jupiter turns direct,95,95,0,0
+extended,11/11,Astro Jupiter turns retrograde,95,95,0,1
+extended,11/11,Astro Mars retrograde,95,95,0,8
+extended,11/11,Astro Mars turns direct,95,95,0,0
+extended,11/11,Astro Mars turns retrograde,95,95,0,0
+extended,11/11,Astro Mercury retrograde,95,95,0,20
+extended,11/11,Astro Mercury turns direct,95,95,0,0
+extended,11/11,Astro Mercury turns retrograde,95,95,0,2
+extended,11/11,Astro Neptune retrograde,95,95,0,14
+extended,11/11,Astro Neptune turns direct,95,95,0,1
+extended,11/11,Astro Neptune turns retrograde,95,95,0,0
+extended,11/11,Astro Saturn retrograde,95,95,0,33
+extended,11/11,Astro Saturn turns direct,95,95,0,0
+extended,11/11,Astro Saturn turns retrograde,95,95,0,0
+extended,11/11,Astro Sidereal ingress,95,95,0,5
+extended,11/11,Astro Tropical ingress,95,95,0,14
+extended,11/11,Astro Uranus retrograde,95,95,0,47
+extended,11/11,Astro Uranus turns direct,95,95,0,1
+extended,11/11,Astro Uranus turns retrograde,95,95,0,0
+extended,11/11,Astro Venus retrograde,95,95,0,12
+extended,11/11,Astro Venus turns direct,95,95,0,0
+extended,11/11,Astro Venus turns retrograde,95,95,0,0
+extended,11/11,Christmas,95,95,0,0
+extended,11/11,Dongzhi,95,95,0,0
+extended,11/11,Lunar Amavasya,95,95,0,5
+extended,11/11,Lunar Buddha Purnima,95,26,69,0
+extended,11/11,Lunar Chaitra Navaratri,95,26,69,0
+extended,11/11,Lunar Diwali,95,26,69,1
+extended,11/11,Lunar Eid al-Adha,95,95,0,0
+extended,11/11,Lunar Eid al-Fitr,95,95,0,0
+extended,11/11,Lunar Ekadashi,95,95,0,8
+extended,11/11,Lunar Good Friday,95,95,0,0
+extended,11/11,Lunar Guru Purnima,95,26,69,0
+extended,11/11,Lunar Gyalpo Losar,95,17,78,0
+extended,11/11,Lunar Hanukkah,95,95,0,0
+extended,11/11,Lunar Holi,95,26,69,0
+extended,11/11,Lunar Laylat al-Qadr,95,7,88,0
+extended,11/11,Lunar Maha Kumbh Mela,95,1,94,0
+extended,11/11,Lunar Maha Shivaratri,95,26,69,0
+extended,11/11,Lunar Muharram,95,95,0,9
+extended,11/11,Lunar New Year,95,95,0,0
+extended,11/11,Lunar Orthodox Easter,95,95,0,0
+extended,11/11,Lunar Passover,95,95,0,0
+extended,11/11,Lunar Pentecost,95,95,0,0
+extended,11/11,Lunar Purnima,95,95,0,1
+extended,11/11,Lunar Ramadan,95,95,0,9
+extended,11/11,Lunar Rosh Hashanah,95,95,0,0
+extended,11/11,Lunar Sharad Navaratri,95,26,69,0
+extended,11/11,Lunar Vesak,95,95,0,0
+extended,11/11,Lunar Western Easter,95,95,0,0
+extended,11/11,Lunar Yom Kippur,95,95,0,0
+extended,11/11,Makar Sankranti,95,26,69,0
+extended,12/12,Astro Jupiter retrograde,95,95,0,27
+extended,12/12,Astro Jupiter turns direct,95,95,0,0
+extended,12/12,Astro Jupiter turns retrograde,95,95,0,0
+extended,12/12,Astro Mars retrograde,95,95,0,10
+extended,12/12,Astro Mars turns direct,95,95,0,0
+extended,12/12,Astro Mars turns retrograde,95,95,0,1
+extended,12/12,Astro Mercury retrograde,95,95,0,18
+extended,12/12,Astro Mercury turns direct,95,95,0,1
+extended,12/12,Astro Mercury turns retrograde,95,95,0,1
+extended,12/12,Astro Neptune retrograde,95,95,0,1
+extended,12/12,Astro Neptune turns direct,95,95,0,1
+extended,12/12,Astro Neptune turns retrograde,95,95,0,1
+extended,12/12,Astro Saturn retrograde,95,95,0,30
+extended,12/12,Astro Saturn turns direct,95,95,0,0
+extended,12/12,Astro Saturn turns retrograde,95,95,0,0
+extended,12/12,Astro Sidereal ingress,95,95,0,4
+extended,12/12,Astro Tropical ingress,95,95,0,16
+extended,12/12,Astro Uranus retrograde,95,95,0,46
+extended,12/12,Astro Uranus turns direct,95,95,0,0
+extended,12/12,Astro Uranus turns retrograde,95,95,0,0
+extended,12/12,Astro Venus retrograde,95,95,0,0
+extended,12/12,Astro Venus turns direct,95,95,0,0
+extended,12/12,Astro Venus turns retrograde,95,95,0,0
+extended,12/12,Christmas,95,95,0,0
+extended,12/12,Dongzhi,95,95,0,0
+extended,12/12,Lunar Amavasya,95,95,0,4
+extended,12/12,Lunar Buddha Purnima,95,26,69,0
+extended,12/12,Lunar Chaitra Navaratri,95,26,69,0
+extended,12/12,Lunar Diwali,95,26,69,0
+extended,12/12,Lunar Eid al-Adha,95,95,0,0
+extended,12/12,Lunar Eid al-Fitr,95,95,0,0
+extended,12/12,Lunar Ekadashi,95,95,0,4
+extended,12/12,Lunar Good Friday,95,95,0,0
+extended,12/12,Lunar Guru Purnima,95,26,69,0
+extended,12/12,Lunar Gyalpo Losar,95,17,78,0
+extended,12/12,Lunar Hanukkah,95,95,0,2
+extended,12/12,Lunar Holi,95,26,69,0
+extended,12/12,Lunar Laylat al-Qadr,95,7,88,0
+extended,12/12,Lunar Maha Kumbh Mela,95,1,94,0
+extended,12/12,Lunar Maha Shivaratri,95,26,69,0
+extended,12/12,Lunar Muharram,95,95,0,9
+extended,12/12,Lunar New Year,95,95,0,0
+extended,12/12,Lunar Orthodox Easter,95,95,0,0
+extended,12/12,Lunar Passover,95,95,0,0
+extended,12/12,Lunar Pentecost,95,95,0,0
+extended,12/12,Lunar Purnima,95,95,0,5
+extended,12/12,Lunar Ramadan,95,95,0,8
+extended,12/12,Lunar Rosh Hashanah,95,95,0,0
+extended,12/12,Lunar Sharad Navaratri,95,26,69,0
+extended,12/12,Lunar Vesak,95,95,0,0
+extended,12/12,Lunar Western Easter,95,95,0,0
+extended,12/12,Lunar Yom Kippur,95,95,0,0
+extended,12/12,Makar Sankranti,95,26,69,0
+extended,2/2,Astro Jupiter retrograde,95,95,0,31
+extended,2/2,Astro Jupiter turns direct,95,95,0,0
+extended,2/2,Astro Jupiter turns retrograde,95,95,0,1
+extended,2/2,Astro Mars retrograde,95,95,0,13
+extended,2/2,Astro Mars turns direct,95,95,0,0
+extended,2/2,Astro Mars turns retrograde,95,95,0,0
+extended,2/2,Astro Mercury retrograde,95,95,0,18
+extended,2/2,Astro Mercury turns direct,95,95,0,0
+extended,2/2,Astro Mercury turns retrograde,95,95,0,1
+extended,2/2,Astro Neptune retrograde,95,95,0,25
+extended,2/2,Astro Neptune turns direct,95,95,0,0
+extended,2/2,Astro Neptune turns retrograde,95,95,0,1
+extended,2/2,Astro Saturn retrograde,95,95,0,30
+extended,2/2,Astro Saturn turns direct,95,95,0,0
+extended,2/2,Astro Saturn turns retrograde,95,95,0,0
+extended,2/2,Astro Sidereal ingress,95,95,0,10
+extended,2/2,Astro Tropical ingress,95,95,0,17
+extended,2/2,Astro Uranus retrograde,95,95,0,34
+extended,2/2,Astro Uranus turns direct,95,95,0,0
+extended,2/2,Astro Uranus turns retrograde,95,95,0,0
+extended,2/2,Astro Venus retrograde,95,95,0,10
+extended,2/2,Astro Venus turns direct,95,95,0,0
+extended,2/2,Astro Venus turns retrograde,95,95,0,0
+extended,2/2,Christmas,95,95,0,0
+extended,2/2,Dongzhi,95,95,0,0
+extended,2/2,Lunar Amavasya,95,95,0,1
+extended,2/2,Lunar Buddha Purnima,95,26,69,0
+extended,2/2,Lunar Chaitra Navaratri,95,26,69,0
+extended,2/2,Lunar Diwali,95,26,69,0
+extended,2/2,Lunar Eid al-Adha,95,95,0,0
+extended,2/2,Lunar Eid al-Fitr,95,95,0,1
+extended,2/2,Lunar Ekadashi,95,95,0,8
+extended,2/2,Lunar Good Friday,95,95,0,0
+extended,2/2,Lunar Guru Purnima,95,26,69,0
+extended,2/2,Lunar Gyalpo Losar,95,17,78,0
+extended,2/2,Lunar Hanukkah,95,95,0,0
+extended,2/2,Lunar Holi,95,26,69,0
+extended,2/2,Lunar Laylat al-Qadr,95,7,88,0
+extended,2/2,Lunar Maha Kumbh Mela,95,1,94,1
+extended,2/2,Lunar Maha Shivaratri,95,26,69,0
+extended,2/2,Lunar Muharram,95,95,0,8
+extended,2/2,Lunar New Year,95,95,0,3
+extended,2/2,Lunar Orthodox Easter,95,95,0,0
+extended,2/2,Lunar Passover,95,95,0,0
+extended,2/2,Lunar Pentecost,95,95,0,0
+extended,2/2,Lunar Purnima,95,95,0,4
+extended,2/2,Lunar Ramadan,95,95,0,6
+extended,2/2,Lunar Rosh Hashanah,95,95,0,0
+extended,2/2,Lunar Sharad Navaratri,95,26,69,0
+extended,2/2,Lunar Vesak,95,95,0,0
+extended,2/2,Lunar Western Easter,95,95,0,0
+extended,2/2,Lunar Yom Kippur,95,95,0,0
+extended,2/2,Makar Sankranti,95,26,69,0
+extended,3/3,Astro Jupiter retrograde,95,95,0,31
+extended,3/3,Astro Jupiter turns direct,95,95,0,0
+extended,3/3,Astro Jupiter turns retrograde,95,95,0,0
+extended,3/3,Astro Mars retrograde,95,95,0,13
+extended,3/3,Astro Mars turns direct,95,95,0,0
+extended,3/3,Astro Mars turns retrograde,95,95,0,0
+extended,3/3,Astro Mercury retrograde,95,95,0,19
+extended,3/3,Astro Mercury turns direct,95,95,0,0
+extended,3/3,Astro Mercury turns retrograde,95,95,0,0
+extended,3/3,Astro Neptune retrograde,95,95,0,39
+extended,3/3,Astro Neptune turns direct,95,95,0,0
+extended,3/3,Astro Neptune turns retrograde,95,95,0,1
+extended,3/3,Astro Saturn retrograde,95,95,0,32
+extended,3/3,Astro Saturn turns direct,95,95,0,0
+extended,3/3,Astro Saturn turns retrograde,95,95,0,0
+extended,3/3,Astro Sidereal ingress,95,95,0,11
+extended,3/3,Astro Tropical ingress,95,95,0,11
+extended,3/3,Astro Uranus retrograde,95,95,0,32
+extended,3/3,Astro Uranus turns direct,95,95,0,0
+extended,3/3,Astro Uranus turns retrograde,95,95,0,0
+extended,3/3,Astro Venus retrograde,95,95,0,1
+extended,3/3,Astro Venus turns direct,95,95,0,0
+extended,3/3,Astro Venus turns retrograde,95,95,0,0
+extended,3/3,Christmas,95,95,0,0
+extended,3/3,Dongzhi,95,95,0,0
+extended,3/3,Lunar Amavasya,95,95,0,3
+extended,3/3,Lunar Buddha Purnima,95,26,69,0
+extended,3/3,Lunar Chaitra Navaratri,95,26,69,0
+extended,3/3,Lunar Diwali,95,26,69,0
+extended,3/3,Lunar Eid al-Adha,95,95,0,0
+extended,3/3,Lunar Eid al-Fitr,95,95,0,0
+extended,3/3,Lunar Ekadashi,95,95,0,7
+extended,3/3,Lunar Good Friday,95,95,0,0
+extended,3/3,Lunar Guru Purnima,95,26,69,0
+extended,3/3,Lunar Gyalpo Losar,95,17,78,1
+extended,3/3,Lunar Hanukkah,95,95,0,0
+extended,3/3,Lunar Holi,95,26,69,0
+extended,3/3,Lunar Laylat al-Qadr,95,7,88,0
+extended,3/3,Lunar Maha Kumbh Mela,95,1,94,0
+extended,3/3,Lunar Maha Shivaratri,95,26,69,0
+extended,3/3,Lunar Muharram,95,95,0,8
+extended,3/3,Lunar New Year,95,95,0,0
+extended,3/3,Lunar Orthodox Easter,95,95,0,0
+extended,3/3,Lunar Passover,95,95,0,0
+extended,3/3,Lunar Pentecost,95,95,0,0
+extended,3/3,Lunar Purnima,95,95,0,3
+extended,3/3,Lunar Ramadan,95,95,0,7
+extended,3/3,Lunar Rosh Hashanah,95,95,0,0
+extended,3/3,Lunar Sharad Navaratri,95,26,69,0
+extended,3/3,Lunar Vesak,95,95,0,0
+extended,3/3,Lunar Western Easter,95,95,0,0
+extended,3/3,Lunar Yom Kippur,95,95,0,0
+extended,3/3,Makar Sankranti,95,26,69,0
+extended,4/4,Astro Jupiter retrograde,95,95,0,31
+extended,4/4,Astro Jupiter turns direct,95,95,0,1
+extended,4/4,Astro Jupiter turns retrograde,95,95,0,0
+extended,4/4,Astro Mars retrograde,95,95,0,12
+extended,4/4,Astro Mars turns direct,95,95,0,0
+extended,4/4,Astro Mars turns retrograde,95,95,0,0
+extended,4/4,Astro Mercury retrograde,95,95,0,19
+extended,4/4,Astro Mercury turns direct,95,95,0,2
+extended,4/4,Astro Mercury turns retrograde,95,95,0,1
+extended,4/4,Astro Neptune retrograde,95,95,0,53
+extended,4/4,Astro Neptune turns direct,95,95,0,0
+extended,4/4,Astro Neptune turns retrograde,95,95,0,0
+extended,4/4,Astro Saturn retrograde,95,95,0,32
+extended,4/4,Astro Saturn turns direct,95,95,0,0
+extended,4/4,Astro Saturn turns retrograde,95,95,0,1
+extended,4/4,Astro Sidereal ingress,95,95,0,10
+extended,4/4,Astro Tropical ingress,95,95,0,12
+extended,4/4,Astro Uranus retrograde,95,95,0,32
+extended,4/4,Astro Uranus turns direct,95,95,0,0
+extended,4/4,Astro Uranus turns retrograde,95,95,0,1
+extended,4/4,Astro Venus retrograde,95,95,0,12
+extended,4/4,Astro Venus turns direct,95,95,0,0
+extended,4/4,Astro Venus turns retrograde,95,95,0,0
+extended,4/4,Christmas,95,95,0,0
+extended,4/4,Dongzhi,95,95,0,0
+extended,4/4,Lunar Amavasya,95,95,0,4
+extended,4/4,Lunar Buddha Purnima,95,26,69,0
+extended,4/4,Lunar Chaitra Navaratri,95,26,69,1
+extended,4/4,Lunar Diwali,95,26,69,0
+extended,4/4,Lunar Eid al-Adha,95,95,0,0
+extended,4/4,Lunar Eid al-Fitr,95,95,0,1
+extended,4/4,Lunar Ekadashi,95,95,0,5
+extended,4/4,Lunar Good Friday,95,95,0,4
+extended,4/4,Lunar Guru Purnima,95,26,69,0
+extended,4/4,Lunar Gyalpo Losar,95,17,78,0
+extended,4/4,Lunar Hanukkah,95,95,0,0
+extended,4/4,Lunar Holi,95,26,69,0
+extended,4/4,Lunar Laylat al-Qadr,95,7,88,0
+extended,4/4,Lunar Maha Kumbh Mela,95,1,94,0
+extended,4/4,Lunar Maha Shivaratri,95,26,69,0
+extended,4/4,Lunar Muharram,95,95,0,7
+extended,4/4,Lunar New Year,95,95,0,0
+extended,4/4,Lunar Orthodox Easter,95,95,0,1
+extended,4/4,Lunar Passover,95,95,0,3
+extended,4/4,Lunar Pentecost,95,95,0,0
+extended,4/4,Lunar Purnima,95,95,0,4
+extended,4/4,Lunar Ramadan,95,95,0,8
+extended,4/4,Lunar Rosh Hashanah,95,95,0,0
+extended,4/4,Lunar Sharad Navaratri,95,26,69,0
+extended,4/4,Lunar Vesak,95,95,0,0
+extended,4/4,Lunar Western Easter,95,95,0,3
+extended,4/4,Lunar Yom Kippur,95,95,0,0
+extended,4/4,Makar Sankranti,95,26,69,0
+extended,5/5,Astro Jupiter retrograde,95,95,0,31
+extended,5/5,Astro Jupiter turns direct,95,95,0,1
+extended,5/5,Astro Jupiter turns retrograde,95,95,0,0
+extended,5/5,Astro Mars retrograde,95,95,0,10
+extended,5/5,Astro Mars turns direct,95,95,0,0
+extended,5/5,Astro Mars turns retrograde,95,95,0,0
+extended,5/5,Astro Mercury retrograde,95,95,0,17
+extended,5/5,Astro Mercury turns direct,95,95,0,2
+extended,5/5,Astro Mercury turns retrograde,95,95,0,0
+extended,5/5,Astro Neptune retrograde,95,95,0,67
+extended,5/5,Astro Neptune turns direct,95,95,0,0
+extended,5/5,Astro Neptune turns retrograde,95,95,0,0
+extended,5/5,Astro Saturn retrograde,95,95,0,34
+extended,5/5,Astro Saturn turns direct,95,95,0,0
+extended,5/5,Astro Saturn turns retrograde,95,95,0,0
+extended,5/5,Astro Sidereal ingress,95,95,0,11
+extended,5/5,Astro Tropical ingress,95,95,0,9
+extended,5/5,Astro Uranus retrograde,95,95,0,33
+extended,5/5,Astro Uranus turns direct,95,95,0,0
+extended,5/5,Astro Uranus turns retrograde,95,95,0,1
+extended,5/5,Astro Venus retrograde,95,95,0,2
+extended,5/5,Astro Venus turns direct,95,95,0,0
+extended,5/5,Astro Venus turns retrograde,95,95,0,0
+extended,5/5,Christmas,95,95,0,0
+extended,5/5,Dongzhi,95,95,0,0
+extended,5/5,Lunar Amavasya,95,95,0,5
+extended,5/5,Lunar Buddha Purnima,95,26,69,1
+extended,5/5,Lunar Chaitra Navaratri,95,26,69,0
+extended,5/5,Lunar Diwali,95,26,69,0
+extended,5/5,Lunar Eid al-Adha,95,95,0,0
+extended,5/5,Lunar Eid al-Fitr,95,95,0,0
+extended,5/5,Lunar Ekadashi,95,95,0,5
+extended,5/5,Lunar Good Friday,95,95,0,0
+extended,5/5,Lunar Guru Purnima,95,26,69,0
+extended,5/5,Lunar Gyalpo Losar,95,17,78,0
+extended,5/5,Lunar Hanukkah,95,95,0,0
+extended,5/5,Lunar Holi,95,26,69,0
+extended,5/5,Lunar Laylat al-Qadr,95,7,88,0
+extended,5/5,Lunar Maha Kumbh Mela,95,1,94,0
+extended,5/5,Lunar Maha Shivaratri,95,26,69,0
+extended,5/5,Lunar Muharram,95,95,0,7
+extended,5/5,Lunar New Year,95,95,0,0
+extended,5/5,Lunar Orthodox Easter,95,95,0,3
+extended,5/5,Lunar Passover,95,95,0,0
+extended,5/5,Lunar Pentecost,95,95,0,0
+extended,5/5,Lunar Purnima,95,95,0,2
+extended,5/5,Lunar Ramadan,95,95,0,8
+extended,5/5,Lunar Rosh Hashanah,95,95,0,0
+extended,5/5,Lunar Sharad Navaratri,95,26,69,0
+extended,5/5,Lunar Vesak,95,95,0,1
+extended,5/5,Lunar Western Easter,95,95,0,0
+extended,5/5,Lunar Yom Kippur,95,95,0,0
+extended,5/5,Makar Sankranti,95,26,69,0
+extended,6/6,Astro Jupiter retrograde,95,95,0,30
+extended,6/6,Astro Jupiter turns direct,95,95,0,0
+extended,6/6,Astro Jupiter turns retrograde,95,95,0,0
+extended,6/6,Astro Mars retrograde,95,95,0,7
+extended,6/6,Astro Mars turns direct,95,95,0,0
+extended,6/6,Astro Mars turns retrograde,95,95,0,0
+extended,6/6,Astro Mercury retrograde,95,95,0,17
+extended,6/6,Astro Mercury turns direct,95,95,0,0
+extended,6/6,Astro Mercury turns retrograde,95,95,0,1
+extended,6/6,Astro Neptune retrograde,95,95,0,71
+extended,6/6,Astro Neptune turns direct,95,95,0,0
+extended,6/6,Astro Neptune turns retrograde,95,95,0,0
+extended,6/6,Astro Saturn retrograde,95,95,0,37
+extended,6/6,Astro Saturn turns direct,95,95,0,0
+extended,6/6,Astro Saturn turns retrograde,95,95,0,0
+extended,6/6,Astro Sidereal ingress,95,95,0,12
+extended,6/6,Astro Tropical ingress,95,95,0,18
+extended,6/6,Astro Uranus retrograde,95,95,0,34
+extended,6/6,Astro Uranus turns direct,95,95,0,0
+extended,6/6,Astro Uranus turns retrograde,95,95,0,0
+extended,6/6,Astro Venus retrograde,95,95,0,11
+extended,6/6,Astro Venus turns direct,95,95,0,0
+extended,6/6,Astro Venus turns retrograde,95,95,0,0
+extended,6/6,Christmas,95,95,0,0
+extended,6/6,Dongzhi,95,95,0,0
+extended,6/6,Lunar Amavasya,95,95,0,4
+extended,6/6,Lunar Buddha Purnima,95,26,69,0
+extended,6/6,Lunar Chaitra Navaratri,95,26,69,0
+extended,6/6,Lunar Diwali,95,26,69,0
+extended,6/6,Lunar Eid al-Adha,95,95,0,1
+extended,6/6,Lunar Eid al-Fitr,95,95,0,0
+extended,6/6,Lunar Ekadashi,95,95,0,8
+extended,6/6,Lunar Good Friday,95,95,0,0
+extended,6/6,Lunar Guru Purnima,95,26,69,0
+extended,6/6,Lunar Gyalpo Losar,95,17,78,0
+extended,6/6,Lunar Hanukkah,95,95,0,0
+extended,6/6,Lunar Holi,95,26,69,0
+extended,6/6,Lunar Laylat al-Qadr,95,7,88,0
+extended,6/6,Lunar Maha Kumbh Mela,95,1,94,0
+extended,6/6,Lunar Maha Shivaratri,95,26,69,0
+extended,6/6,Lunar Muharram,95,95,0,5
+extended,6/6,Lunar New Year,95,95,0,0
+extended,6/6,Lunar Orthodox Easter,95,95,0,0
+extended,6/6,Lunar Passover,95,95,0,0
+extended,6/6,Lunar Pentecost,95,95,0,3
+extended,6/6,Lunar Purnima,95,95,0,3
+extended,6/6,Lunar Ramadan,95,95,0,9
+extended,6/6,Lunar Rosh Hashanah,95,95,0,0
+extended,6/6,Lunar Sharad Navaratri,95,26,69,0
+extended,6/6,Lunar Vesak,95,95,0,0
+extended,6/6,Lunar Western Easter,95,95,0,0
+extended,6/6,Lunar Yom Kippur,95,95,0,0
+extended,6/6,Makar Sankranti,95,26,69,0
+extended,7/7,Astro Jupiter retrograde,95,95,0,28
+extended,7/7,Astro Jupiter turns direct,95,95,0,0
+extended,7/7,Astro Jupiter turns retrograde,95,95,0,1
+extended,7/7,Astro Mars retrograde,95,95,0,6
+extended,7/7,Astro Mars turns direct,95,95,0,0
+extended,7/7,Astro Mars turns retrograde,95,95,0,0
+extended,7/7,Astro Mercury retrograde,95,95,0,18
+extended,7/7,Astro Mercury turns direct,95,95,0,0
+extended,7/7,Astro Mercury turns retrograde,95,95,0,1
+extended,7/7,Astro Neptune retrograde,95,95,0,72
+extended,7/7,Astro Neptune turns direct,95,95,0,1
+extended,7/7,Astro Neptune turns retrograde,95,95,0,1
+extended,7/7,Astro Saturn retrograde,95,95,0,40
+extended,7/7,Astro Saturn turns direct,95,95,0,0
+extended,7/7,Astro Saturn turns retrograde,95,95,0,0
+extended,7/7,Astro Sidereal ingress,95,95,0,13
+extended,7/7,Astro Tropical ingress,95,95,0,11
+extended,7/7,Astro Uranus retrograde,95,95,0,35
+extended,7/7,Astro Uranus turns direct,95,95,0,1
+extended,7/7,Astro Uranus turns retrograde,95,95,0,0
+extended,7/7,Astro Venus retrograde,95,95,0,6
+extended,7/7,Astro Venus turns direct,95,95,0,0
+extended,7/7,Astro Venus turns retrograde,95,95,0,0
+extended,7/7,Christmas,95,95,0,0
+extended,7/7,Dongzhi,95,95,0,0
+extended,7/7,Lunar Amavasya,95,95,0,2
+extended,7/7,Lunar Buddha Purnima,95,26,69,0
+extended,7/7,Lunar Chaitra Navaratri,95,26,69,0
+extended,7/7,Lunar Diwali,95,26,69,0
+extended,7/7,Lunar Eid al-Adha,95,95,0,0
+extended,7/7,Lunar Eid al-Fitr,95,95,0,0
+extended,7/7,Lunar Ekadashi,95,95,0,7
+extended,7/7,Lunar Good Friday,95,95,0,0
+extended,7/7,Lunar Guru Purnima,95,26,69,1
+extended,7/7,Lunar Gyalpo Losar,95,17,78,0
+extended,7/7,Lunar Hanukkah,95,95,0,0
+extended,7/7,Lunar Holi,95,26,69,0
+extended,7/7,Lunar Laylat al-Qadr,95,7,88,0
+extended,7/7,Lunar Maha Kumbh Mela,95,1,94,0
+extended,7/7,Lunar Maha Shivaratri,95,26,69,0
+extended,7/7,Lunar Muharram,95,95,0,9
+extended,7/7,Lunar New Year,95,95,0,0
+extended,7/7,Lunar Orthodox Easter,95,95,0,0
+extended,7/7,Lunar Passover,95,95,0,0
+extended,7/7,Lunar Pentecost,95,95,0,0
+extended,7/7,Lunar Purnima,95,95,0,4
+extended,7/7,Lunar Ramadan,95,95,0,8
+extended,7/7,Lunar Rosh Hashanah,95,95,0,0
+extended,7/7,Lunar Sharad Navaratri,95,26,69,0
+extended,7/7,Lunar Vesak,95,95,0,0
+extended,7/7,Lunar Western Easter,95,95,0,0
+extended,7/7,Lunar Yom Kippur,95,95,0,0
+extended,7/7,Makar Sankranti,95,26,69,0
+extended,8/8,Astro Jupiter retrograde,95,95,0,27
+extended,8/8,Astro Jupiter turns direct,95,95,0,0
+extended,8/8,Astro Jupiter turns retrograde,95,95,0,0
+extended,8/8,Astro Mars retrograde,95,95,0,5
+extended,8/8,Astro Mars turns direct,95,95,0,0
+extended,8/8,Astro Mars turns retrograde,95,95,0,0
+extended,8/8,Astro Mercury retrograde,95,95,0,20
+extended,8/8,Astro Mercury turns direct,95,95,0,1
+extended,8/8,Astro Mercury turns retrograde,95,95,0,0
+extended,8/8,Astro Neptune retrograde,95,95,0,57
+extended,8/8,Astro Neptune turns direct,95,95,0,0
+extended,8/8,Astro Neptune turns retrograde,95,95,0,0
+extended,8/8,Astro Saturn retrograde,95,95,0,41
+extended,8/8,Astro Saturn turns direct,95,95,0,0
+extended,8/8,Astro Saturn turns retrograde,95,95,0,0
+extended,8/8,Astro Sidereal ingress,95,95,0,7
+extended,8/8,Astro Tropical ingress,95,95,0,13
+extended,8/8,Astro Uranus retrograde,95,95,0,40
+extended,8/8,Astro Uranus turns direct,95,95,0,0
+extended,8/8,Astro Uranus turns retrograde,95,95,0,0
+extended,8/8,Astro Venus retrograde,95,95,0,7
+extended,8/8,Astro Venus turns direct,95,95,0,0
+extended,8/8,Astro Venus turns retrograde,95,95,0,1
+extended,8/8,Christmas,95,95,0,0
+extended,8/8,Dongzhi,95,95,0,0
+extended,8/8,Lunar Amavasya,95,95,0,4
+extended,8/8,Lunar Buddha Purnima,95,26,69,0
+extended,8/8,Lunar Chaitra Navaratri,95,26,69,0
+extended,8/8,Lunar Diwali,95,26,69,0
+extended,8/8,Lunar Eid al-Adha,95,95,0,0
+extended,8/8,Lunar Eid al-Fitr,95,95,0,1
+extended,8/8,Lunar Ekadashi,95,95,0,6
+extended,8/8,Lunar Good Friday,95,95,0,0
+extended,8/8,Lunar Guru Purnima,95,26,69,0
+extended,8/8,Lunar Gyalpo Losar,95,17,78,0
+extended,8/8,Lunar Hanukkah,95,95,0,0
+extended,8/8,Lunar Holi,95,26,69,0
+extended,8/8,Lunar Laylat al-Qadr,95,7,88,0
+extended,8/8,Lunar Maha Kumbh Mela,95,1,94,0
+extended,8/8,Lunar Maha Shivaratri,95,26,69,0
+extended,8/8,Lunar Muharram,95,95,0,8
+extended,8/8,Lunar New Year,95,95,0,0
+extended,8/8,Lunar Orthodox Easter,95,95,0,0
+extended,8/8,Lunar Passover,95,95,0,0
+extended,8/8,Lunar Pentecost,95,95,0,0
+extended,8/8,Lunar Purnima,95,95,0,4
+extended,8/8,Lunar Ramadan,95,95,0,8
+extended,8/8,Lunar Rosh Hashanah,95,95,0,0
+extended,8/8,Lunar Sharad Navaratri,95,26,69,0
+extended,8/8,Lunar Vesak,95,95,0,0
+extended,8/8,Lunar Western Easter,95,95,0,0
+extended,8/8,Lunar Yom Kippur,95,95,0,0
+extended,8/8,Makar Sankranti,95,26,69,0
+extended,9/9,Astro Jupiter retrograde,95,95,0,26
+extended,9/9,Astro Jupiter turns direct,95,95,0,0
+extended,9/9,Astro Jupiter turns retrograde,95,95,0,1
+extended,9/9,Astro Mars retrograde,95,95,0,5
+extended,9/9,Astro Mars turns direct,95,95,0,1
+extended,9/9,Astro Mars turns retrograde,95,95,0,1
+extended,9/9,Astro Mercury retrograde,95,95,0,19
+extended,9/9,Astro Mercury turns direct,95,95,0,1
+extended,9/9,Astro Mercury turns retrograde,95,95,0,0
+extended,9/9,Astro Neptune retrograde,95,95,0,43
+extended,9/9,Astro Neptune turns direct,95,95,0,1
+extended,9/9,Astro Neptune turns retrograde,95,95,0,0
+extended,9/9,Astro Saturn retrograde,95,95,0,39
+extended,9/9,Astro Saturn turns direct,95,95,0,0
+extended,9/9,Astro Saturn turns retrograde,95,95,0,0
+extended,9/9,Astro Sidereal ingress,95,95,0,11
+extended,9/9,Astro Tropical ingress,95,95,0,11
+extended,9/9,Astro Uranus retrograde,95,95,0,47
+extended,9/9,Astro Uranus turns direct,95,95,0,0
+extended,9/9,Astro Uranus turns retrograde,95,95,0,0
+extended,9/9,Astro Venus retrograde,95,95,0,9
+extended,9/9,Astro Venus turns direct,95,95,0,0
+extended,9/9,Astro Venus turns retrograde,95,95,0,0
+extended,9/9,Christmas,95,95,0,0
+extended,9/9,Dongzhi,95,95,0,0
+extended,9/9,Lunar Amavasya,95,95,0,4
+extended,9/9,Lunar Buddha Purnima,95,26,69,0
+extended,9/9,Lunar Chaitra Navaratri,95,26,69,0
+extended,9/9,Lunar Diwali,95,26,69,0
+extended,9/9,Lunar Eid al-Adha,95,95,0,0
+extended,9/9,Lunar Eid al-Fitr,95,95,0,0
+extended,9/9,Lunar Ekadashi,95,95,0,6
+extended,9/9,Lunar Good Friday,95,95,0,0
+extended,9/9,Lunar Guru Purnima,95,26,69,0
+extended,9/9,Lunar Gyalpo Losar,95,17,78,0
+extended,9/9,Lunar Hanukkah,95,95,0,0
+extended,9/9,Lunar Holi,95,26,69,0
+extended,9/9,Lunar Laylat al-Qadr,95,7,88,0
+extended,9/9,Lunar Maha Kumbh Mela,95,1,94,0
+extended,9/9,Lunar Maha Shivaratri,95,26,69,0
+extended,9/9,Lunar Muharram,95,95,0,7
+extended,9/9,Lunar New Year,95,95,0,0
+extended,9/9,Lunar Orthodox Easter,95,95,0,0
+extended,9/9,Lunar Passover,95,95,0,0
+extended,9/9,Lunar Pentecost,95,95,0,0
+extended,9/9,Lunar Purnima,95,95,0,4
+extended,9/9,Lunar Ramadan,95,95,0,8
+extended,9/9,Lunar Rosh Hashanah,95,95,0,3
+extended,9/9,Lunar Sharad Navaratri,95,26,69,0
+extended,9/9,Lunar Vesak,95,95,0,0
+extended,9/9,Lunar Western Easter,95,95,0,0
+extended,9/9,Lunar Yom Kippur,95,95,0,0
+extended,9/9,Makar Sankranti,95,26,69,0
+extended,All,Astro Jupiter retrograde,34680,34680,0,10468
+extended,All,Astro Jupiter turns direct,34680,34680,0,87
+extended,All,Astro Jupiter turns retrograde,34680,34680,0,86
+extended,All,Astro Mars retrograde,34680,34680,0,3240
+extended,All,Astro Mars turns direct,34680,34680,0,44
+extended,All,Astro Mars turns retrograde,34680,34680,0,44
+extended,All,Astro Mercury retrograde,34680,34680,0,6637
+extended,All,Astro Mercury turns direct,34680,34680,0,299
+extended,All,Astro Mercury turns retrograde,34680,34680,0,299
+extended,All,Astro Neptune retrograde,34680,34680,0,15113
+extended,All,Astro Neptune turns direct,34680,34680,0,95
+extended,All,Astro Neptune turns retrograde,34680,34680,0,94
+extended,All,Astro Saturn retrograde,34680,34680,0,12674
+extended,All,Astro Saturn turns direct,34680,34680,0,92
+extended,All,Astro Saturn turns retrograde,34680,34680,0,92
+extended,All,Astro Sidereal ingress,34680,34680,0,4518
+extended,All,Astro Tropical ingress,34680,34680,0,4470
+extended,All,Astro Uranus retrograde,34680,34680,0,14206
+extended,All,Astro Uranus turns direct,34680,34680,0,93
+extended,All,Astro Uranus turns retrograde,34680,34680,0,94
+extended,All,Astro Venus retrograde,34680,34680,0,2529
+extended,All,Astro Venus turns direct,34680,34680,0,60
+extended,All,Astro Venus turns retrograde,34680,34680,0,60
+extended,All,Christmas,34680,34680,0,94
+extended,All,Dongzhi,34680,34680,0,94
+extended,All,Lunar Amavasya,34680,34680,0,1168
+extended,All,Lunar Buddha Purnima,34680,9477,25203,26
+extended,All,Lunar Chaitra Navaratri,34680,9477,25203,26
+extended,All,Lunar Diwali,34680,9477,25203,26
+extended,All,Lunar Eid al-Adha,34680,34680,0,98
+extended,All,Lunar Eid al-Fitr,34680,34680,0,98
+extended,All,Lunar Ekadashi,34680,34680,0,2322
+extended,All,Lunar Good Friday,34680,34680,0,95
+extended,All,Lunar Guru Purnima,34680,9477,25203,26
+extended,All,Lunar Gyalpo Losar,34680,6190,28490,17
+extended,All,Lunar Hanukkah,34680,34680,0,95
+extended,All,Lunar Holi,34680,9477,25203,26
+extended,All,Lunar Laylat al-Qadr,34680,2538,32142,7
+extended,All,Lunar Maha Kumbh Mela,34680,365,34315,45
+extended,All,Lunar Maha Shivaratri,34680,9477,25203,26
+extended,All,Lunar Muharram,34680,34680,0,2902
+extended,All,Lunar New Year,34680,34680,0,95
+extended,All,Lunar Orthodox Easter,34680,34680,0,95
+extended,All,Lunar Passover,34680,34680,0,95
+extended,All,Lunar Pentecost,34680,34680,0,95
+extended,All,Lunar Purnima,34680,34680,0,1169
+extended,All,Lunar Ramadan,34680,34680,0,2908
+extended,All,Lunar Rosh Hashanah,34680,34680,0,95
+extended,All,Lunar Sharad Navaratri,34680,9477,25203,26
+extended,All,Lunar Vesak,34680,34680,0,95
+extended,All,Lunar Western Easter,34680,34680,0,95
+extended,All,Lunar Yom Kippur,34680,34680,0,95
+extended,All,Makar Sankranti,34680,9477,25203,26
+extended,Fibonacci,Astro Jupiter retrograde,3325,3325,0,1041
+extended,Fibonacci,Astro Jupiter turns direct,3325,3325,0,6
+extended,Fibonacci,Astro Jupiter turns retrograde,3325,3325,0,4
+extended,Fibonacci,Astro Mars retrograde,3325,3325,0,372
+extended,Fibonacci,Astro Mars turns direct,3325,3325,0,4
+extended,Fibonacci,Astro Mars turns retrograde,3325,3325,0,5
+extended,Fibonacci,Astro Mercury retrograde,3325,3325,0,629
+extended,Fibonacci,Astro Mercury turns direct,3325,3325,0,33
+extended,Fibonacci,Astro Mercury turns retrograde,3325,3325,0,26
+extended,Fibonacci,Astro Neptune retrograde,3325,3325,0,1450
+extended,Fibonacci,Astro Neptune turns direct,3325,3325,0,5
+extended,Fibonacci,Astro Neptune turns retrograde,3325,3325,0,12
+extended,Fibonacci,Astro Saturn retrograde,3325,3325,0,1166
+extended,Fibonacci,Astro Saturn turns direct,3325,3325,0,8
+extended,Fibonacci,Astro Saturn turns retrograde,3325,3325,0,7
+extended,Fibonacci,Astro Sidereal ingress,3325,3325,0,399
+extended,Fibonacci,Astro Tropical ingress,3325,3325,0,478
+extended,Fibonacci,Astro Uranus retrograde,3325,3325,0,1246
+extended,Fibonacci,Astro Uranus turns direct,3325,3325,0,7
+extended,Fibonacci,Astro Uranus turns retrograde,3325,3325,0,10
+extended,Fibonacci,Astro Venus retrograde,3325,3325,0,199
+extended,Fibonacci,Astro Venus turns direct,3325,3325,0,5
+extended,Fibonacci,Astro Venus turns retrograde,3325,3325,0,11
+extended,Fibonacci,Christmas,3325,3325,0,0
+extended,Fibonacci,Dongzhi,3325,3325,0,0
+extended,Fibonacci,Lunar Amavasya,3325,3325,0,100
+extended,Fibonacci,Lunar Buddha Purnima,3325,910,2415,7
+extended,Fibonacci,Lunar Chaitra Navaratri,3325,910,2415,1
+extended,Fibonacci,Lunar Diwali,3325,910,2415,0
+extended,Fibonacci,Lunar Eid al-Adha,3325,3325,0,9
+extended,Fibonacci,Lunar Eid al-Fitr,3325,3325,0,12
+extended,Fibonacci,Lunar Ekadashi,3325,3325,0,221
+extended,Fibonacci,Lunar Good Friday,3325,3325,0,1
+extended,Fibonacci,Lunar Guru Purnima,3325,910,2415,0
+extended,Fibonacci,Lunar Gyalpo Losar,3325,595,2730,5
+extended,Fibonacci,Lunar Hanukkah,3325,3325,0,0
+extended,Fibonacci,Lunar Holi,3325,910,2415,6
+extended,Fibonacci,Lunar Laylat al-Qadr,3325,245,3080,0
+extended,Fibonacci,Lunar Maha Kumbh Mela,3325,35,3290,9
+extended,Fibonacci,Lunar Maha Shivaratri,3325,910,2415,8
+extended,Fibonacci,Lunar Muharram,3325,3325,0,288
+extended,Fibonacci,Lunar New Year,3325,3325,0,20
+extended,Fibonacci,Lunar Orthodox Easter,3325,3325,0,13
+extended,Fibonacci,Lunar Passover,3325,3325,0,0
+extended,Fibonacci,Lunar Pentecost,3325,3325,0,3
+extended,Fibonacci,Lunar Purnima,3325,3325,0,118
+extended,Fibonacci,Lunar Ramadan,3325,3325,0,264
+extended,Fibonacci,Lunar Rosh Hashanah,3325,3325,0,0
+extended,Fibonacci,Lunar Sharad Navaratri,3325,910,2415,0
+extended,Fibonacci,Lunar Vesak,3325,3325,0,10
+extended,Fibonacci,Lunar Western Easter,3325,3325,0,0
+extended,Fibonacci,Lunar Yom Kippur,3325,3325,0,0
+extended,Fibonacci,Makar Sankranti,3325,910,2415,0
+extended,Palindrome,Astro Jupiter retrograde,5,5,0,1
+extended,Palindrome,Astro Jupiter turns direct,5,5,0,0
+extended,Palindrome,Astro Jupiter turns retrograde,5,5,0,0
+extended,Palindrome,Astro Mars retrograde,5,5,0,1
+extended,Palindrome,Astro Mars turns direct,5,5,0,0
+extended,Palindrome,Astro Mars turns retrograde,5,5,0,0
+extended,Palindrome,Astro Mercury retrograde,5,5,0,2
+extended,Palindrome,Astro Mercury turns direct,5,5,0,0
+extended,Palindrome,Astro Mercury turns retrograde,5,5,0,0
+extended,Palindrome,Astro Neptune retrograde,5,5,0,2
+extended,Palindrome,Astro Neptune turns direct,5,5,0,0
+extended,Palindrome,Astro Neptune turns retrograde,5,5,0,0
+extended,Palindrome,Astro Saturn retrograde,5,5,0,1
+extended,Palindrome,Astro Saturn turns direct,5,5,0,0
+extended,Palindrome,Astro Saturn turns retrograde,5,5,0,0
+extended,Palindrome,Astro Sidereal ingress,5,5,0,1
+extended,Palindrome,Astro Tropical ingress,5,5,0,1
+extended,Palindrome,Astro Uranus retrograde,5,5,0,3
+extended,Palindrome,Astro Uranus turns direct,5,5,0,0
+extended,Palindrome,Astro Uranus turns retrograde,5,5,0,0
+extended,Palindrome,Astro Venus retrograde,5,5,0,0
+extended,Palindrome,Astro Venus turns direct,5,5,0,0
+extended,Palindrome,Astro Venus turns retrograde,5,5,0,0
+extended,Palindrome,Christmas,5,5,0,0
+extended,Palindrome,Dongzhi,5,5,0,0
+extended,Palindrome,Lunar Amavasya,5,5,0,0
+extended,Palindrome,Lunar Buddha Purnima,5,5,0,0
+extended,Palindrome,Lunar Chaitra Navaratri,5,5,0,0
+extended,Palindrome,Lunar Diwali,5,5,0,0
+extended,Palindrome,Lunar Eid al-Adha,5,5,0,0
+extended,Palindrome,Lunar Eid al-Fitr,5,5,0,0
+extended,Palindrome,Lunar Ekadashi,5,5,0,0
+extended,Palindrome,Lunar Good Friday,5,5,0,0
+extended,Palindrome,Lunar Guru Purnima,5,5,0,0
+extended,Palindrome,Lunar Gyalpo Losar,5,4,1,0
+extended,Palindrome,Lunar Hanukkah,5,5,0,0
+extended,Palindrome,Lunar Holi,5,5,0,0
+extended,Palindrome,Lunar Laylat al-Qadr,5,2,3,0
+extended,Palindrome,Lunar Maha Kumbh Mela,5,0,5,0
+extended,Palindrome,Lunar Maha Shivaratri,5,5,0,0
+extended,Palindrome,Lunar Muharram,5,5,0,1
+extended,Palindrome,Lunar New Year,5,5,0,0
+extended,Palindrome,Lunar Orthodox Easter,5,5,0,0
+extended,Palindrome,Lunar Passover,5,5,0,0
+extended,Palindrome,Lunar Pentecost,5,5,0,0
+extended,Palindrome,Lunar Purnima,5,5,0,1
+extended,Palindrome,Lunar Ramadan,5,5,0,0
+extended,Palindrome,Lunar Rosh Hashanah,5,5,0,0
+extended,Palindrome,Lunar Sharad Navaratri,5,5,0,0
+extended,Palindrome,Lunar Vesak,5,5,0,0
+extended,Palindrome,Lunar Western Easter,5,5,0,0
+extended,Palindrome,Lunar Yom Kippur,5,5,0,0
+extended,Palindrome,Makar Sankranti,5,5,0,0
+extended,Repeated date,Astro Jupiter retrograde,1140,1140,0,343
+extended,Repeated date,Astro Jupiter turns direct,1140,1140,0,2
+extended,Repeated date,Astro Jupiter turns retrograde,1140,1140,0,5
+extended,Repeated date,Astro Mars retrograde,1140,1140,0,107
+extended,Repeated date,Astro Mars turns direct,1140,1140,0,3
+extended,Repeated date,Astro Mars turns retrograde,1140,1140,0,3
+extended,Repeated date,Astro Mercury retrograde,1140,1140,0,219
+extended,Repeated date,Astro Mercury turns direct,1140,1140,0,8
+extended,Repeated date,Astro Mercury turns retrograde,1140,1140,0,9
+extended,Repeated date,Astro Neptune retrograde,1140,1140,0,482
+extended,Repeated date,Astro Neptune turns direct,1140,1140,0,4
+extended,Repeated date,Astro Neptune turns retrograde,1140,1140,0,5
+extended,Repeated date,Astro Saturn retrograde,1140,1140,0,415
+extended,Repeated date,Astro Saturn turns direct,1140,1140,0,0
+extended,Repeated date,Astro Saturn turns retrograde,1140,1140,0,1
+extended,Repeated date,Astro Sidereal ingress,1140,1140,0,117
+extended,Repeated date,Astro Tropical ingress,1140,1140,0,162
+extended,Repeated date,Astro Uranus retrograde,1140,1140,0,470
+extended,Repeated date,Astro Uranus turns direct,1140,1140,0,3
+extended,Repeated date,Astro Uranus turns retrograde,1140,1140,0,2
+extended,Repeated date,Astro Venus retrograde,1140,1140,0,79
+extended,Repeated date,Astro Venus turns direct,1140,1140,0,0
+extended,Repeated date,Astro Venus turns retrograde,1140,1140,0,2
+extended,Repeated date,Christmas,1140,1140,0,0
+extended,Repeated date,Dongzhi,1140,1140,0,0
+extended,Repeated date,Lunar Amavasya,1140,1140,0,44
+extended,Repeated date,Lunar Buddha Purnima,1140,312,828,1
+extended,Repeated date,Lunar Chaitra Navaratri,1140,312,828,1
+extended,Repeated date,Lunar Diwali,1140,312,828,1
+extended,Repeated date,Lunar Eid al-Adha,1140,1140,0,1
+extended,Repeated date,Lunar Eid al-Fitr,1140,1140,0,4
+extended,Repeated date,Lunar Ekadashi,1140,1140,0,78
+extended,Repeated date,Lunar Good Friday,1140,1140,0,4
+extended,Repeated date,Lunar Guru Purnima,1140,312,828,1
+extended,Repeated date,Lunar Gyalpo Losar,1140,204,936,1
+extended,Repeated date,Lunar Hanukkah,1140,1140,0,2
+extended,Repeated date,Lunar Holi,1140,312,828,0
+extended,Repeated date,Lunar Laylat al-Qadr,1140,84,1056,0
+extended,Repeated date,Lunar Maha Kumbh Mela,1140,12,1128,1
+extended,Repeated date,Lunar Maha Shivaratri,1140,312,828,0
+extended,Repeated date,Lunar Muharram,1140,1140,0,92
+extended,Repeated date,Lunar New Year,1140,1140,0,3
+extended,Repeated date,Lunar Orthodox Easter,1140,1140,0,4
+extended,Repeated date,Lunar Passover,1140,1140,0,3
+extended,Repeated date,Lunar Pentecost,1140,1140,0,3
+extended,Repeated date,Lunar Purnima,1140,1140,0,38
+extended,Repeated date,Lunar Ramadan,1140,1140,0,96
+extended,Repeated date,Lunar Rosh Hashanah,1140,1140,0,3
+extended,Repeated date,Lunar Sharad Navaratri,1140,312,828,1
+extended,Repeated date,Lunar Vesak,1140,1140,0,1
+extended,Repeated date,Lunar Western Easter,1140,1140,0,3
+extended,Repeated date,Lunar Yom Kippur,1140,1140,0,3
+extended,Repeated date,Makar Sankranti,1140,312,828,0
+extended,Root 1,Astro Jupiter retrograde,3854,3854,0,1164
+extended,Root 1,Astro Jupiter turns direct,3854,3854,0,8
+extended,Root 1,Astro Jupiter turns retrograde,3854,3854,0,9
+extended,Root 1,Astro Mars retrograde,3854,3854,0,356
+extended,Root 1,Astro Mars turns direct,3854,3854,0,5
+extended,Root 1,Astro Mars turns retrograde,3854,3854,0,3
+extended,Root 1,Astro Mercury retrograde,3854,3854,0,737
+extended,Root 1,Astro Mercury turns direct,3854,3854,0,32
+extended,Root 1,Astro Mercury turns retrograde,3854,3854,0,38
+extended,Root 1,Astro Neptune retrograde,3854,3854,0,1680
+extended,Root 1,Astro Neptune turns direct,3854,3854,0,6
+extended,Root 1,Astro Neptune turns retrograde,3854,3854,0,13
+extended,Root 1,Astro Saturn retrograde,3854,3854,0,1411
+extended,Root 1,Astro Saturn turns direct,3854,3854,0,7
+extended,Root 1,Astro Saturn turns retrograde,3854,3854,0,10
+extended,Root 1,Astro Sidereal ingress,3854,3854,0,495
+extended,Root 1,Astro Tropical ingress,3854,3854,0,489
+extended,Root 1,Astro Uranus retrograde,3854,3854,0,1580
+extended,Root 1,Astro Uranus turns direct,3854,3854,0,11
+extended,Root 1,Astro Uranus turns retrograde,3854,3854,0,8
+extended,Root 1,Astro Venus retrograde,3854,3854,0,281
+extended,Root 1,Astro Venus turns direct,3854,3854,0,5
+extended,Root 1,Astro Venus turns retrograde,3854,3854,0,8
+extended,Root 1,Christmas,3854,3854,0,11
+extended,Root 1,Dongzhi,3854,3854,0,9
+extended,Root 1,Lunar Amavasya,3854,3854,0,234
+extended,Root 1,Lunar Buddha Purnima,3854,1055,2799,3
+extended,Root 1,Lunar Chaitra Navaratri,3854,1055,2799,0
+extended,Root 1,Lunar Diwali,3854,1055,2799,4
+extended,Root 1,Lunar Eid al-Adha,3854,3854,0,15
+extended,Root 1,Lunar Eid al-Fitr,3854,3854,0,13
+extended,Root 1,Lunar Ekadashi,3854,3854,0,253
+extended,Root 1,Lunar Good Friday,3854,3854,0,9
+extended,Root 1,Lunar Guru Purnima,3854,1055,2799,3
+extended,Root 1,Lunar Gyalpo Losar,3854,689,3165,0
+extended,Root 1,Lunar Hanukkah,3854,3854,0,5
+extended,Root 1,Lunar Holi,3854,1055,2799,1
+extended,Root 1,Lunar Laylat al-Qadr,3854,283,3571,2
+extended,Root 1,Lunar Maha Kumbh Mela,3854,39,3815,5
+extended,Root 1,Lunar Maha Shivaratri,3854,1055,2799,9
+extended,Root 1,Lunar Muharram,3854,3854,0,324
+extended,Root 1,Lunar New Year,3854,3854,0,16
+extended,Root 1,Lunar Orthodox Easter,3854,3854,0,7
+extended,Root 1,Lunar Passover,3854,3854,0,0
+extended,Root 1,Lunar Pentecost,3854,3854,0,14
+extended,Root 1,Lunar Purnima,3854,3854,0,20
+extended,Root 1,Lunar Ramadan,3854,3854,0,328
+extended,Root 1,Lunar Rosh Hashanah,3854,3854,0,16
+extended,Root 1,Lunar Sharad Navaratri,3854,1055,2799,0
+extended,Root 1,Lunar Vesak,3854,3854,0,1
+extended,Root 1,Lunar Western Easter,3854,3854,0,13
+extended,Root 1,Lunar Yom Kippur,3854,3854,0,19
+extended,Root 1,Makar Sankranti,3854,1055,2799,2
+extended,Root 2,Astro Jupiter retrograde,3855,3855,0,1168
+extended,Root 2,Astro Jupiter turns direct,3855,3855,0,7
+extended,Root 2,Astro Jupiter turns retrograde,3855,3855,0,8
+extended,Root 2,Astro Mars retrograde,3855,3855,0,359
+extended,Root 2,Astro Mars turns direct,3855,3855,0,8
+extended,Root 2,Astro Mars turns retrograde,3855,3855,0,10
+extended,Root 2,Astro Mercury retrograde,3855,3855,0,727
+extended,Root 2,Astro Mercury turns direct,3855,3855,0,37
+extended,Root 2,Astro Mercury turns retrograde,3855,3855,0,30
+extended,Root 2,Astro Neptune retrograde,3855,3855,0,1683
+extended,Root 2,Astro Neptune turns direct,3855,3855,0,11
+extended,Root 2,Astro Neptune turns retrograde,3855,3855,0,5
+extended,Root 2,Astro Saturn retrograde,3855,3855,0,1411
+extended,Root 2,Astro Saturn turns direct,3855,3855,0,11
+extended,Root 2,Astro Saturn turns retrograde,3855,3855,0,13
+extended,Root 2,Astro Sidereal ingress,3855,3855,0,498
+extended,Root 2,Astro Tropical ingress,3855,3855,0,505
+extended,Root 2,Astro Uranus retrograde,3855,3855,0,1579
+extended,Root 2,Astro Uranus turns direct,3855,3855,0,8
+extended,Root 2,Astro Uranus turns retrograde,3855,3855,0,13
+extended,Root 2,Astro Venus retrograde,3855,3855,0,280
+extended,Root 2,Astro Venus turns direct,3855,3855,0,7
+extended,Root 2,Astro Venus turns retrograde,3855,3855,0,6
+extended,Root 2,Christmas,3855,3855,0,10
+extended,Root 2,Dongzhi,3855,3855,0,11
+extended,Root 2,Lunar Amavasya,3855,3855,0,222
+extended,Root 2,Lunar Buddha Purnima,3855,1053,2802,0
+extended,Root 2,Lunar Chaitra Navaratri,3855,1053,2802,2
+extended,Root 2,Lunar Diwali,3855,1053,2802,9
+extended,Root 2,Lunar Eid al-Adha,3855,3855,0,25
+extended,Root 2,Lunar Eid al-Fitr,3855,3855,0,23
+extended,Root 2,Lunar Ekadashi,3855,3855,0,260
+extended,Root 2,Lunar Good Friday,3855,3855,0,7
+extended,Root 2,Lunar Guru Purnima,3855,1053,2802,0
+extended,Root 2,Lunar Gyalpo Losar,3855,688,3167,3
+extended,Root 2,Lunar Hanukkah,3855,3855,0,1
+extended,Root 2,Lunar Holi,3855,1053,2802,0
+extended,Root 2,Lunar Laylat al-Qadr,3855,284,3571,1
+extended,Root 2,Lunar Maha Kumbh Mela,3855,41,3814,4
+extended,Root 2,Lunar Maha Shivaratri,3855,1053,2802,0
+extended,Root 2,Lunar Muharram,3855,3855,0,322
+extended,Root 2,Lunar New Year,3855,3855,0,12
+extended,Root 2,Lunar Orthodox Easter,3855,3855,0,10
+extended,Root 2,Lunar Passover,3855,3855,0,0
+extended,Root 2,Lunar Pentecost,3855,3855,0,11
+extended,Root 2,Lunar Purnima,3855,3855,0,37
+extended,Root 2,Lunar Ramadan,3855,3855,0,331
+extended,Root 2,Lunar Rosh Hashanah,3855,3855,0,25
+extended,Root 2,Lunar Sharad Navaratri,3855,1053,2802,1
+extended,Root 2,Lunar Vesak,3855,3855,0,1
+extended,Root 2,Lunar Western Easter,3855,3855,0,11
+extended,Root 2,Lunar Yom Kippur,3855,3855,0,23
+extended,Root 2,Makar Sankranti,3855,1053,2802,4
+extended,Root 3,Astro Jupiter retrograde,3857,3857,0,1165
+extended,Root 3,Astro Jupiter turns direct,3857,3857,0,12
+extended,Root 3,Astro Jupiter turns retrograde,3857,3857,0,8
+extended,Root 3,Astro Mars retrograde,3857,3857,0,357
+extended,Root 3,Astro Mars turns direct,3857,3857,0,4
+extended,Root 3,Astro Mars turns retrograde,3857,3857,0,7
+extended,Root 3,Astro Mercury retrograde,3857,3857,0,730
+extended,Root 3,Astro Mercury turns direct,3857,3857,0,34
+extended,Root 3,Astro Mercury turns retrograde,3857,3857,0,38
+extended,Root 3,Astro Neptune retrograde,3857,3857,0,1680
+extended,Root 3,Astro Neptune turns direct,3857,3857,0,13
+extended,Root 3,Astro Neptune turns retrograde,3857,3857,0,12
+extended,Root 3,Astro Saturn retrograde,3857,3857,0,1408
+extended,Root 3,Astro Saturn turns direct,3857,3857,0,11
+extended,Root 3,Astro Saturn turns retrograde,3857,3857,0,8
+extended,Root 3,Astro Sidereal ingress,3857,3857,0,493
+extended,Root 3,Astro Tropical ingress,3857,3857,0,498
+extended,Root 3,Astro Uranus retrograde,3857,3857,0,1581
+extended,Root 3,Astro Uranus turns direct,3857,3857,0,13
+extended,Root 3,Astro Uranus turns retrograde,3857,3857,0,10
+extended,Root 3,Astro Venus retrograde,3857,3857,0,280
+extended,Root 3,Astro Venus turns direct,3857,3857,0,8
+extended,Root 3,Astro Venus turns retrograde,3857,3857,0,6
+extended,Root 3,Christmas,3857,3857,0,10
+extended,Root 3,Dongzhi,3857,3857,0,10
+extended,Root 3,Lunar Amavasya,3857,3857,0,163
+extended,Root 3,Lunar Buddha Purnima,3857,1055,2802,0
+extended,Root 3,Lunar Chaitra Navaratri,3857,1055,2802,7
+extended,Root 3,Lunar Diwali,3857,1055,2802,6
+extended,Root 3,Lunar Eid al-Adha,3857,3857,0,12
+extended,Root 3,Lunar Eid al-Fitr,3857,3857,0,15
+extended,Root 3,Lunar Ekadashi,3857,3857,0,268
+extended,Root 3,Lunar Good Friday,3857,3857,0,5
+extended,Root 3,Lunar Guru Purnima,3857,1055,2802,0
+extended,Root 3,Lunar Gyalpo Losar,3857,690,3167,10
+extended,Root 3,Lunar Hanukkah,3857,3857,0,0
+extended,Root 3,Lunar Holi,3857,1055,2802,0
+extended,Root 3,Lunar Laylat al-Qadr,3857,285,3572,3
+extended,Root 3,Lunar Maha Kumbh Mela,3857,42,3815,5
+extended,Root 3,Lunar Maha Shivaratri,3857,1055,2802,0
+extended,Root 3,Lunar Muharram,3857,3857,0,319
+extended,Root 3,Lunar New Year,3857,3857,0,5
+extended,Root 3,Lunar Orthodox Easter,3857,3857,0,14
+extended,Root 3,Lunar Passover,3857,3857,0,5
+extended,Root 3,Lunar Pentecost,3857,3857,0,9
+extended,Root 3,Lunar Purnima,3857,3857,0,98
+extended,Root 3,Lunar Ramadan,3857,3857,0,323
+extended,Root 3,Lunar Rosh Hashanah,3857,3857,0,18
+extended,Root 3,Lunar Sharad Navaratri,3857,1055,2802,8
+extended,Root 3,Lunar Vesak,3857,3857,0,6
+extended,Root 3,Lunar Western Easter,3857,3857,0,9
+extended,Root 3,Lunar Yom Kippur,3857,3857,0,17
+extended,Root 3,Makar Sankranti,3857,1055,2802,3
+extended,Root 3/6/9,Astro Jupiter retrograde,11561,11561,0,3484
+extended,Root 3/6/9,Astro Jupiter turns direct,11561,11561,0,31
+extended,Root 3/6/9,Astro Jupiter turns retrograde,11561,11561,0,31
+extended,Root 3/6/9,Astro Mars retrograde,11561,11561,0,1078
+extended,Root 3/6/9,Astro Mars turns direct,11561,11561,0,11
+extended,Root 3/6/9,Astro Mars turns retrograde,11561,11561,0,14
+extended,Root 3/6/9,Astro Mercury retrograde,11561,11561,0,2219
+extended,Root 3/6/9,Astro Mercury turns direct,11561,11561,0,101
+extended,Root 3/6/9,Astro Mercury turns retrograde,11561,11561,0,91
+extended,Root 3/6/9,Astro Neptune retrograde,11561,11561,0,5039
+extended,Root 3/6/9,Astro Neptune turns direct,11561,11561,0,29
+extended,Root 3/6/9,Astro Neptune turns retrograde,11561,11561,0,28
+extended,Root 3/6/9,Astro Saturn retrograde,11561,11561,0,4220
+extended,Root 3/6/9,Astro Saturn turns direct,11561,11561,0,30
+extended,Root 3/6/9,Astro Saturn turns retrograde,11561,11561,0,23
+extended,Root 3/6/9,Astro Sidereal ingress,11561,11561,0,1539
+extended,Root 3/6/9,Astro Tropical ingress,11561,11561,0,1465
+extended,Root 3/6/9,Astro Uranus retrograde,11561,11561,0,4734
+extended,Root 3/6/9,Astro Uranus turns direct,11561,11561,0,30
+extended,Root 3/6/9,Astro Uranus turns retrograde,11561,11561,0,34
+extended,Root 3/6/9,Astro Venus retrograde,11561,11561,0,843
+extended,Root 3/6/9,Astro Venus turns direct,11561,11561,0,20
+extended,Root 3/6/9,Astro Venus turns retrograde,11561,11561,0,17
+extended,Root 3/6/9,Christmas,11561,11561,0,31
+extended,Root 3/6/9,Dongzhi,11561,11561,0,30
+extended,Root 3/6/9,Lunar Amavasya,11561,11561,0,395
+extended,Root 3/6/9,Lunar Buddha Purnima,11561,3160,8401,7
+extended,Root 3/6/9,Lunar Chaitra Navaratri,11561,3160,8401,10
+extended,Root 3/6/9,Lunar Diwali,11561,3160,8401,6
+extended,Root 3/6/9,Lunar Eid al-Adha,11561,11561,0,32
+extended,Root 3/6/9,Lunar Eid al-Fitr,11561,11561,0,30
+extended,Root 3/6/9,Lunar Ekadashi,11561,11561,0,783
+extended,Root 3/6/9,Lunar Good Friday,11561,11561,0,30
+extended,Root 3/6/9,Lunar Guru Purnima,11561,3160,8401,6
+extended,Root 3/6/9,Lunar Gyalpo Losar,11561,2065,9496,11
+extended,Root 3/6/9,Lunar Hanukkah,11561,11561,0,34
+extended,Root 3/6/9,Lunar Holi,11561,3160,8401,10
+extended,Root 3/6/9,Lunar Laylat al-Qadr,11561,847,10714,3
+extended,Root 3/6/9,Lunar Maha Kumbh Mela,11561,122,11439,15
+extended,Root 3/6/9,Lunar Maha Shivaratri,11561,3160,8401,13
+extended,Root 3/6/9,Lunar Muharram,11561,11561,0,964
+extended,Root 3/6/9,Lunar New Year,11561,11561,0,32
+extended,Root 3/6/9,Lunar Orthodox Easter,11561,11561,0,35
+extended,Root 3/6/9,Lunar Passover,11561,11561,0,31
+extended,Root 3/6/9,Lunar Pentecost,11561,11561,0,32
+extended,Root 3/6/9,Lunar Purnima,11561,11561,0,385
+extended,Root 3/6/9,Lunar Ramadan,11561,11561,0,964
+extended,Root 3/6/9,Lunar Rosh Hashanah,11561,11561,0,32
+extended,Root 3/6/9,Lunar Sharad Navaratri,11561,3160,8401,8
+extended,Root 3/6/9,Lunar Vesak,11561,11561,0,32
+extended,Root 3/6/9,Lunar Western Easter,11561,11561,0,33
+extended,Root 3/6/9,Lunar Yom Kippur,11561,11561,0,37
+extended,Root 3/6/9,Makar Sankranti,11561,3160,8401,7
+extended,Root 4,Astro Jupiter retrograde,3857,3857,0,1168
+extended,Root 4,Astro Jupiter turns direct,3857,3857,0,11
+extended,Root 4,Astro Jupiter turns retrograde,3857,3857,0,9
+extended,Root 4,Astro Mars retrograde,3857,3857,0,363
+extended,Root 4,Astro Mars turns direct,3857,3857,0,3
+extended,Root 4,Astro Mars turns retrograde,3857,3857,0,5
+extended,Root 4,Astro Mercury retrograde,3857,3857,0,737
+extended,Root 4,Astro Mercury turns direct,3857,3857,0,37
+extended,Root 4,Astro Mercury turns retrograde,3857,3857,0,32
+extended,Root 4,Astro Neptune retrograde,3857,3857,0,1679
+extended,Root 4,Astro Neptune turns direct,3857,3857,0,14
+extended,Root 4,Astro Neptune turns retrograde,3857,3857,0,13
+extended,Root 4,Astro Saturn retrograde,3857,3857,0,1408
+extended,Root 4,Astro Saturn turns direct,3857,3857,0,9
+extended,Root 4,Astro Saturn turns retrograde,3857,3857,0,12
+extended,Root 4,Astro Sidereal ingress,3857,3857,0,515
+extended,Root 4,Astro Tropical ingress,3857,3857,0,509
+extended,Root 4,Astro Uranus retrograde,3857,3857,0,1579
+extended,Root 4,Astro Uranus turns direct,3857,3857,0,9
+extended,Root 4,Astro Uranus turns retrograde,3857,3857,0,10
+extended,Root 4,Astro Venus retrograde,3857,3857,0,279
+extended,Root 4,Astro Venus turns direct,3857,3857,0,5
+extended,Root 4,Astro Venus turns retrograde,3857,3857,0,7
+extended,Root 4,Christmas,3857,3857,0,10
+extended,Root 4,Dongzhi,3857,3857,0,11
+extended,Root 4,Lunar Amavasya,3857,3857,0,95
+extended,Root 4,Lunar Buddha Purnima,3857,1053,2804,0
+extended,Root 4,Lunar Chaitra Navaratri,3857,1053,2804,4
+extended,Root 4,Lunar Diwali,3857,1053,2804,7
+extended,Root 4,Lunar Eid al-Adha,3857,3857,0,9
+extended,Root 4,Lunar Eid al-Fitr,3857,3857,0,14
+extended,Root 4,Lunar Ekadashi,3857,3857,0,250
+extended,Root 4,Lunar Good Friday,3857,3857,0,9
+extended,Root 4,Lunar Guru Purnima,3857,1053,2804,0
+extended,Root 4,Lunar Gyalpo Losar,3857,688,3169,3
+extended,Root 4,Lunar Hanukkah,3857,3857,0,3
+extended,Root 4,Lunar Holi,3857,1053,2804,0
+extended,Root 4,Lunar Laylat al-Qadr,3857,283,3574,1
+extended,Root 4,Lunar Maha Kumbh Mela,3857,41,3816,5
+extended,Root 4,Lunar Maha Shivaratri,3857,1053,2804,0
+extended,Root 4,Lunar Muharram,3857,3857,0,322
+extended,Root 4,Lunar New Year,3857,3857,0,0
+extended,Root 4,Lunar Orthodox Easter,3857,3857,0,12
+extended,Root 4,Lunar Passover,3857,3857,0,11
+extended,Root 4,Lunar Pentecost,3857,3857,0,9
+extended,Root 4,Lunar Purnima,3857,3857,0,171
+extended,Root 4,Lunar Ramadan,3857,3857,0,325
+extended,Root 4,Lunar Rosh Hashanah,3857,3857,0,13
+extended,Root 4,Lunar Sharad Navaratri,3857,1053,2804,12
+extended,Root 4,Lunar Vesak,3857,3857,0,15
+extended,Root 4,Lunar Western Easter,3857,3857,0,8
+extended,Root 4,Lunar Yom Kippur,3857,3857,0,9
+extended,Root 4,Makar Sankranti,3857,1053,2804,4
+extended,Root 5,Astro Jupiter retrograde,3854,3854,0,1166
+extended,Root 5,Astro Jupiter turns direct,3854,3854,0,11
+extended,Root 5,Astro Jupiter turns retrograde,3854,3854,0,9
+extended,Root 5,Astro Mars retrograde,3854,3854,0,362
+extended,Root 5,Astro Mars turns direct,3854,3854,0,7
+extended,Root 5,Astro Mars turns retrograde,3854,3854,0,3
+extended,Root 5,Astro Mercury retrograde,3854,3854,0,731
+extended,Root 5,Astro Mercury turns direct,3854,3854,0,31
+extended,Root 5,Astro Mercury turns retrograde,3854,3854,0,38
+extended,Root 5,Astro Neptune retrograde,3854,3854,0,1679
+extended,Root 5,Astro Neptune turns direct,3854,3854,0,8
+extended,Root 5,Astro Neptune turns retrograde,3854,3854,0,11
+extended,Root 5,Astro Saturn retrograde,3854,3854,0,1412
+extended,Root 5,Astro Saturn turns direct,3854,3854,0,13
+extended,Root 5,Astro Saturn turns retrograde,3854,3854,0,8
+extended,Root 5,Astro Sidereal ingress,3854,3854,0,486
+extended,Root 5,Astro Tropical ingress,3854,3854,0,488
+extended,Root 5,Astro Uranus retrograde,3854,3854,0,1577
+extended,Root 5,Astro Uranus turns direct,3854,3854,0,12
+extended,Root 5,Astro Uranus turns retrograde,3854,3854,0,8
+extended,Root 5,Astro Venus retrograde,3854,3854,0,283
+extended,Root 5,Astro Venus turns direct,3854,3854,0,8
+extended,Root 5,Astro Venus turns retrograde,3854,3854,0,7
+extended,Root 5,Christmas,3854,3854,0,10
+extended,Root 5,Dongzhi,3854,3854,0,12
+extended,Root 5,Lunar Amavasya,3854,3854,0,25
+extended,Root 5,Lunar Buddha Purnima,3854,1052,2802,0
+extended,Root 5,Lunar Chaitra Navaratri,3854,1052,2802,10
+extended,Root 5,Lunar Diwali,3854,1052,2802,0
+extended,Root 5,Lunar Eid al-Adha,3854,3854,0,4
+extended,Root 5,Lunar Eid al-Fitr,3854,3854,0,10
+extended,Root 5,Lunar Ekadashi,3854,3854,0,258
+extended,Root 5,Lunar Good Friday,3854,3854,0,10
+extended,Root 5,Lunar Guru Purnima,3854,1052,2802,0
+extended,Root 5,Lunar Gyalpo Losar,3854,686,3168,0
+extended,Root 5,Lunar Hanukkah,3854,3854,0,10
+extended,Root 5,Lunar Holi,3854,1052,2802,0
+extended,Root 5,Lunar Laylat al-Qadr,3854,280,3574,0
+extended,Root 5,Lunar Maha Kumbh Mela,3854,42,3812,6
+extended,Root 5,Lunar Maha Shivaratri,3854,1052,2802,0
+extended,Root 5,Lunar Muharram,3854,3854,0,320
+extended,Root 5,Lunar New Year,3854,3854,0,1
+extended,Root 5,Lunar Orthodox Easter,3854,3854,0,14
+extended,Root 5,Lunar Passover,3854,3854,0,21
+extended,Root 5,Lunar Pentecost,3854,3854,0,9
+extended,Root 5,Lunar Purnima,3854,3854,0,227
+extended,Root 5,Lunar Ramadan,3854,3854,0,323
+extended,Root 5,Lunar Rosh Hashanah,3854,3854,0,7
+extended,Root 5,Lunar Sharad Navaratri,3854,1052,2802,5
+extended,Root 5,Lunar Vesak,3854,3854,0,19
+extended,Root 5,Lunar Western Easter,3854,3854,0,6
+extended,Root 5,Lunar Yom Kippur,3854,3854,0,2
+extended,Root 5,Makar Sankranti,3854,1052,2802,2
+extended,Root 6,Astro Jupiter retrograde,3852,3852,0,1159
+extended,Root 6,Astro Jupiter turns direct,3852,3852,0,12
+extended,Root 6,Astro Jupiter turns retrograde,3852,3852,0,14
+extended,Root 6,Astro Mars retrograde,3852,3852,0,363
+extended,Root 6,Astro Mars turns direct,3852,3852,0,2
+extended,Root 6,Astro Mars turns retrograde,3852,3852,0,3
+extended,Root 6,Astro Mercury retrograde,3852,3852,0,747
+extended,Root 6,Astro Mercury turns direct,3852,3852,0,33
+extended,Root 6,Astro Mercury turns retrograde,3852,3852,0,29
+extended,Root 6,Astro Neptune retrograde,3852,3852,0,1682
+extended,Root 6,Astro Neptune turns direct,3852,3852,0,6
+extended,Root 6,Astro Neptune turns retrograde,3852,3852,0,7
+extended,Root 6,Astro Saturn retrograde,3852,3852,0,1403
+extended,Root 6,Astro Saturn turns direct,3852,3852,0,9
+extended,Root 6,Astro Saturn turns retrograde,3852,3852,0,9
+extended,Root 6,Astro Sidereal ingress,3852,3852,0,524
+extended,Root 6,Astro Tropical ingress,3852,3852,0,490
+extended,Root 6,Astro Uranus retrograde,3852,3852,0,1577
+extended,Root 6,Astro Uranus turns direct,3852,3852,0,7
+extended,Root 6,Astro Uranus turns retrograde,3852,3852,0,13
+extended,Root 6,Astro Venus retrograde,3852,3852,0,283
+extended,Root 6,Astro Venus turns direct,3852,3852,0,4
+extended,Root 6,Astro Venus turns retrograde,3852,3852,0,6
+extended,Root 6,Christmas,3852,3852,0,10
+extended,Root 6,Dongzhi,3852,3852,0,10
+extended,Root 6,Lunar Amavasya,3852,3852,0,23
+extended,Root 6,Lunar Buddha Purnima,3852,1052,2800,1
+extended,Root 6,Lunar Chaitra Navaratri,3852,1052,2800,3
+extended,Root 6,Lunar Diwali,3852,1052,2800,0
+extended,Root 6,Lunar Eid al-Adha,3852,3852,0,5
+extended,Root 6,Lunar Eid al-Fitr,3852,3852,0,5
+extended,Root 6,Lunar Ekadashi,3852,3852,0,255
+extended,Root 6,Lunar Good Friday,3852,3852,0,13
+extended,Root 6,Lunar Guru Purnima,3852,1052,2800,3
+extended,Root 6,Lunar Gyalpo Losar,3852,687,3165,0
+extended,Root 6,Lunar Hanukkah,3852,3852,0,20
+extended,Root 6,Lunar Holi,3852,1052,2800,0
+extended,Root 6,Lunar Laylat al-Qadr,3852,280,3572,0
+extended,Root 6,Lunar Maha Kumbh Mela,3852,40,3812,5
+extended,Root 6,Lunar Maha Shivaratri,3852,1052,2800,0
+extended,Root 6,Lunar Muharram,3852,3852,0,324
+extended,Root 6,Lunar New Year,3852,3852,0,9
+extended,Root 6,Lunar Orthodox Easter,3852,3852,0,11
+extended,Root 6,Lunar Passover,3852,3852,0,20
+extended,Root 6,Lunar Pentecost,3852,3852,0,9
+extended,Root 6,Lunar Purnima,3852,3852,0,235
+extended,Root 6,Lunar Ramadan,3852,3852,0,323
+extended,Root 6,Lunar Rosh Hashanah,3852,3852,0,2
+extended,Root 6,Lunar Sharad Navaratri,3852,1052,2800,0
+extended,Root 6,Lunar Vesak,3852,3852,0,21
+extended,Root 6,Lunar Western Easter,3852,3852,0,10
+extended,Root 6,Lunar Yom Kippur,3852,3852,0,0
+extended,Root 6,Makar Sankranti,3852,1052,2800,2
+extended,Root 7,Astro Jupiter retrograde,3849,3849,0,1159
+extended,Root 7,Astro Jupiter turns direct,3849,3849,0,9
+extended,Root 7,Astro Jupiter turns retrograde,3849,3849,0,10
+extended,Root 7,Astro Mars retrograde,3849,3849,0,362
+extended,Root 7,Astro Mars turns direct,3849,3849,0,3
+extended,Root 7,Astro Mars turns retrograde,3849,3849,0,5
+extended,Root 7,Astro Mercury retrograde,3849,3849,0,738
+extended,Root 7,Astro Mercury turns direct,3849,3849,0,35
+extended,Root 7,Astro Mercury turns retrograde,3849,3849,0,35
+extended,Root 7,Astro Neptune retrograde,3849,3849,0,1679
+extended,Root 7,Astro Neptune turns direct,3849,3849,0,16
+extended,Root 7,Astro Neptune turns retrograde,3849,3849,0,11
+extended,Root 7,Astro Saturn retrograde,3849,3849,0,1403
+extended,Root 7,Astro Saturn turns direct,3849,3849,0,10
+extended,Root 7,Astro Saturn turns retrograde,3849,3849,0,14
+extended,Root 7,Astro Sidereal ingress,3849,3849,0,487
+extended,Root 7,Astro Tropical ingress,3849,3849,0,512
+extended,Root 7,Astro Uranus retrograde,3849,3849,0,1580
+extended,Root 7,Astro Uranus turns direct,3849,3849,0,13
+extended,Root 7,Astro Uranus turns retrograde,3849,3849,0,10
+extended,Root 7,Astro Venus retrograde,3849,3849,0,282
+extended,Root 7,Astro Venus turns direct,3849,3849,0,8
+extended,Root 7,Astro Venus turns retrograde,3849,3849,0,7
+extended,Root 7,Christmas,3849,3849,0,11
+extended,Root 7,Dongzhi,3849,3849,0,10
+extended,Root 7,Lunar Amavasya,3849,3849,0,61
+extended,Root 7,Lunar Buddha Purnima,3849,1051,2798,5
+extended,Root 7,Lunar Chaitra Navaratri,3849,1051,2798,0
+extended,Root 7,Lunar Diwali,3849,1051,2798,0
+extended,Root 7,Lunar Eid al-Adha,3849,3849,0,3
+extended,Root 7,Lunar Eid al-Fitr,3849,3849,0,2
+extended,Root 7,Lunar Ekadashi,3849,3849,0,254
+extended,Root 7,Lunar Good Friday,3849,3849,0,15
+extended,Root 7,Lunar Guru Purnima,3849,1051,2798,3
+extended,Root 7,Lunar Gyalpo Losar,3849,686,3163,0
+extended,Root 7,Lunar Hanukkah,3849,3849,0,21
+extended,Root 7,Lunar Holi,3849,1051,2798,7
+extended,Root 7,Lunar Laylat al-Qadr,3849,280,3569,0
+extended,Root 7,Lunar Maha Kumbh Mela,3849,41,3808,5
+extended,Root 7,Lunar Maha Shivaratri,3849,1051,2798,0
+extended,Root 7,Lunar Muharram,3849,3849,0,322
+extended,Root 7,Lunar New Year,3849,3849,0,16
+extended,Root 7,Lunar Orthodox Easter,3849,3849,0,10
+extended,Root 7,Lunar Passover,3849,3849,0,18
+extended,Root 7,Lunar Pentecost,3849,3849,0,7
+extended,Root 7,Lunar Purnima,3849,3849,0,198
+extended,Root 7,Lunar Ramadan,3849,3849,0,319
+extended,Root 7,Lunar Rosh Hashanah,3849,3849,0,0
+extended,Root 7,Lunar Sharad Navaratri,3849,1051,2798,0
+extended,Root 7,Lunar Vesak,3849,3849,0,16
+extended,Root 7,Lunar Western Easter,3849,3849,0,11
+extended,Root 7,Lunar Yom Kippur,3849,3849,0,0
+extended,Root 7,Makar Sankranti,3849,1051,2798,4
+extended,Root 8,Astro Jupiter retrograde,3850,3850,0,1159
+extended,Root 8,Astro Jupiter turns direct,3850,3850,0,10
+extended,Root 8,Astro Jupiter turns retrograde,3850,3850,0,10
+extended,Root 8,Astro Mars retrograde,3850,3850,0,360
+extended,Root 8,Astro Mars turns direct,3850,3850,0,7
+extended,Root 8,Astro Mars turns retrograde,3850,3850,0,4
+extended,Root 8,Astro Mercury retrograde,3850,3850,0,748
+extended,Root 8,Astro Mercury turns direct,3850,3850,0,26
+extended,Root 8,Astro Mercury turns retrograde,3850,3850,0,35
+extended,Root 8,Astro Neptune retrograde,3850,3850,0,1674
+extended,Root 8,Astro Neptune turns direct,3850,3850,0,11
+extended,Root 8,Astro Neptune turns retrograde,3850,3850,0,13
+extended,Root 8,Astro Saturn retrograde,3850,3850,0,1409
+extended,Root 8,Astro Saturn turns direct,3850,3850,0,12
+extended,Root 8,Astro Saturn turns retrograde,3850,3850,0,12
+extended,Root 8,Astro Sidereal ingress,3850,3850,0,498
+extended,Root 8,Astro Tropical ingress,3850,3850,0,502
+extended,Root 8,Astro Uranus retrograde,3850,3850,0,1577
+extended,Root 8,Astro Uranus turns direct,3850,3850,0,10
+extended,Root 8,Astro Uranus turns retrograde,3850,3850,0,11
+extended,Root 8,Astro Venus retrograde,3850,3850,0,281
+extended,Root 8,Astro Venus turns direct,3850,3850,0,7
+extended,Root 8,Astro Venus turns retrograde,3850,3850,0,8
+extended,Root 8,Christmas,3850,3850,0,11
+extended,Root 8,Dongzhi,3850,3850,0,11
+extended,Root 8,Lunar Amavasya,3850,3850,0,136
+extended,Root 8,Lunar Buddha Purnima,3850,1053,2797,11
+extended,Root 8,Lunar Chaitra Navaratri,3850,1053,2797,0
+extended,Root 8,Lunar Diwali,3850,1053,2797,0
+extended,Root 8,Lunar Eid al-Adha,3850,3850,0,10
+extended,Root 8,Lunar Eid al-Fitr,3850,3850,0,6
+extended,Root 8,Lunar Ekadashi,3850,3850,0,264
+extended,Root 8,Lunar Good Friday,3850,3850,0,15
+extended,Root 8,Lunar Guru Purnima,3850,1053,2797,14
+extended,Root 8,Lunar Gyalpo Losar,3850,688,3162,0
+extended,Root 8,Lunar Hanukkah,3850,3850,0,21
+extended,Root 8,Lunar Holi,3850,1053,2797,8
+extended,Root 8,Lunar Laylat al-Qadr,3850,281,3569,0
+extended,Root 8,Lunar Maha Kumbh Mela,3850,39,3811,5
+extended,Root 8,Lunar Maha Shivaratri,3850,1053,2797,4
+extended,Root 8,Lunar Muharram,3850,3850,0,328
+extended,Root 8,Lunar New Year,3850,3850,0,18
+extended,Root 8,Lunar Orthodox Easter,3850,3850,0,7
+extended,Root 8,Lunar Passover,3850,3850,0,14
+extended,Root 8,Lunar Pentecost,3850,3850,0,13
+extended,Root 8,Lunar Purnima,3850,3850,0,131
+extended,Root 8,Lunar Ramadan,3850,3850,0,318
+extended,Root 8,Lunar Rosh Hashanah,3850,3850,0,2
+extended,Root 8,Lunar Sharad Navaratri,3850,1053,2797,0
+extended,Root 8,Lunar Vesak,3850,3850,0,11
+extended,Root 8,Lunar Western Easter,3850,3850,0,13
+extended,Root 8,Lunar Yom Kippur,3850,3850,0,5
+extended,Root 8,Makar Sankranti,3850,1053,2797,3
+extended,Root 9,Astro Jupiter retrograde,3852,3852,0,1160
+extended,Root 9,Astro Jupiter turns direct,3852,3852,0,7
+extended,Root 9,Astro Jupiter turns retrograde,3852,3852,0,9
+extended,Root 9,Astro Mars retrograde,3852,3852,0,358
+extended,Root 9,Astro Mars turns direct,3852,3852,0,5
+extended,Root 9,Astro Mars turns retrograde,3852,3852,0,4
+extended,Root 9,Astro Mercury retrograde,3852,3852,0,742
+extended,Root 9,Astro Mercury turns direct,3852,3852,0,34
+extended,Root 9,Astro Mercury turns retrograde,3852,3852,0,24
+extended,Root 9,Astro Neptune retrograde,3852,3852,0,1677
+extended,Root 9,Astro Neptune turns direct,3852,3852,0,10
+extended,Root 9,Astro Neptune turns retrograde,3852,3852,0,9
+extended,Root 9,Astro Saturn retrograde,3852,3852,0,1409
+extended,Root 9,Astro Saturn turns direct,3852,3852,0,10
+extended,Root 9,Astro Saturn turns retrograde,3852,3852,0,6
+extended,Root 9,Astro Sidereal ingress,3852,3852,0,522
+extended,Root 9,Astro Tropical ingress,3852,3852,0,477
+extended,Root 9,Astro Uranus retrograde,3852,3852,0,1576
+extended,Root 9,Astro Uranus turns direct,3852,3852,0,10
+extended,Root 9,Astro Uranus turns retrograde,3852,3852,0,11
+extended,Root 9,Astro Venus retrograde,3852,3852,0,280
+extended,Root 9,Astro Venus turns direct,3852,3852,0,8
+extended,Root 9,Astro Venus turns retrograde,3852,3852,0,5
+extended,Root 9,Christmas,3852,3852,0,11
+extended,Root 9,Dongzhi,3852,3852,0,10
+extended,Root 9,Lunar Amavasya,3852,3852,0,209
+extended,Root 9,Lunar Buddha Purnima,3852,1053,2799,6
+extended,Root 9,Lunar Chaitra Navaratri,3852,1053,2799,0
+extended,Root 9,Lunar Diwali,3852,1053,2799,0
+extended,Root 9,Lunar Eid al-Adha,3852,3852,0,15
+extended,Root 9,Lunar Eid al-Fitr,3852,3852,0,10
+extended,Root 9,Lunar Ekadashi,3852,3852,0,260
+extended,Root 9,Lunar Good Friday,3852,3852,0,12
+extended,Root 9,Lunar Guru Purnima,3852,1053,2799,3
+extended,Root 9,Lunar Gyalpo Losar,3852,688,3164,1
+extended,Root 9,Lunar Hanukkah,3852,3852,0,14
+extended,Root 9,Lunar Holi,3852,1053,2799,10
+extended,Root 9,Lunar Laylat al-Qadr,3852,282,3570,0
+extended,Root 9,Lunar Maha Kumbh Mela,3852,40,3812,5
+extended,Root 9,Lunar Maha Shivaratri,3852,1053,2799,13
+extended,Root 9,Lunar Muharram,3852,3852,0,321
+extended,Root 9,Lunar New Year,3852,3852,0,18
+extended,Root 9,Lunar Orthodox Easter,3852,3852,0,10
+extended,Root 9,Lunar Passover,3852,3852,0,6
+extended,Root 9,Lunar Pentecost,3852,3852,0,14
+extended,Root 9,Lunar Purnima,3852,3852,0,52
+extended,Root 9,Lunar Ramadan,3852,3852,0,318
+extended,Root 9,Lunar Rosh Hashanah,3852,3852,0,12
+extended,Root 9,Lunar Sharad Navaratri,3852,1053,2799,0
+extended,Root 9,Lunar Vesak,3852,3852,0,5
+extended,Root 9,Lunar Western Easter,3852,3852,0,14
+extended,Root 9,Lunar Yom Kippur,3852,3852,0,20
+extended,Root 9,Makar Sankranti,3852,1053,2799,2
+extended,Year AAAA,Astro Jupiter retrograde,0,0,0,0
+extended,Year AAAA,Astro Jupiter turns direct,0,0,0,0
+extended,Year AAAA,Astro Jupiter turns retrograde,0,0,0,0
+extended,Year AAAA,Astro Mars retrograde,0,0,0,0
+extended,Year AAAA,Astro Mars turns direct,0,0,0,0
+extended,Year AAAA,Astro Mars turns retrograde,0,0,0,0
+extended,Year AAAA,Astro Mercury retrograde,0,0,0,0
+extended,Year AAAA,Astro Mercury turns direct,0,0,0,0
+extended,Year AAAA,Astro Mercury turns retrograde,0,0,0,0
+extended,Year AAAA,Astro Neptune retrograde,0,0,0,0
+extended,Year AAAA,Astro Neptune turns direct,0,0,0,0
+extended,Year AAAA,Astro Neptune turns retrograde,0,0,0,0
+extended,Year AAAA,Astro Saturn retrograde,0,0,0,0
+extended,Year AAAA,Astro Saturn turns direct,0,0,0,0
+extended,Year AAAA,Astro Saturn turns retrograde,0,0,0,0
+extended,Year AAAA,Astro Sidereal ingress,0,0,0,0
+extended,Year AAAA,Astro Tropical ingress,0,0,0,0
+extended,Year AAAA,Astro Uranus retrograde,0,0,0,0
+extended,Year AAAA,Astro Uranus turns direct,0,0,0,0
+extended,Year AAAA,Astro Uranus turns retrograde,0,0,0,0
+extended,Year AAAA,Astro Venus retrograde,0,0,0,0
+extended,Year AAAA,Astro Venus turns direct,0,0,0,0
+extended,Year AAAA,Astro Venus turns retrograde,0,0,0,0
+extended,Year AAAA,Christmas,0,0,0,0
+extended,Year AAAA,Dongzhi,0,0,0,0
+extended,Year AAAA,Lunar Amavasya,0,0,0,0
+extended,Year AAAA,Lunar Buddha Purnima,0,0,0,0
+extended,Year AAAA,Lunar Chaitra Navaratri,0,0,0,0
+extended,Year AAAA,Lunar Diwali,0,0,0,0
+extended,Year AAAA,Lunar Eid al-Adha,0,0,0,0
+extended,Year AAAA,Lunar Eid al-Fitr,0,0,0,0
+extended,Year AAAA,Lunar Ekadashi,0,0,0,0
+extended,Year AAAA,Lunar Good Friday,0,0,0,0
+extended,Year AAAA,Lunar Guru Purnima,0,0,0,0
+extended,Year AAAA,Lunar Gyalpo Losar,0,0,0,0
+extended,Year AAAA,Lunar Hanukkah,0,0,0,0
+extended,Year AAAA,Lunar Holi,0,0,0,0
+extended,Year AAAA,Lunar Laylat al-Qadr,0,0,0,0
+extended,Year AAAA,Lunar Maha Kumbh Mela,0,0,0,0
+extended,Year AAAA,Lunar Maha Shivaratri,0,0,0,0
+extended,Year AAAA,Lunar Muharram,0,0,0,0
+extended,Year AAAA,Lunar New Year,0,0,0,0
+extended,Year AAAA,Lunar Orthodox Easter,0,0,0,0
+extended,Year AAAA,Lunar Passover,0,0,0,0
+extended,Year AAAA,Lunar Pentecost,0,0,0,0
+extended,Year AAAA,Lunar Purnima,0,0,0,0
+extended,Year AAAA,Lunar Ramadan,0,0,0,0
+extended,Year AAAA,Lunar Rosh Hashanah,0,0,0,0
+extended,Year AAAA,Lunar Sharad Navaratri,0,0,0,0
+extended,Year AAAA,Lunar Vesak,0,0,0,0
+extended,Year AAAA,Lunar Western Easter,0,0,0,0
+extended,Year AAAA,Lunar Yom Kippur,0,0,0,0
+extended,Year AAAA,Makar Sankranti,0,0,0,0
+extended,Year ABAB,Astro Jupiter retrograde,366,366,0,121
+extended,Year ABAB,Astro Jupiter turns direct,366,366,0,1
+extended,Year ABAB,Astro Jupiter turns retrograde,366,366,0,1
+extended,Year ABAB,Astro Mars retrograde,366,366,0,65
+extended,Year ABAB,Astro Mars turns direct,366,366,0,1
+extended,Year ABAB,Astro Mars turns retrograde,366,366,0,1
+extended,Year ABAB,Astro Mercury retrograde,366,366,0,67
+extended,Year ABAB,Astro Mercury turns direct,366,366,0,3
+extended,Year ABAB,Astro Mercury turns retrograde,366,366,0,3
+extended,Year ABAB,Astro Neptune retrograde,366,366,0,159
+extended,Year ABAB,Astro Neptune turns direct,366,366,0,1
+extended,Year ABAB,Astro Neptune turns retrograde,366,366,0,1
+extended,Year ABAB,Astro Saturn retrograde,366,366,0,141
+extended,Year ABAB,Astro Saturn turns direct,366,366,0,1
+extended,Year ABAB,Astro Saturn turns retrograde,366,366,0,1
+extended,Year ABAB,Astro Sidereal ingress,366,366,0,43
+extended,Year ABAB,Astro Tropical ingress,366,366,0,45
+extended,Year ABAB,Astro Uranus retrograde,366,366,0,148
+extended,Year ABAB,Astro Uranus turns direct,366,366,0,1
+extended,Year ABAB,Astro Uranus turns retrograde,366,366,0,1
+extended,Year ABAB,Astro Venus retrograde,366,366,0,43
+extended,Year ABAB,Astro Venus turns direct,366,366,0,1
+extended,Year ABAB,Astro Venus turns retrograde,366,366,0,1
+extended,Year ABAB,Christmas,366,366,0,1
+extended,Year ABAB,Dongzhi,366,366,0,1
+extended,Year ABAB,Lunar Amavasya,366,366,0,13
+extended,Year ABAB,Lunar Buddha Purnima,366,366,0,1
+extended,Year ABAB,Lunar Chaitra Navaratri,366,366,0,1
+extended,Year ABAB,Lunar Diwali,366,366,0,1
+extended,Year ABAB,Lunar Eid al-Adha,366,366,0,1
+extended,Year ABAB,Lunar Eid al-Fitr,366,366,0,1
+extended,Year ABAB,Lunar Ekadashi,366,366,0,26
+extended,Year ABAB,Lunar Good Friday,366,366,0,1
+extended,Year ABAB,Lunar Guru Purnima,366,366,0,1
+extended,Year ABAB,Lunar Gyalpo Losar,366,366,0,1
+extended,Year ABAB,Lunar Hanukkah,366,366,0,1
+extended,Year ABAB,Lunar Holi,366,366,0,1
+extended,Year ABAB,Lunar Laylat al-Qadr,366,366,0,1
+extended,Year ABAB,Lunar Maha Kumbh Mela,366,0,366,0
+extended,Year ABAB,Lunar Maha Shivaratri,366,366,0,1
+extended,Year ABAB,Lunar Muharram,366,366,0,29
+extended,Year ABAB,Lunar New Year,366,366,0,1
+extended,Year ABAB,Lunar Orthodox Easter,366,366,0,1
+extended,Year ABAB,Lunar Passover,366,366,0,1
+extended,Year ABAB,Lunar Pentecost,366,366,0,1
+extended,Year ABAB,Lunar Purnima,366,366,0,13
+extended,Year ABAB,Lunar Ramadan,366,366,0,30
+extended,Year ABAB,Lunar Rosh Hashanah,366,366,0,1
+extended,Year ABAB,Lunar Sharad Navaratri,366,366,0,1
+extended,Year ABAB,Lunar Vesak,366,366,0,1
+extended,Year ABAB,Lunar Western Easter,366,366,0,1
+extended,Year ABAB,Lunar Yom Kippur,366,366,0,1
+extended,Year ABAB,Makar Sankranti,366,366,0,1

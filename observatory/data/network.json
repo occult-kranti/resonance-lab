@@ -1,0 +1,13 @@
+{"nodes":[
+{"id":"cavity","label":"Earth–ionosphere cavity","x":435,"y":170,"type":0,"note":"A lossy, dispersive waveguide supports broad resonances.","source":"docs/physics"},
+{"id":"lightning","label":"Lightning","x":132,"y":65,"type":0,"note":"Lightning contributes ELF energy. Geographic coverage differs across detectors.","source":"reports/3-physics"},
+{"id":"sun","label":"Solar ejections","x":430,"y":45,"type":0,"note":"An eruption and its possible arrival at Earth have different times.","source":"reports/3-space"},
+{"id":"geomag","label":"Geomagnetic activity","x":755,"y":65,"type":1,"note":"Kp is a global disturbance index. It does not directly measure cavity modes.","source":"reports/4-space"},
+{"id":"peak","label":"Fitted peaks","x":245,"y":246,"type":1,"note":"Peak position and peak height describe different quantities.","source":"reports/3-archives"},
+{"id":"trace","label":"Plotted frequency","x":587,"y":242,"type":1,"note":"Hourly estimates can be lost when colored lines overlap.","source":"docs/reconstruction"},
+{"id":"gap","label":"Missing slots","x":109,"y":364,"type":1,"note":"Study-specific masking, image clipping and acquisition failures are different hypotheses.","source":"docs/statistical-exports"},
+{"id":"dates","label":"Repeated dates","x":360,"y":376,"type":2,"note":"Weekly control pairs can share lunar phases with their targets.","source":"reports/3-culture"},
+{"id":"storm","label":"Storm-day contrast","x":769,"y":352,"type":2,"note":"Vernadsky north–south readings differ. Timing and component dependence limit interpretation.","source":"reports/4-space"},
+{"id":"control","label":"Sensitivity checks","x":555,"y":380,"type":2,"note":"Alter matching, examine shifts and compare independent stations.","source":"reports/4-stats"},
+{"id":"hrn","label":"Hornsund intensity","x":101,"y":177,"type":1,"note":"Daily intensity peaks can occur well away from peak lightning counts.","source":"reports/3-physics"}],
+"edges":[["lightning","excites","cavity"],["lightning","compared with","hrn"],["hrn","summarizes","peak"],["sun","can precede","geomag"],["cavity","modeled with","peak"],["cavity","studied via","trace"],["peak","can have","gap"],["peak","tested against","dates"],["trace","tested against","dates"],["trace","enters","storm"],["geomag","defines exposure for","storm"],["dates","challenged by","control"],["storm","challenged by","control"],["gap","can confound","dates"]]}

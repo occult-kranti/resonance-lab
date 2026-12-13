@@ -1,0 +1,19 @@
+{
+  "title": "Long Term study of the Schumann Resonance Regular Variations Using the Sierra Nevada station ground-based magnetometers. Data",
+  "author": "Alfonso Salinas Extremera",
+  "doi": "10.30827/Digibug.71563",
+  "station": "SN",
+  "instrument": "Sierra Nevada magnetometers, NS and EW, Spain, 37°02′N 3°19′W",
+  "coverage": "March 2013 through February 2017",
+  "cadence": "10 min, UTC start timestamps",
+  "channels": "NS and EW fitted spectra and parameters for three modes",
+  "license": "CC BY-NC-ND 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "retrieved": "2026-12-13",
+  "url": "https://digibug.ugr.es/bitstream/handle/10481/71563/Npz.zip?sequence=1&isAllowed=y",
+  "bytes": 3579685616,
+  "sha256": "800a37ba9a3bffe0d4111dc6b51135884ceb94a4b5330c52db7cbcecdf2fd9a2",
+  "md5": "c8a3b817ad5074ac03efa262129977c4",
+  "monthly_sensor_archives": 96,
+  "status": "Verified archive, 96 member CRCs checked, record array lengths verified. Contents withheld. No extra station added."
+}

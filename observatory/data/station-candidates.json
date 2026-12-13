@@ -1,0 +1,67 @@
+[
+  {
+    "url": "https://metax.fairdata.fi/v3/datasets/5d78867e-475b-40e9-8800-f7e2ef4487ed/files",
+    "doi": "doi:10.23729/fd-9c327c6f-8c2c-3b5d-9ec5-a9542c149f9d",
+    "license": "CC BY-NC 4.0",
+    "retrieved": "2026-12-13",
+    "status": "metadata only. Etsin 403, Metax download requires challenge. Depositor checksums unverified.",
+    "coverage": [
+      {
+        "start_date": "2005-11-03",
+        "end_date": "2024-06-18"
+      }
+    ],
+    "files": [
+      {
+        "filename": "data_dictionary.csv",
+        "size": 1994,
+        "checksum": "sha256:786d2225da9151ad31f1153dabfc307801647762e009b3ce6c27af21de00964d"
+      },
+      {
+        "filename": "hss_cir_proxy_onsets_173.csv",
+        "size": 36444,
+        "checksum": "sha256:2394ef16ba024393c5ba0d01848daf8b3ce5ef0c569817ac3484cb89ee48089d"
+      },
+      {
+        "filename": "hss_cir_proxy_onsets_173_with_icme_flags.csv",
+        "size": 16859,
+        "checksum": "sha256:d19b8c2be5261d89723cb3dbc35820e29b285e7a4225cdf0aaa14e789d92d257"
+      },
+      {
+        "filename": "README_20260902.txt",
+        "size": 2364,
+        "checksum": "sha256:5e5d2c093107c9345361f7bf714cfb09ae18b9b9c346e77c2d0ae453760f0a73"
+      },
+      {
+        "filename": "sr_event_windows_f1_weighted_average.csv",
+        "size": 8636343,
+        "checksum": "sha256:3eaaf8b8d7b55f092270fa2b680293adb1d39c82cba9802e199a6a89d2248999"
+      },
+      {
+        "filename": "sr_event_windows_hrn_lorentz_f1_q1_i1.csv",
+        "size": 8805810,
+        "checksum": "sha256:12d48300cd8a51ec3cfec6d828919c05f3120d3ca7d39cb0cced3b135b7b0f9b"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carloscanodomingo/SR_corr/c6e83b1d12bfd29afbb581dfa2055cfae4085c17/day_array_paper_3.mat",
+    "retrieved": "2026-12-13",
+    "size": 71636376,
+    "sha256": "b3b00d9b71f436ff0393261999e63aa1c00a7921e2ddfa494e3297a67977172a",
+    "status": "Downloaded. Unresolved MATLAB MCOS objects. No redistribution permission found."
+  },
+  {
+    "url": "https://zenodo.org/api/records/15225820/files/NiNo_SR_params_2024.csv/content",
+    "retrieved": "2026-12-13",
+    "size": 454417,
+    "sha256": "3183a14fafba0762f91522dfdddf356fa2609b86797d6512aefc2104bf7b0272",
+    "station": "Drozdovo",
+    "country": "Russia",
+    "lat": 56.54,
+    "lon": 43.83,
+    "channel": "magnetic NS modes 1\u20133",
+    "coverage": "2024",
+    "status": "Transferred only. Metadata and description conflict on permissions. Excluded."
+  }
+]

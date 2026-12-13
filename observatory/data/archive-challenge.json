@@ -1,0 +1,580 @@
+{
+  "tomsk": {
+    "A1F1": {
+      "rho": -0.0867,
+      "byHourCentered": -0.2762,
+      "increments": -0.216,
+      "shift95": 0.2137,
+      "shiftsAsExtreme": 212,
+      "shifts": 414
+    },
+    "A1Q1": {
+      "rho": 0.0642,
+      "byHourCentered": 0.1891,
+      "increments": 0.1834,
+      "shift95": 0.188,
+      "shiftsAsExtreme": 298,
+      "shifts": 414
+    },
+    "A2F2": {
+      "rho": -0.421,
+      "byHourCentered": -0.4393,
+      "increments": -0.3547,
+      "shift95": 0.2633,
+      "shiftsAsExtreme": 0,
+      "shifts": 414
+    },
+    "A2Q2": {
+      "rho": 0.4687,
+      "byHourCentered": 0.5193,
+      "increments": 0.4989,
+      "shift95": 0.2825,
+      "shiftsAsExtreme": 0,
+      "shifts": 414
+    },
+    "A3F3": {
+      "rho": -0.3392,
+      "byHourCentered": -0.0656,
+      "increments": -0.0433,
+      "shift95": 0.2833,
+      "shiftsAsExtreme": 0,
+      "shifts": 414
+    },
+    "A3Q3": {
+      "rho": 0.8137,
+      "byHourCentered": 0.3694,
+      "increments": 0.4522,
+      "shift95": 0.7305,
+      "shiftsAsExtreme": 0,
+      "shifts": 414
+    },
+    "A4F4": {
+      "rho": -0.436,
+      "byHourCentered": -0.1347,
+      "increments": -0.1294,
+      "shift95": 0.3822,
+      "shiftsAsExtreme": 0,
+      "shifts": 414
+    },
+    "A4Q4": {
+      "rho": 0.3036,
+      "byHourCentered": 0.334,
+      "increments": 0.4813,
+      "shift95": 0.2486,
+      "shiftsAsExtreme": 0,
+      "shifts": 414
+    },
+    "A3ImpliedWidth": {
+      "rho": -0.8224,
+      "byHourCentered": -0.3511,
+      "increments": -0.4376,
+      "shift95": 0.734,
+      "shiftsAsExtreme": 0,
+      "shifts": 414
+    },
+    "crossMode": {
+      "1": {
+        "rho": -0.1142,
+        "byHourCentered": 0.0253,
+        "increments": -0.0154,
+        "shift95": 0.2117,
+        "shiftsAsExtreme": 232,
+        "shifts": 414
+      },
+      "2": {
+        "rho": 0.0542,
+        "byHourCentered": 0.0181,
+        "increments": -0.037,
+        "shift95": 0.348,
+        "shiftsAsExtreme": 374,
+        "shifts": 414
+      },
+      "4": {
+        "rho": 0.241,
+        "byHourCentered": 0.033,
+        "increments": 0.1153,
+        "shift95": 0.2546,
+        "shiftsAsExtreme": 46,
+        "shifts": 414
+      }
+    }
+  },
+  "hylaty": {
+    "elf60NS": [
+      {
+        "peakFull": 7.75,
+        "peakMedian": 7.75,
+        "sectionsFavorFullPeak": 6
+      },
+      {
+        "peakFull": 7.5,
+        "peakMedian": 7.5,
+        "sectionsFavorFullPeak": 6
+      }
+    ],
+    "elf60EW": [
+      {
+        "peakFull": 7.75,
+        "peakMedian": 6.25,
+        "sectionsFavorFullPeak": 1
+      },
+      {
+        "peakFull": 7.5,
+        "peakMedian": 7.5,
+        "sectionsFavorFullPeak": 3
+      }
+    ],
+    "elf300NS": [
+      {
+        "peakFull": 7.75,
+        "peakMedian": 7.75,
+        "sectionsFavorFullPeak": 6
+      },
+      {
+        "peakFull": 7.5,
+        "peakMedian": 7.5,
+        "sectionsFavorFullPeak": 8
+      }
+    ],
+    "elf300EW": [
+      {
+        "peakFull": 7.75,
+        "peakMedian": 7.75,
+        "sectionsFavorFullPeak": 5
+      },
+      {
+        "peakFull": 7.5,
+        "peakMedian": 7.5,
+        "sectionsFavorFullPeak": 5
+      }
+    ]
+  },
+  "charts": {
+    "ela11-2026-01": {
+      "checks": 31,
+      "matches": 31,
+      "blank": 9,
+      "unresolved": 0
+    },
+    "ela10-2013-04": {
+      "checks": 30,
+      "matches": 30,
+      "blank": 26,
+      "unresolved": 0
+    },
+    "ela7-2018-06": {
+      "checks": 30,
+      "matches": 30,
+      "blank": 12,
+      "unresolved": 0
+    },
+    "ela10-2014-07": {
+      "checks": 31,
+      "matches": 31,
+      "blank": 0,
+      "unresolved": 0
+    },
+    "ela7-2014-07": {
+      "checks": 31,
+      "matches": 31,
+      "blank": 0,
+      "unresolved": 0
+    }
+  },
+  "feed": [
+    {
+      "key": "narrow-1583276400",
+      "missingHours": 1488,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1583276400&end=1588636800",
+      "retrieved_utc": "2026-12-13T00:35:12.521423+00:00",
+      "bytes": 68,
+      "sha256": "c7ab33f163d933e57beb8853607e96ec3699e2a1690cc1005374b2fe7c870536",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1583276400&end=1588636800 200 68"
+    },
+    {
+      "key": "narrow-1597705200",
+      "missingHours": 528,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1597705200&end=1599609600",
+      "retrieved_utc": "2026-12-13T00:35:14.227003+00:00",
+      "bytes": 72,
+      "sha256": "6010e3f33412b96c49ef0782bb3511e8562ce3914d90e45e7349fc637e317c88",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1597705200&end=1599609600 200 72"
+    },
+    {
+      "key": "narrow-1599865200",
+      "missingHours": 312,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1599865200&end=1600992000",
+      "retrieved_utc": "2026-12-13T00:35:15.655486+00:00",
+      "bytes": 67,
+      "sha256": "ad3de1db38ecb06df9851576266e1816b81044b04e44099b262929f88c55f0e1",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1599865200&end=1600992000 200 67"
+    },
+    {
+      "key": "narrow-1602111600",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1602111600&end=1602201600",
+      "retrieved_utc": "2026-12-13T00:35:17.081202+00:00",
+      "bytes": 60,
+      "sha256": "fd5a88bf8fe388e4d782275284ae64bb7e4525c384a9824de6932e13ce33acec",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1602111600&end=1602201600 200 60"
+    },
+    {
+      "key": "narrow-1603753200",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1603753200&end=1603843200",
+      "retrieved_utc": "2026-12-13T00:35:18.512663+00:00",
+      "bytes": 72,
+      "sha256": "9cc43f7bec5f02c4311ad7825fcf2096a9c5298ad79f9235a14bf10d86521c98",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1603753200&end=1603843200 200 72"
+    },
+    {
+      "key": "narrow-1707260400",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707260400&end=1707436800",
+      "retrieved_utc": "2026-12-13T00:35:19.934432+00:00",
+      "bytes": 72,
+      "sha256": "82e5b8e260df46cff100bd1c36b335696c328269fcffc9a4e039d12ba1596c2a",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707260400&end=1707436800 200 72"
+    },
+    {
+      "key": "narrow-1707951600",
+      "missingHours": 192,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707951600&end=1708646400",
+      "retrieved_utc": "2026-12-13T00:35:21.423611+00:00",
+      "bytes": 60,
+      "sha256": "6dc57e99ba92f610193b452a07a9accca2e17f61df3f533e7e20988ae388cbec",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707951600&end=1708646400 200 60"
+    },
+    {
+      "key": "narrow-1709334000",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709334000&end=1709424000",
+      "retrieved_utc": "2026-12-13T00:35:22.843398+00:00",
+      "bytes": 62,
+      "sha256": "e6f1a826b13e238a31b9b7f6e8b9e58dc144f3149cbcdd0cee65c0cc8162b2bc",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709334000&end=1709424000 200 62"
+    },
+    {
+      "key": "narrow-1709593200",
+      "missingHours": 72,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709593200&end=1709856000",
+      "retrieved_utc": "2026-12-13T00:35:24.413463+00:00",
+      "bytes": 64,
+      "sha256": "45546f0402647324fb7e22a69e92bc763d5afee8c55eac939645a9233dcaebdc",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709593200&end=1709856000 200 64"
+    },
+    {
+      "key": "narrow-1711407600",
+      "missingHours": 72,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1711407600&end=1711670400",
+      "retrieved_utc": "2026-12-13T00:35:25.795039+00:00",
+      "bytes": 62,
+      "sha256": "1da5de76da11a386012cf7fc32db6c2b2494ac1fa29e9892d9d0b8d2b4387d8a",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1711407600&end=1711670400 200 62"
+    },
+    {
+      "key": "narrow-1712185200",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1712185200&end=1712275200",
+      "retrieved_utc": "2026-12-13T00:35:27.276730+00:00",
+      "bytes": 66,
+      "sha256": "3a086e629097dd42e176977ddd175ea2f86ea9b0307656a48d804259c730a190",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1712185200&end=1712275200 200 66"
+    },
+    {
+      "key": "narrow-1713222000",
+      "missingHours": 240,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1713222000&end=1714089600",
+      "retrieved_utc": "2026-12-13T00:35:28.676630+00:00",
+      "bytes": 62,
+      "sha256": "4d5cd406a8ac52d75f4cff29be6b72e94d25bdd33dfc96581e3eda85c853b3d3",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1713222000&end=1714089600 200 62"
+    },
+    {
+      "key": "narrow-1724886000",
+      "missingHours": 288,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1724886000&end=1725926400",
+      "retrieved_utc": "2026-12-13T00:35:30.091098+00:00",
+      "bytes": 73,
+      "sha256": "c8a1323d695134a6aaa8a383a9a2a940dccaa557d70e2576c29b716b9c9861d7",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1724886000&end=1725926400 200 73"
+    },
+    {
+      "key": "narrow-1732662000",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1732662000&end=1732838400",
+      "retrieved_utc": "2026-12-13T00:35:31.463933+00:00",
+      "bytes": 66,
+      "sha256": "59ea0970c752fbacc879f5e5dc8c7d44f97a7217f61a1ba4c6dca493f89d3ed5",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1732662000&end=1732838400 200 66"
+    },
+    {
+      "key": "narrow-1738105200",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1738105200&end=1738195200",
+      "retrieved_utc": "2026-12-13T00:35:32.873996+00:00",
+      "bytes": 62,
+      "sha256": "29b9ae3a7f78ddaddba4bd25ea85831f8b9cc034f00d0587f259a01bc533a120",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1738105200&end=1738195200 200 62"
+    },
+    {
+      "key": "narrow-1750633200",
+      "missingHours": 96,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1750633200&end=1750982400",
+      "retrieved_utc": "2026-12-13T00:35:34.302267+00:00",
+      "bytes": 66,
+      "sha256": "80b8214d07f3ce1f74304a55184edee17f60d05c096baea734ee85f2fd3ad54d",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1750633200&end=1750982400 200 66"
+    },
+    {
+      "key": "narrow-1752102000",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1752102000&end=1752192000",
+      "retrieved_utc": "2026-12-13T00:35:35.701969+00:00",
+      "bytes": 66,
+      "sha256": "85d4dd007a3cf8880710064564f39ca52f64f60debe50ea18abe95690965b923",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1752102000&end=1752192000 200 66"
+    },
+    {
+      "key": "narrow-1762297200",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1762297200&end=1762473600",
+      "retrieved_utc": "2026-12-13T00:35:37.084190+00:00",
+      "bytes": 62,
+      "sha256": "32f3288b9d6efb129d1febc317fd8bec3556482623b6616ce00c59174e2a4fa7",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1762297200&end=1762473600 200 62"
+    },
+    {
+      "key": "narrow-1765839600",
+      "missingHours": 72,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1765839600&end=1766102400",
+      "retrieved_utc": "2026-12-13T00:35:38.498831+00:00",
+      "bytes": 66,
+      "sha256": "23195e2cce786cde6fff33aaa3b1cbb380a30fc869e2f5514daeeb47511653f0",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1765839600&end=1766102400 200 66"
+    },
+    {
+      "key": "narrow-1766444400",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1766444400&end=1766534400",
+      "retrieved_utc": "2026-12-13T00:35:39.918959+00:00",
+      "bytes": 66,
+      "sha256": "6620f5deb31be02d0111f873c11926db0c52e12dbe71afcb5fc6527c8dc5fbba",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1766444400&end=1766534400 200 66"
+    },
+    {
+      "key": "narrow-1767222000",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1767222000&end=1767312000",
+      "retrieved_utc": "2026-12-13T00:35:41.332567+00:00",
+      "bytes": 64,
+      "sha256": "7791b0f97c81549eae6e841b969d835c8496a9a3961a06b46e5221692c698d70",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1767222000&end=1767312000 200 64"
+    },
+    {
+      "key": "narrow-1770073200",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770073200&end=1770249600",
+      "retrieved_utc": "2026-12-13T00:35:42.731901+00:00",
+      "bytes": 66,
+      "sha256": "d7ef32a4ad7356588ba6056e73d2c89ec202199df4de90bd5d035d6355431af2",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770073200&end=1770249600 200 66"
+    },
+    {
+      "key": "narrow-1770764400",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770764400&end=1770940800",
+      "retrieved_utc": "2026-12-13T00:35:44.328944+00:00",
+      "bytes": 62,
+      "sha256": "05eec05a63680bfc776b2713f5ff68d29e86d92b41818fab4324c70cb080076b",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770764400&end=1770940800 200 62"
+    },
+    {
+      "key": "narrow-1771110000",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771110000&end=1771286400",
+      "retrieved_utc": "2026-12-13T00:35:45.879554+00:00",
+      "bytes": 66,
+      "sha256": "24290e2abca9f633318120f57ad20a6542ae267e7c509ac871016fd47a59e2e5",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771110000&end=1771286400 200 66"
+    },
+    {
+      "key": "narrow-1771801200",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771801200&end=1771977600",
+      "retrieved_utc": "2026-12-13T00:35:47.286793+00:00",
+      "bytes": 70,
+      "sha256": "14852e4fb536fae3654806d3e917ebe757adae83da2fc4f5a8796f2291707e29",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771801200&end=1771977600 200 70"
+    },
+    {
+      "key": "narrow-1773874800",
+      "missingHours": 24,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1773874800&end=1773964800",
+      "retrieved_utc": "2026-12-13T00:35:48.715615+00:00",
+      "bytes": 68,
+      "sha256": "b35ab8e5e550debffbc94fa3b220609c84cff3bf7920a5a971daca7ca011c552",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1773874800&end=1773964800 200 68"
+    },
+    {
+      "key": "narrow-1774738800",
+      "missingHours": 120,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1774738800&end=1775174400",
+      "retrieved_utc": "2026-12-13T00:35:50.351994+00:00",
+      "bytes": 68,
+      "sha256": "f5fbbcf0cb42924be5b86de4db7878d8e7952ab8774851d5b5f5c48c3acf99aa",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1774738800&end=1775174400 200 68"
+    },
+    {
+      "key": "narrow-1782255600",
+      "missingHours": 1536,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1782255600&end=1787788800",
+      "retrieved_utc": "2026-12-13T00:35:51.749443+00:00",
+      "bytes": 68,
+      "sha256": "db668a760e5a6552c4a1884ad5e9bc87c99100a93d1696ba0074d72729b5a828",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1782255600&end=1787788800 200 68"
+    },
+    {
+      "key": "narrow-1794697200",
+      "missingHours": 48,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1794697200&end=1794873600",
+      "retrieved_utc": "2026-12-13T00:35:53.222514+00:00",
+      "bytes": 66,
+      "sha256": "532ba1d0f25e03ffbc1fb41a3ea29b533764e9fda53778d6a1af5d1de104e94b",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1794697200&end=1794873600 200 66"
+    },
+    {
+      "key": "narrow-1796252400",
+      "missingHours": 72,
+      "rows": 2,
+      "expectedBoundariesOnly": true,
+      "interiorRows": 0,
+      "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1796252400&end=1796515200",
+      "retrieved_utc": "2026-12-13T00:35:54.630390+00:00",
+      "bytes": 64,
+      "sha256": "53f23fd9834d31beccd6eb773cfe03d549a1bdde7ffe5ea9b2680c56ed2ff6ec",
+      "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1796252400&end=1796515200 200 64"
+    }
+  ],
+  "syntheticControl": {
+    "simulationOnly": true,
+    "n": 415,
+    "cohorts": 80,
+    "seed": 20261213,
+    "correlationQuantiles": [
+      {
+        "gammaShape": 10,
+        "sameSpectrum": [
+          0.7122,
+          0.7506,
+          0.7956
+        ],
+        "independentSpectrum": [
+          -0.094,
+          0.0078,
+          0.0873
+        ]
+      },
+      {
+        "gammaShape": 40,
+        "sameSpectrum": [
+          0.7174,
+          0.7636,
+          0.7992
+        ],
+        "independentSpectrum": [
+          -0.098,
+          0.0011,
+          0.0826
+        ]
+      }
+    ]
+  }
+}

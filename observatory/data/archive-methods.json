@@ -1,0 +1,107 @@
+{
+  "scope": "Join these dataset-level fields to archive-discovery.json by key or prefix. Null indicates unresolved metadata. Rights are per file, no source material republished.",
+  "tomsk": {
+    "keys": [
+      "afq",
+      "shm",
+      "srf",
+      "sra",
+      "srq",
+      "sshm",
+      "ssrf",
+      "ssra",
+      "ssrq",
+      "sample",
+      "sample2",
+      "replay-*"
+    ],
+    "station": "Tomsk",
+    "country": "Russia",
+    "coordinates": null,
+    "instrument": "Typical configuration from SOS70 page 43, 5 m rod, mains rejection and low-pass filters. Hardware epochs unverified.",
+    "channel": "vertical electric, modes 1–4 for AFQ, SHM sonogram, SRF frequency, SRA amplitude, SRQ quality factor",
+    "units": "Hz, amplitude scale unresolved, dimensionless Q. Sonogram color is ordinal.",
+    "rate": "80 Hz digitization, nominal 3-minute summary windows. Check historical image axes per capture.",
+    "time": "2023 archived chart menu says UTC+7. AFQ example has no zone. No assumed UTC conversion for historical exports.",
+    "coverage": "AFQ March 28, 2026, 00:00–20:42. For images consult archive-checks.json for dates, flags and axes.",
+    "extraction": "AFQ whitespace parser with order and grid checks. SHM OpenCV and Tesseract profile. Parameter JPEGs and Cumiana examples retained privately, no numeric digitization.",
+    "quality": "Example ends early. Rolling chart edge masking, inconsistent date OCR and stale images need review."
+  },
+  "hylaty": {
+    "keys": [
+      "elf60",
+      "elf300"
+    ],
+    "station": "Hylaty",
+    "country": "Poland",
+    "coordinates": [
+      49.2,
+      22.5
+    ],
+    "coordinate_source": "elfsite",
+    "instrument": "Ela7 (60 Hz) and Ela10 (300 Hz) bandwidth, 16-bit converters",
+    "channel": "magnetic NS and EW antennas",
+    "units": "ADC counts",
+    "rate": "Sample counts divided by 300 s, 175.9567 and 887.7833 Hz. Technical nominal Ela10 887.7841 Hz.",
+    "time": "UT treated as UTC at minute precision. Local Europe/Warsaw.",
+    "coverage": "10 July 2014, 14:00–14:05 UTC",
+    "extraction": "ASCII column split with counter and domain checks.",
+    "quality": "Co-located, transfer function and absolute field conversion not established."
+  },
+  "gci": {
+    "keys": [
+      "gci20*",
+      "pow16",
+      "pow24",
+      "narrow-*"
+    ],
+    "station": "HeartMath GCI public feed",
+    "country": null,
+    "coordinates": null,
+    "instrument": null,
+    "channel": "six power level fields, exact station map and band unverified",
+    "units": null,
+    "rate": "Hourly by timestamp differences, native acquisition rate unknown",
+    "time": "Unix milliseconds decoded as UTC",
+    "coverage": "2018-12-30T00:00:00Z to 2026-12-10T23:00:00Z with gaps",
+    "extraction": "JSON, deduplicated annual boundaries, conflicts fail validation.",
+    "quality": "Ambiguous zeros, no mode-specific evidence. Treat gaps as absent feed rows.",
+    "rights": "No redistribution permission established. Short-query provenance in archive-challenge.json."
+  },
+  "cumiana": {
+    "keys": [
+      "cum",
+      "cum2"
+    ],
+    "station": "Cumiana",
+    "country": "Italy",
+    "coordinates": null,
+    "instrument": null,
+    "channel": null,
+    "units": null,
+    "rate": null,
+    "time": null,
+    "coverage": null,
+    "extraction": "JPEG retrieval only",
+    "quality": "Chart metadata not validated, excluded from analyses."
+  },
+  "wera_monthly": {
+    "keys": [
+      "ela7",
+      "ela10",
+      "ela11"
+    ],
+    "station": "WERA public data availability directories, directory identity only",
+    "country": null,
+    "coordinates": null,
+    "channel": "file availability",
+    "instrument": "heterogeneous, early Ela7 directory includes Ela6",
+    "units": "daily displayed counts, individual represented duration unknown",
+    "time": "calendar dates without verified offset, no UTC conversion",
+    "rate": null,
+    "coverage": "Indexed dates October 2004 to January 2026, varying by directory. Consult wera-index.csv for bytes, hashes, retrieval and screening status.",
+    "extraction": "OpenCV digit masks with rejection thresholds. Only aggregate statistics published.",
+    "quality": "Daily colored cells are metadata. No missing files inferred for blank or unindexed days. Counts larger than 288 occur.",
+    "rights": "Cracow ELF Group, all rights reserved. Source images kept outside deployment."
+  }
+}

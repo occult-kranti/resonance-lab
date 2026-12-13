@@ -1,0 +1,31 @@
+{
+  "station": "SN",
+  "name": "Sierra Nevada, Poqueira",
+  "country": "Spain",
+  "latitude": 37.03333333333333,
+  "longitude": -3.3166666666666664,
+  "altitude_m": 2500,
+  "authors": [
+    "Jesús Rodríguez-Camacho",
+    "Alfonso Salinas Extremera"
+  ],
+  "title": "Application of Singular Spectrum Analysis to the Schumann resonances measured at Sierra Nevada",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "doi": "10.30827/digibug.78099",
+  "url": "https://digibug.ugr.es/bitstream/10481/78099/1/SSA_Principal_Components_SR.zip",
+  "retrieved": "2026-12-13",
+  "bytes": 32721956,
+  "sha256": "f6772e3dcbf4dc441d6eb0cd2a1520501b539e1ae7a45884cb197602f5c455e1",
+  "status": "verified using OAI-PMH METS MD5",
+  "instrument": "NS and EW magnetometers, 256 Hz nominal",
+  "channels": "NS sensor 0, EW sensor 1. f1–3 peak Hz, p1–3 peak pT/√Hz, psi 6.35–23.75 Hz integrated power, pT² by dimensions",
+  "time_basis": "UTC time grid. Interval midpoints rounded to nearest 10 min per thesis §6.1. Half-open gaps refer to absent labels, not physical start or stop instants.",
+  "coverage": "[2013-03-01, 2018-08-16)",
+  "quality": "possible fit masks or absent measurements. Post-February 2017 quality caution in thesis introduction.",
+  "modifications": "14 spreadsheets reshaped, blank cells preserved, hourly medians from at least three of six marks",
+  "references": [
+    "https://digibug.ugr.es/handle/10481/80703?show=full",
+    "https://doi.org/10.1016/j.cageo.2022.105148"
+  ]
+}

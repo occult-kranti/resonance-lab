@@ -1,0 +1,1062 @@
+{
+  "afq": {
+    "url": "https://sos70.ru/images/20260328.afq",
+    "response": "https://sos70.ru/images/20260328.afq 200 47838",
+    "error": "",
+    "sha256": "9e6077dae08a8587430a52c11f0eef3f31ce7af1c03834b85fb2d65ebb73a77c",
+    "bytes": 47838,
+    "retrieved_utc": "2026-12-13T00:23:56.710359+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "cum": {
+    "url": "http://www.vlf.it/cumiana/last-geomar.jpg",
+    "response": "http://www.vlf.it/cumiana/last-geomar.jpg 200 93656",
+    "error": "",
+    "sha256": "fb4ee67cd6b717b87d04d0229461d32b4b2ec3cbcef8528588f584f727f88eb7",
+    "bytes": 93656,
+    "retrieved_utc": "2026-12-13T00:24:13.093753+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "cum2": {
+    "url": "http://www.vlf.it/cumiana/last-plotted.jpg",
+    "response": "http://www.vlf.it/cumiana/last-plotted.jpg 200 52859",
+    "error": "",
+    "sha256": "24a6c45e6b8024f25dc03a1b4975d3eac0478e19b0a8ddcd4003c0bb20a59dcf",
+    "bytes": 52859,
+    "retrieved_utc": "2026-12-13T00:24:12.792346+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "doc": {
+    "url": "https://web.archive.org/web/20231215204954id_/http://sosrff.tsu.ru/?page_id=7",
+    "response": "https://web.archive.org/web/20231215181704id_/http://sosrff.tsu.ru/?page_id=7 200 149722",
+    "error": "",
+    "sha256": "79ec06ad0abfb560ceb3102bbbf1d48d1f727857600cbc858c6bb2f68e32d030",
+    "bytes": 149722,
+    "retrieved_utc": "2026-12-13T00:22:51.503755+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "e14.png": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela7/2014-07.png",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela7/2014-07.png 200 100959",
+    "error": "",
+    "sha256": "e65346e274bf993a2f3f0546131243b5d78226d8d1a999a8b3b643d106187a24",
+    "bytes": 100959,
+    "retrieved_utc": "2026-12-13T00:27:03.308182+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ela10": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela10/index.html",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela10/index.html 200 25353",
+    "error": "",
+    "sha256": "3208cba71c5f46987a63e97146547471ceda4a15cd2fa95735c9ffb741fff7d2",
+    "bytes": 25353,
+    "retrieved_utc": "2026-12-13T00:26:50.872291+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ela11": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela11/index.html",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela11/index.html 200 14364",
+    "error": "",
+    "sha256": "97ea801701823d89e99dbcc1620e41af082ce880b28d9cf558c1efea1705300d",
+    "bytes": 14364,
+    "retrieved_utc": "2026-12-13T00:26:48.336342+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ela7": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela7/index.html",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data/dat_Ela7/index.html 200 32042",
+    "error": "",
+    "sha256": "eaffcadcf53df9b68a2740bfefba1589bc996c606fdb50995fcae7d89c7b5ec4",
+    "bytes": 32042,
+    "retrieved_utc": "2026-12-13T00:26:47.970529+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "elf1": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data1.htm",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data1.htm 200 3612",
+    "error": "",
+    "sha256": "73e00f39842547c0b4e6fd38ce1793390e88679d04e6f560f68b8e322c5dfb49",
+    "bytes": 3612,
+    "retrieved_utc": "2026-12-13T00:22:54.133842+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "elf2": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data2.htm",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data2.htm 200 3089",
+    "error": "",
+    "sha256": "eaf2aab9005528be6a2d8bcbc1c6d434b40d0cdb2eb9ab051ff878079408d5e8",
+    "bytes": 3089,
+    "retrieved_utc": "2026-12-13T00:22:52.740396+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "elf3": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data3.htm",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data3.htm 200 5990",
+    "error": "",
+    "sha256": "46e200c2d306ea6dd4d80507b6560521da1dac0d661b18ce3f86779ebeac6806",
+    "bytes": 5990,
+    "retrieved_utc": "2026-12-13T00:22:52.934526+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "elf300": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/files/Sample_300Hz.txt",
+    "response": "https://www.oa.uj.edu.pl/elf/index/files/Sample_300Hz.txt 200 4949264",
+    "error": "",
+    "sha256": "4a52c6cb3669e59bc30ae370b87690748629fc9094aefd22f030d6b3c4c87813",
+    "bytes": 4949264,
+    "retrieved_utc": "2026-12-13T00:23:24.377499+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "elf4": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/data4.htm",
+    "response": "https://www.oa.uj.edu.pl/elf/index/data4.htm 200 2658",
+    "error": "",
+    "sha256": "889678f1bf5911eadc9abede9ad9433d1091839d8eff5503592197166da121bb",
+    "bytes": 2658,
+    "retrieved_utc": "2026-12-13T00:22:53.128111+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "elf60": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/files/Sample_60Hz.txt",
+    "response": "https://www.oa.uj.edu.pl/elf/index/files/Sample_60Hz.txt 200 939060",
+    "error": "",
+    "sha256": "2aeb17fd227f28420093e125080c9b378c8ffcfbe9dae8bf611700de9b541bc9",
+    "bytes": 939060,
+    "retrieved_utc": "2026-12-13T00:23:14.320401+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "elfsite": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/stations1.htm",
+    "response": "https://www.oa.uj.edu.pl/elf/index/stations1.htm 200 4662",
+    "error": "",
+    "sha256": "014b64ec88358925538bd7fb326010e7b3237af831275135a3e0bf5f83201f94",
+    "bytes": 4662,
+    "retrieved_utc": "2026-12-13T00:26:48.321838+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "gci2008": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1199145600&end=1230768000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1199145600&end=1230768000 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:17.007649+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2009": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1230768000&end=1262304000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1230768000&end=1262304000 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:18.437275+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2010": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1262304000&end=1293840000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1262304000&end=1293840000 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:19.896872+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2011": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1293840000&end=1325376000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1293840000&end=1325376000 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:21.450887+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2012": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1325376000&end=1356998400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1325376000&end=1356998400 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:22.862190+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2013": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1356998400&end=1388534400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1356998400&end=1388534400 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:24.256153+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2014": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1388534400&end=1420070400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1388534400&end=1420070400 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:25.645021+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2015": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1420070400&end=1451606400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1420070400&end=1451606400 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:27.262127+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2016": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1451606400&end=1483228800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1451606400&end=1483228800 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:28.774236+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2017": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1483228800&end=1514764800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1483228800&end=1514764800 200 6",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "retrieved_utc": "2026-12-13T00:25:30.316797+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 6,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2018": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1514764800&end=1546300800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1514764800&end=1546300800 200 1532",
+    "sha256": "7074a86c999c0864c3b17bde6b5878604b99987d583fcde2268e03a8441cc2fa",
+    "retrieved_utc": "2026-12-13T00:25:31.952479+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 1532,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2019": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1546300800&end=1577836800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1546300800&end=1577836800 200 323575",
+    "sha256": "ff00a07e158a8f8ee33b061b736e107ee8e5190bc649520bb1c2e71fcfb455e8",
+    "retrieved_utc": "2026-12-13T00:25:33.643447+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 323575,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2020": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1577836800&end=1609459200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1577836800&end=1609459200 200 223922",
+    "sha256": "1a1cdfb4f6e42e6fdd82e99f21eb739b89973f61cb8b9003ff8aab1746c3f4ab",
+    "retrieved_utc": "2026-12-13T00:25:35.534631+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 223922,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2021": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1609459200&end=1640995200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1609459200&end=1640995200 200 319162",
+    "sha256": "82712b37448f92d4e567b4f14f5651502189fbc2d1063483aba9bf7a39e10379",
+    "retrieved_utc": "2026-12-13T00:25:37.210496+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 319162,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2022": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1640995200&end=1672531200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1640995200&end=1672531200 200 307994",
+    "sha256": "7b65f9a98cc5695f55d7c7a8699c4d576867b84fd4394d60ee3839e40fc3164f",
+    "retrieved_utc": "2026-12-13T00:25:38.939236+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 307994,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2023": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1672531200&end=1704067200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1672531200&end=1704067200 200 309808",
+    "sha256": "2f5d268b6e50f28850ad920611340d237b1e6275d3471d91bc3079c86cff7d83",
+    "retrieved_utc": "2026-12-13T00:25:40.650025+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 309808,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2024": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1704067200&end=1735689600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1704067200&end=1735689600 200 266982",
+    "sha256": "4546fc1bf1a58117dbd765d37873fa9a1146a97d884b89e6657369c91525f488",
+    "retrieved_utc": "2026-12-13T00:25:42.343676+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 266982,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2025": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1735689600&end=1767225600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1735689600&end=1767225600 200 275104",
+    "sha256": "959203d2ce71b0370334d649ece1edb93a3e499020da959cc3cbd74850792b66",
+    "retrieved_utc": "2026-12-13T00:25:44.051500+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 275104,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gci2026": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1767225600&end=1798761600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1767225600&end=1798761600 200 205303",
+    "sha256": "729f846d7e96e9391b7056c86a53b9c9330955094754f520a2877377771c7011",
+    "retrieved_utc": "2026-12-13T00:25:45.698336+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 205303,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gcms": {
+    "url": "https://www.heartmath.org/gci/gcms/",
+    "response": "https://www.heartmath.org/gci/gcms/ 200 149983",
+    "error": "",
+    "sha256": "27948afdf3ea5c104219f6a1fbf951c4d9cd0fadc2447c60b41161b00007ba19",
+    "bytes": 149983,
+    "retrieved_utc": "2026-12-13T00:23:03.882273+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gh": {
+    "url": "https://api.github.com/search/repositories?q=schumann+resonance&per_page=100",
+    "response": "https://api.github.com/search/repositories?q=schumann+resonance&per_page=100 200 495163",
+    "error": "",
+    "sha256": "f804bc39144f6604578621d61de056fe38f5ea99104147016730fdfe5b714ea5",
+    "bytes": 495163,
+    "retrieved_utc": "2026-12-13T00:22:33.601558+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "gran": {
+    "url": "https://api.github.com/repos/carloscanodomingo/SR_corr/git/trees/HEAD?recursive=1",
+    "response": "https://api.github.com/repos/carloscanodomingo/SR_corr/git/trees/HEAD?recursive=1 200 6196",
+    "error": "",
+    "sha256": "a1cd64d19e419ab04aaef4c4bc842d6fb3c4d46ac36eae54b573115b7e77274c",
+    "bytes": 6196,
+    "retrieved_utc": "2026-12-13T00:22:52.478511+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "greek": {
+    "url": "https://api.github.com/repos/kflorios/EQpredictionWithRFandSR/git/trees/HEAD?recursive=1",
+    "response": "https://api.github.com/repos/kflorios/EQpredictionWithRFandSR/git/trees/HEAD?recursive=1 200 5157",
+    "error": "",
+    "sha256": "dd90d44b4dcd70f6d68bb34de7fa23fd977e1447fecfcbd1380eba20b96cbf90",
+    "bytes": 5157,
+    "retrieved_utc": "2026-12-13T00:22:52.428273+00:00",
+    "rights": "Repository MIT, original data ownership not independently confirmed"
+  },
+  "greekcode": {
+    "url": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/Script_Monte_AnalysisSep16toFeb18Deeper_tune.R",
+    "response": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/Script_Monte_AnalysisSep16toFeb18Deeper_tune.R 200 8559",
+    "error": "",
+    "sha256": "bc314bc856008c4b482f33b95da027ef31804d660b32e5a0e41496a652df3a79",
+    "bytes": 8559,
+    "retrieved_utc": "2026-12-13T00:23:03.509154+00:00",
+    "rights": "Repository MIT, original data ownership not independently confirmed"
+  },
+  "greekdoc": {
+    "url": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/README.md",
+    "response": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/README.md 200 1966",
+    "error": "",
+    "sha256": "4c60599100b80d6e93a2e7d1781e6b0eb8b12838289c8de659f455fde9844904",
+    "bytes": 1966,
+    "retrieved_utc": "2026-12-13T00:23:03.507921+00:00",
+    "rights": "Repository MIT, original data ownership not independently confirmed"
+  },
+  "greekfreq": {
+    "url": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/mufrequency7.txt",
+    "response": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/mufrequency7.txt 200 1075464",
+    "error": "",
+    "sha256": "f913e7ba1f45a83877608b7f8cc07a488a6f495397189cbc2113349668fa8cdd",
+    "bytes": 1075464,
+    "retrieved_utc": "2026-12-13T00:23:03.595632+00:00",
+    "rights": "Repository MIT, original data ownership not independently confirmed"
+  },
+  "greeklicense": {
+    "url": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/LICENSE",
+    "response": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/LICENSE 200 1071",
+    "error": "",
+    "sha256": "98648b704d39c083c9c9fc0963e9b06ecdc38f19afb7f5bf4594a0e4e287b853",
+    "bytes": 1071,
+    "retrieved_utc": "2026-12-13T00:26:46.165857+00:00",
+    "rights": "Repository MIT, original data ownership not independently confirmed"
+  },
+  "greektime": {
+    "url": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/xEQH_Sep16toFeb18LocalDataSRD_59748obs_correct_f.txt",
+    "response": "https://raw.githubusercontent.com/kflorios/EQpredictionWithRFandSR/HEAD/xEQH_Sep16toFeb18LocalDataSRD_59748obs_correct_f.txt 200 1075464",
+    "error": "",
+    "sha256": "68d4d10e211a2777c4b916386264a496356158ef3d74069b1a67a5acec0c0dcc",
+    "bytes": 1075464,
+    "retrieved_utc": "2026-12-13T00:24:02.838817+00:00",
+    "rights": "Repository MIT, original data ownership not independently confirmed"
+  },
+  "hm": {
+    "url": "https://www.heartmath.org/gci/gcms/live-data/",
+    "response": "https://www.heartmath.org/gci/ 200 261303",
+    "error": "",
+    "sha256": "311152fc8ad9041d2811f8e97e154f22be87591ab0f34980e22ec4a0a2ee865b",
+    "bytes": 261303,
+    "retrieved_utc": "2026-12-13T00:22:30.962335+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "hmgit": {
+    "url": "https://api.github.com/repos/unupunct/SchumannResonanceData/git/trees/HEAD?recursive=1",
+    "response": "https://api.github.com/repos/unupunct/SchumannResonanceData/git/trees/HEAD?recursive=1 200 3163",
+    "error": "",
+    "sha256": "7a16f39cda9354176b51cc97285bd8b9cc1e986e0726a6c5aab82e3b7597936c",
+    "bytes": 3163,
+    "retrieved_utc": "2026-12-13T00:23:47.159636+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "hmscript": {
+    "url": "https://raw.githubusercontent.com/unupunct/SchumannResonanceData/HEAD/schumann_scope.py",
+    "response": "https://raw.githubusercontent.com/unupunct/SchumannResonanceData/HEAD/schumann_scope.py 200 38628",
+    "error": "",
+    "sha256": "1c201ab322a3d0c857e59829a498412aee32d49940994536f84d266ca05d34cf",
+    "bytes": 38628,
+    "retrieved_utc": "2026-12-13T00:23:55.617819+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "hylaty": {
+    "url": "https://www.oa.uj.edu.pl/elf/",
+    "response": "https://www.oa.uj.edu.pl/elf/ 200 4037",
+    "error": "",
+    "sha256": "92b8213ed6584a43dfbeab1e17e4f9f613b9e786c9dc4478bf1f20e8401b2dcf",
+    "bytes": 4037,
+    "retrieved_utc": "2026-12-13T00:22:34.361892+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ia": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/shm.jpg&output=json&filter=statuscode:200&collapse=timestamp:8",
+    "response": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/shm.jpg&output=json&filter=statuscode:200&collapse=timestamp:8 200 135994",
+    "error": "",
+    "sha256": "abcf3f1fc8bfdea7806576f39166283928508014037b3f2b71b26c08ebe49026",
+    "bytes": 135994,
+    "retrieved_utc": "2026-12-13T00:22:30.041877+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ia1": {
+    "url": "https://archive.org/wayback/available?url=sosrff.tsu.ru/new/shm.jpg&timestamp=20240101",
+    "response": "https://archive.org/wayback/available?url=sosrff.tsu.ru/new/shm.jpg&timestamp=20240101 200 250",
+    "error": "",
+    "sha256": "3925509289a0f3a319ecdbc3e0903893893cb181ca2f8bfdd7d55d0f5d838d34",
+    "bytes": 250,
+    "retrieved_utc": "2026-12-13T00:22:30.940676+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "iasra": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/sra.jpg&output=json&filter=statuscode:200&collapse=timestamp:8",
+    "response": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/sra.jpg&output=json&filter=statuscode:200&collapse=timestamp:8 200 63407",
+    "error": "",
+    "sha256": "aa589ffe73abb252d25bb6a6ce773144ad77e53004dc5a571a9e6422d8fb8d46",
+    "bytes": 63407,
+    "retrieved_utc": "2026-12-13T00:22:37.047735+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "iasrf": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/srf.jpg&output=json&filter=statuscode:200&collapse=timestamp:8",
+    "response": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/srf.jpg&output=json&filter=statuscode:200&collapse=timestamp:8 200 62353",
+    "error": "",
+    "sha256": "968cc25677ec1450e311308d7059e8d0a474860300002f6049c1077d8cb00b5b",
+    "bytes": 62353,
+    "retrieved_utc": "2026-12-13T00:22:36.716636+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "iasrq": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/srq.jpg&output=json&filter=statuscode:200&collapse=timestamp:8",
+    "response": "https://web.archive.org/cdx/search/cdx?url=sosrff.tsu.ru/new/srq.jpg&output=json&filter=statuscode:200&collapse=timestamp:8 200 11360",
+    "error": "",
+    "sha256": "7cda404d06c84a994b5221e100e21f149a58a4f1931a63ae3772be8d8077dcf9",
+    "bytes": 11360,
+    "retrieved_utc": "2026-12-13T00:22:36.915981+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "main": {
+    "url": "https://sosrff.tsu.ru/",
+    "response": "https://sosrff.tsu.ru/ 200 37697",
+    "error": "",
+    "sha256": "b66328211004868fddbbac6f01084102b7876b8664182506a563fd367f422762",
+    "bytes": 37697,
+    "retrieved_utc": "2026-12-13T00:22:37.346443+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "nagy": {
+    "url": "https://www.ggki.hu/",
+    "response": "https://epss.hun-ren.hu/ 200 87738",
+    "error": "",
+    "sha256": "b81e0034461a22c58085be2907bf9ad49e86f6aec3033eaa1edd7b69889e34a7",
+    "bytes": 87738,
+    "retrieved_utc": "2026-12-13T00:22:38.558209+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1583276400": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1583276400&end=1588636800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1583276400&end=1588636800 200 68",
+    "sha256": "c7ab33f163d933e57beb8853607e96ec3699e2a1690cc1005374b2fe7c870536",
+    "retrieved_utc": "2026-12-13T00:35:12.521423+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 68,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1597705200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1597705200&end=1599609600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1597705200&end=1599609600 200 72",
+    "sha256": "6010e3f33412b96c49ef0782bb3511e8562ce3914d90e45e7349fc637e317c88",
+    "retrieved_utc": "2026-12-13T00:35:14.227003+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 72,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1599865200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1599865200&end=1600992000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1599865200&end=1600992000 200 67",
+    "sha256": "ad3de1db38ecb06df9851576266e1816b81044b04e44099b262929f88c55f0e1",
+    "retrieved_utc": "2026-12-13T00:35:15.655486+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 67,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1602111600": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1602111600&end=1602201600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1602111600&end=1602201600 200 60",
+    "sha256": "fd5a88bf8fe388e4d782275284ae64bb7e4525c384a9824de6932e13ce33acec",
+    "retrieved_utc": "2026-12-13T00:35:17.081202+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 60,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1603753200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1603753200&end=1603843200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1603753200&end=1603843200 200 72",
+    "sha256": "9cc43f7bec5f02c4311ad7825fcf2096a9c5298ad79f9235a14bf10d86521c98",
+    "retrieved_utc": "2026-12-13T00:35:18.512663+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 72,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1707260400": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707260400&end=1707436800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707260400&end=1707436800 200 72",
+    "sha256": "82e5b8e260df46cff100bd1c36b335696c328269fcffc9a4e039d12ba1596c2a",
+    "retrieved_utc": "2026-12-13T00:35:19.934432+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 72,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1707951600": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707951600&end=1708646400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1707951600&end=1708646400 200 60",
+    "sha256": "6dc57e99ba92f610193b452a07a9accca2e17f61df3f533e7e20988ae388cbec",
+    "retrieved_utc": "2026-12-13T00:35:21.423611+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 60,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1709334000": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709334000&end=1709424000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709334000&end=1709424000 200 62",
+    "sha256": "e6f1a826b13e238a31b9b7f6e8b9e58dc144f3149cbcdd0cee65c0cc8162b2bc",
+    "retrieved_utc": "2026-12-13T00:35:22.843398+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 62,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1709593200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709593200&end=1709856000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1709593200&end=1709856000 200 64",
+    "sha256": "45546f0402647324fb7e22a69e92bc763d5afee8c55eac939645a9233dcaebdc",
+    "retrieved_utc": "2026-12-13T00:35:24.413463+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 64,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1711407600": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1711407600&end=1711670400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1711407600&end=1711670400 200 62",
+    "sha256": "1da5de76da11a386012cf7fc32db6c2b2494ac1fa29e9892d9d0b8d2b4387d8a",
+    "retrieved_utc": "2026-12-13T00:35:25.795039+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 62,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1712185200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1712185200&end=1712275200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1712185200&end=1712275200 200 66",
+    "sha256": "3a086e629097dd42e176977ddd175ea2f86ea9b0307656a48d804259c730a190",
+    "retrieved_utc": "2026-12-13T00:35:27.276730+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1713222000": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1713222000&end=1714089600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1713222000&end=1714089600 200 62",
+    "sha256": "4d5cd406a8ac52d75f4cff29be6b72e94d25bdd33dfc96581e3eda85c853b3d3",
+    "retrieved_utc": "2026-12-13T00:35:28.676630+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 62,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1724886000": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1724886000&end=1725926400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1724886000&end=1725926400 200 73",
+    "sha256": "c8a1323d695134a6aaa8a383a9a2a940dccaa557d70e2576c29b716b9c9861d7",
+    "retrieved_utc": "2026-12-13T00:35:30.091098+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 73,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1732662000": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1732662000&end=1732838400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1732662000&end=1732838400 200 66",
+    "sha256": "59ea0970c752fbacc879f5e5dc8c7d44f97a7217f61a1ba4c6dca493f89d3ed5",
+    "retrieved_utc": "2026-12-13T00:35:31.463933+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1738105200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1738105200&end=1738195200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1738105200&end=1738195200 200 62",
+    "sha256": "29b9ae3a7f78ddaddba4bd25ea85831f8b9cc034f00d0587f259a01bc533a120",
+    "retrieved_utc": "2026-12-13T00:35:32.873996+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 62,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1750633200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1750633200&end=1750982400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1750633200&end=1750982400 200 66",
+    "sha256": "80b8214d07f3ce1f74304a55184edee17f60d05c096baea734ee85f2fd3ad54d",
+    "retrieved_utc": "2026-12-13T00:35:34.302267+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1752102000": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1752102000&end=1752192000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1752102000&end=1752192000 200 66",
+    "sha256": "85d4dd007a3cf8880710064564f39ca52f64f60debe50ea18abe95690965b923",
+    "retrieved_utc": "2026-12-13T00:35:35.701969+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1762297200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1762297200&end=1762473600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1762297200&end=1762473600 200 62",
+    "sha256": "32f3288b9d6efb129d1febc317fd8bec3556482623b6616ce00c59174e2a4fa7",
+    "retrieved_utc": "2026-12-13T00:35:37.084190+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 62,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1765839600": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1765839600&end=1766102400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1765839600&end=1766102400 200 66",
+    "sha256": "23195e2cce786cde6fff33aaa3b1cbb380a30fc869e2f5514daeeb47511653f0",
+    "retrieved_utc": "2026-12-13T00:35:38.498831+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1766444400": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1766444400&end=1766534400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1766444400&end=1766534400 200 66",
+    "sha256": "6620f5deb31be02d0111f873c11926db0c52e12dbe71afcb5fc6527c8dc5fbba",
+    "retrieved_utc": "2026-12-13T00:35:39.918959+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1767222000": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1767222000&end=1767312000",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1767222000&end=1767312000 200 64",
+    "sha256": "7791b0f97c81549eae6e841b969d835c8496a9a3961a06b46e5221692c698d70",
+    "retrieved_utc": "2026-12-13T00:35:41.332567+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 64,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1770073200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770073200&end=1770249600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770073200&end=1770249600 200 66",
+    "sha256": "d7ef32a4ad7356588ba6056e73d2c89ec202199df4de90bd5d035d6355431af2",
+    "retrieved_utc": "2026-12-13T00:35:42.731901+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1770764400": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770764400&end=1770940800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1770764400&end=1770940800 200 62",
+    "sha256": "05eec05a63680bfc776b2713f5ff68d29e86d92b41818fab4324c70cb080076b",
+    "retrieved_utc": "2026-12-13T00:35:44.328944+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 62,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1771110000": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771110000&end=1771286400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771110000&end=1771286400 200 66",
+    "sha256": "24290e2abca9f633318120f57ad20a6542ae267e7c509ac871016fd47a59e2e5",
+    "retrieved_utc": "2026-12-13T00:35:45.879554+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1771801200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771801200&end=1771977600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1771801200&end=1771977600 200 70",
+    "sha256": "14852e4fb536fae3654806d3e917ebe757adae83da2fc4f5a8796f2291707e29",
+    "retrieved_utc": "2026-12-13T00:35:47.286793+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 70,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1773874800": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1773874800&end=1773964800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1773874800&end=1773964800 200 68",
+    "sha256": "b35ab8e5e550debffbc94fa3b220609c84cff3bf7920a5a971daca7ca011c552",
+    "retrieved_utc": "2026-12-13T00:35:48.715615+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 68,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1774738800": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1774738800&end=1775174400",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1774738800&end=1775174400 200 68",
+    "sha256": "f5fbbcf0cb42924be5b86de4db7878d8e7952ab8774851d5b5f5c48c3acf99aa",
+    "retrieved_utc": "2026-12-13T00:35:50.351994+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 68,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1782255600": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1782255600&end=1787788800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1782255600&end=1787788800 200 68",
+    "sha256": "db668a760e5a6552c4a1884ad5e9bc87c99100a93d1696ba0074d72729b5a828",
+    "retrieved_utc": "2026-12-13T00:35:51.749443+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 68,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1794697200": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1794697200&end=1794873600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1794697200&end=1794873600 200 66",
+    "sha256": "532ba1d0f25e03ffbc1fb41a3ea29b533764e9fda53778d6a1af5d1de104e94b",
+    "retrieved_utc": "2026-12-13T00:35:53.222514+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 66,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "narrow-1796252400": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1796252400&end=1796515200",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1796252400&end=1796515200 200 64",
+    "sha256": "53f23fd9834d31beccd6eb773cfe03d549a1bdde7ffe5ea9b2680c56ed2ff6ec",
+    "retrieved_utc": "2026-12-13T00:35:54.630390+00:00",
+    "mime": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "bytes": 64,
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "nck": {
+    "url": "https://nckobs.hu/",
+    "response": "https://nckobs.hu/ 200 8909",
+    "error": "",
+    "sha256": "8c0df4e192735d4f88a11d512f9332d8cd5606655b122298ab66b5e7a9be13e0",
+    "bytes": 8909,
+    "retrieved_utc": "2026-12-13T00:22:53.115055+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "nckdata": {
+    "url": "https://nckobs.hu/data/",
+    "response": "https://nckobs.hu/data/ 200 8144",
+    "error": "",
+    "sha256": "2e54971e8eff46993730ae4100ce9e9ebbf0f5ac5d483d08794341bb6e57b567",
+    "bytes": 8144,
+    "retrieved_utc": "2026-12-13T00:23:04.331608+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "ncksr": {
+    "url": "https://nckobs.hu/data/sr/",
+    "response": "https://nckobs.hu/data/sr/ 200 6631",
+    "error": "",
+    "sha256": "2138621169a5c176941ce0f3e9f75bb88bcc864fd3eb8b6607e0ec8c29a03b27",
+    "bytes": 6631,
+    "retrieved_utc": "2026-12-13T00:23:29.942652+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "pow16": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1451606400&end=1483228800",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1451606400&end=1483228800 200 6",
+    "error": "",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "bytes": 6,
+    "retrieved_utc": "2026-12-13T00:24:12.175722+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "pow24": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1704067200&end=1735689600",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1704067200&end=1735689600 200 266982",
+    "error": "",
+    "sha256": "4546fc1bf1a58117dbd765d37873fa9a1146a97d884b89e6657369c91525f488",
+    "bytes": 266982,
+    "retrieved_utc": "2026-12-13T00:24:12.424663+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "power": {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php",
+    "response": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php 200 6",
+    "error": "",
+    "sha256": "3aa8ac761c5a23906d30fb86ca2db09c9b391142a956cdb4263570adb94bfbe6",
+    "bytes": 6,
+    "retrieved_utc": "2026-12-13T00:24:02.807326+00:00",
+    "rights": "Redistribution not verified, metadata only"
+  },
+  "replay-ia-20121111102409": {
+    "url": "https://web.archive.org/web/20121111102409id_/http://sosrff.tsu.ru/new/shm.jpg",
+    "response": "https://web.archive.org/web/20121111102409id_/http://sosrff.tsu.ru/new/shm.jpg 200 318432",
+    "sha256": "0f89e3bd932f48b654db88970f050da977d2e4991a377fca807f70d52d206b32",
+    "retrieved_utc": "2026-12-13T00:25:20.642767+00:00",
+    "mime": "image/jpeg",
+    "last_modified": null,
+    "bytes": 318432,
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "replay-ia-20131023151951": {
+    "url": "https://web.archive.org/web/20131023151951id_/http://sosrff.tsu.ru/new/shm.jpg",
+    "response": "https://web.archive.org/web/20131023151951id_/http://sosrff.tsu.ru/new/shm.jpg 200 355996",
+    "sha256": "a77fff6fe6090e5783dc4d07db647f835d832007a7f2744c756236a867dd5e8d",
+    "retrieved_utc": "2026-12-13T00:26:53.476089+00:00",
+    "mime": "image/jpeg",
+    "last_modified": null,
+    "bytes": 355996,
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "replay-ia-20140221155938": {
+    "url": "https://web.archive.org/web/20140221155938id_/http://sosrff.tsu.ru/new/shm.jpg",
+    "response": "https://web.archive.org/web/20140221155938id_/http://sosrff.tsu.ru/new/shm.jpg 429 1867",
+    "sha256": "0321a4d4f9e15332215058a4f64bc9168a8465350efc6145114e30cce62cc6df",
+    "retrieved_utc": "2026-12-13T00:27:04.623718+00:00",
+    "mime": "text/html",
+    "last_modified": null,
+    "bytes": 1867,
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sample": {
+    "url": "https://web.archive.org/web/20121111102409id_/http://sosrff.tsu.ru/new/shm.jpg",
+    "response": "https://web.archive.org/web/20121111102409id_/http://sosrff.tsu.ru/new/shm.jpg 200 318432",
+    "error": "",
+    "sha256": "0f89e3bd932f48b654db88970f050da977d2e4991a377fca807f70d52d206b32",
+    "bytes": 318432,
+    "retrieved_utc": "2026-12-13T00:22:48.103432+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sample2": {
+    "url": "https://web.archive.org/web/20231215204954id_/http://sosrff.tsu.ru/new/shm.jpg",
+    "response": "https://web.archive.org/web/20231215204954id_/http://sosrff.tsu.ru/new/shm.jpg 200 59298",
+    "error": "",
+    "sha256": "6b98038cc8850512174336ea657ca1836d75e68bda1d94339a64aa97d06f49f6",
+    "bytes": 59298,
+    "retrieved_utc": "2026-12-13T00:22:47.965343+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "shm": {
+    "url": "http://sosrff.tsu.ru/new/shm.jpg",
+    "response": "https://sosrff.tsu.ru/new/shm.jpg 200 300594",
+    "error": "",
+    "sha256": "132ebe869ed0a0e0edf066489a7e7313b87c27b9ed75da64de4aa976c3806ec9",
+    "bytes": 300594,
+    "retrieved_utc": "2026-12-13T00:22:32.427958+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sos": {
+    "url": "https://sos70.ru/",
+    "response": "https://sos70.ru/ 200 69103",
+    "error": "",
+    "sha256": "08ac3a05cdd7acb93e6df3642de08b235a8201f39090b191bc19d5b5fb752d82",
+    "bytes": 69103,
+    "retrieved_utc": "2026-12-13T00:22:54.168878+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sos1079": {
+    "url": "https://sos70.ru/?page_id=1079",
+    "response": "https://sos70.ru/?page_id=1079 200 65443",
+    "error": "",
+    "sha256": "7162c4feb3e096a8e07d1800239db664cece4c30270164052c5ecc6fbea6fd10",
+    "bytes": 65443,
+    "retrieved_utc": "2026-12-13T00:23:22.699919+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sos1331": {
+    "url": "https://sos70.ru/?page_id=1331",
+    "response": "https://sos70.ru/?page_id=1331 200 67697",
+    "error": "",
+    "sha256": "00e38758b98c170d7fe87459a719b882c8ba868f1dea51228a1fb9f6a6b790a0",
+    "bytes": 67697,
+    "retrieved_utc": "2026-12-13T00:23:14.132663+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sos42": {
+    "url": "https://sos70.ru/?page_id=42",
+    "response": "https://sos70.ru/?page_id=42 200 83416",
+    "error": "",
+    "sha256": "973cbed7a4a0b9c3d3974590665aaa0bf3ec47f75db1eaab21ce474a77140294",
+    "bytes": 83416,
+    "retrieved_utc": "2026-12-13T00:23:12.924553+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sos43": {
+    "url": "https://sos70.ru/?page_id=43",
+    "response": "https://sos70.ru/?page_id=43 200 77292",
+    "error": "",
+    "sha256": "6c2d08943d3fff813ed9f7c6d9ba6206c5efd08b538058f354e6c14cd18301d9",
+    "bytes": 77292,
+    "retrieved_utc": "2026-12-13T00:23:14.136145+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sos48": {
+    "url": "https://sos70.ru/?page_id=48",
+    "response": "https://sos70.ru/?page_id=48 200 64239",
+    "error": "",
+    "sha256": "1caf466dd2851df517ae7c7683b03cc763580097f9a245c873306d16f198ceb4",
+    "bytes": 64239,
+    "retrieved_utc": "2026-12-13T00:23:13.359986+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sra": {
+    "url": "http://sosrff.tsu.ru/new/sra.jpg",
+    "response": "https://sosrff.tsu.ru/new/sra.jpg 200 129695",
+    "error": "",
+    "sha256": "e7a36925cac92de71ff11372e6a12e651dbd528bda3f33e87bc35e314ffc542a",
+    "bytes": 129695,
+    "retrieved_utc": "2026-12-13T00:22:32.917607+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "srf": {
+    "url": "http://sosrff.tsu.ru/new/srf.jpg",
+    "response": "https://sosrff.tsu.ru/new/srf.jpg 200 148452",
+    "error": "",
+    "sha256": "0cb4daccfdc60509d0e531437f5eb3da21d487bf06b0f49f865c11626690b20c",
+    "bytes": 148452,
+    "retrieved_utc": "2026-12-13T00:22:32.405635+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "srq": {
+    "url": "http://sosrff.tsu.ru/new/srq.jpg",
+    "response": "https://sosrff.tsu.ru/new/srq.jpg 200 144354",
+    "error": "",
+    "sha256": "d9450faffdc79b87f5ecf4c90b766ea109634fb987888252aaa3616c47dbab47",
+    "bytes": 144354,
+    "retrieved_utc": "2026-12-13T00:22:31.624620+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "sshm": {
+    "url": "https://sos70.ru/provider.php?file=shm.jpg",
+    "response": "https://sos70.ru/provider.php?file=shm.jpg 200 265456",
+    "error": "",
+    "sha256": "c3e17daeab85ec827bf556c8519339500bc865b7debe27e99e943c0156055587",
+    "bytes": 265456,
+    "retrieved_utc": "2026-12-13T00:23:23.244446+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ssra": {
+    "url": "https://sos70.ru/provider.php?file=sra.jpg",
+    "response": "https://sos70.ru/provider.php?file=sra.jpg 200 137708",
+    "error": "",
+    "sha256": "03c5c926e331b260d52256727935491c6b0d6630f3336b7b7955df1167238f22",
+    "bytes": 137708,
+    "retrieved_utc": "2026-12-13T00:23:22.958788+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ssrf": {
+    "url": "https://sos70.ru/provider.php?file=srf.jpg",
+    "response": "https://sos70.ru/provider.php?file=srf.jpg 200 147083",
+    "error": "",
+    "sha256": "5182faa9ea22130e7e1e1588e4b69fff37599ee04a8dc14b5328e0ea3d700e5f",
+    "bytes": 147083,
+    "retrieved_utc": "2026-12-13T00:23:22.888698+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "ssrq": {
+    "url": "https://sos70.ru/provider.php?file=srq.jpg",
+    "response": "https://sos70.ru/provider.php?file=srq.jpg 200 138530",
+    "error": "",
+    "sha256": "caa62cf19cf8406b7cc01ad6500659d5e9e6d39f5d5ad3d9cb9e2a5634a8fbc5",
+    "bytes": 138530,
+    "retrieved_utc": "2026-12-13T00:23:23.404183+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "tsu": {
+    "url": "http://sosrff.tsu.ru/?page_id=7",
+    "response": "https://sosrff.tsu.ru/?page_id=7 404 35119",
+    "error": "",
+    "sha256": "1a5ef7b518c4b2c4e6a8b947eb1e1d7c33c5c3a4b0be68c11c958a7d595a538a",
+    "bytes": 35119,
+    "retrieved_utc": "2026-12-13T00:22:31.955798+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "wera": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/wera/",
+    "response": "https://www.oa.uj.edu.pl/elf/index/wera/ 404 302",
+    "error": "",
+    "sha256": "0b0ad01179af4f294667db32825a8b97704c1eb9d90698a512c21800f6f93c5f",
+    "bytes": 302,
+    "retrieved_utc": "2026-12-13T00:22:32.312593+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  },
+  "weraproject": {
+    "url": "https://www.oa.uj.edu.pl/elf/index/projects3.htm",
+    "response": "https://www.oa.uj.edu.pl/elf/index/projects3.htm 200 6286",
+    "error": "",
+    "sha256": "6d4c366defb2cfb36e46c2a2de5036df5c2cca3b1ad45c3385e179b1233ec9a5",
+    "bytes": 6286,
+    "retrieved_utc": "2026-12-13T00:23:50.721864+00:00",
+    "rights": "All rights reserved at source, metadata only"
+  }
+}
