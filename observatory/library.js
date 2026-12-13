@@ -111,6 +111,15 @@ export async function learn() {
 }
 const reading = [
   ['docs/findings', 'Principal findings and limits'],
+  ['docs/live', 'Nagycenk monitor and update timing'],
+  ['docs/events', 'Event explorer and worked examples'],
+  ['docs/event-review', 'Control comparisons and data availability'],
+  ['docs/event-hours', 'Event-hour statistical analysis'],
+  ['docs/flare-timing', 'Solar flare timing and isolated peaks'],
+  ['docs/missing-at-flags', 'Missing data during other stations’ anomalies'],
+  ['docs/moon-timing', 'New Moon timing and negative controls'],
+  ['docs/sky-events', 'Solar reports and planetary alignments'],
+  ['docs/lunar-years', 'Chinese and Hijri calendar conventions'],
   ['docs/physics', 'Physics, examples and derivations'],
   ['docs/reconstruction', 'Chart reconstruction and calibration'],
   ['docs/protocol', 'Frozen statistical protocol'],

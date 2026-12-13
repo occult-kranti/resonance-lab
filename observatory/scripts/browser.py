@@ -1,7 +1,10 @@
 """Run against a static HTTP mount with the observatory directory at the given URL."""
 
+import os
+import sys
+from pathlib import Path
+
 from playwright.sync_api import sync_playwright
-import sys, os
 
 base = (
     sys.argv[1]
@@ -29,6 +32,15 @@ with sync_playwright() as p:
                 else None
             ),
         )
+        # Keep the full route sweep offline. smoke-events.py separately checks
+        # station errors, real image decoding and the ten-minute timer.
+        page.route(
+            "https://nckobs.hu/**",
+            lambda route: route.fulfill(
+                path=str(Path(__file__).resolve().parents[1] / "mark.svg"),
+                content_type="image/svg+xml",
+            ),
+        )
         page.goto(base)
         page.wait_for_selector("main h1", timeout=15000)
         routes = page.locator("nav a").evaluate_all("(links)=>links.map(t=>t.hash)")
@@ -37,6 +49,8 @@ with sync_playwright() as p:
             page.wait_for_function(
                 "r=>document.querySelector('nav a.active')?.hash===r", arg=route
             )
+            if route == "#events":
+                page.wait_for_selector("#event-curve svg", timeout=20000)
             page.wait_for_timeout(
                 450
                 if route in ["#overview", "#gaps", "#anomalies", "#dates", "#tests"]

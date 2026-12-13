@@ -1,0 +1,170 @@
+[
+  {
+    "url": "https://nckobs.hu/data/sr/",
+    "status": "200",
+    "bytes": 6668,
+    "sha256": "9a6d450adac2fb513bfcf06c6eced6a05157328e192f8e9e1b6ef21aa5497efe",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:16:45 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "https://nckobs.hu/data/sr/SR_dynspec_codemo_latest.png",
+    "status": "200",
+    "bytes": 86727,
+    "sha256": "5a4882dcc7cef227ee15ece7810a6b8cb21453522bd17bfa2ca41bc4d99017f0",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:16:57 GMT",
+      "content-type": "image/png",
+      "last-modified": "Sun, 13 Dec 2026 00:15:44 GMT",
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "https://sos70.ru/?page_id=1331",
+    "status": "200",
+    "bytes": 67697,
+    "sha256": "00e38758b98c170d7fe87459a719b882c8ba868f1dea51228a1fb9f6a6b790a0",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:04 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "https://sos70.ru/?page_id=48",
+    "status": "200",
+    "bytes": 64239,
+    "sha256": "1caf466dd2851df517ae7c7683b03cc763580097f9a245c873306d16f198ceb4",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:26 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "http://www.vlf.it/cumiana/livedata.html",
+    "status": "200",
+    "bytes": 12338,
+    "sha256": "b0cb2b42c18e95a5e232649533f8d872570b59505346b67973d67a5ef0868a85",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:26 GMT",
+      "content-type": "text/html",
+      "last-modified": "Thu, 26 Nov 2026 22:16:04 GMT",
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "https://www.vlf.it/cumiana/last-geomar.jpg",
+    "status": "503",
+    "bytes": 98,
+    "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:03 GMT",
+      "content-type": "text/plain",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "https://nocc.heartmath.org/power_levels/public/charts/power_levels.php?start=1796601600&end=1797120000",
+    "status": "200",
+    "bytes": 2957,
+    "sha256": "30091bf8e0e59f9810e38fabf73c1fecef0b8dc7320948b7137bb143fc009550",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:03 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "last-modified": null,
+      "access-control-allow-origin": "*",
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "https://schumann.today/api/status",
+    "status": "401",
+    "bytes": 37,
+    "sha256": "aa2c09dc7efaae486ed842e1758f132083994e31dcd58544852be10394fd862c",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:51 GMT",
+      "content-type": "application/json",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": "SAMEORIGIN",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+    }
+  },
+  {
+    "url": "https://schumann.today/api/frequencies?limit=8",
+    "status": "401",
+    "bytes": 37,
+    "sha256": "aa2c09dc7efaae486ed842e1758f132083994e31dcd58544852be10394fd862c",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:51 GMT",
+      "content-type": "application/json",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": "SAMEORIGIN",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+    }
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=schumann%20resonance&sort=updated&per_page=100",
+    "status": "200",
+    "bytes": 495163,
+    "sha256": "686a87035919296e01ecf61585ed0fa3d2739634d7125fb09ba509c82d83e1a6",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:15:05 GMT",
+      "content-type": "application/json; charset=utf-8",
+      "last-modified": null,
+      "access-control-allow-origin": "*",
+      "x-frame-options": "deny",
+      "content-security-policy": "default-src 'none'"
+    }
+  },
+  {
+    "url": "https://www.sgo.fi/Data/Pulsation/latestPulsation.php?plot=int&freq=10&kev=1&kil=1",
+    "status": "200",
+    "bytes": 9438,
+    "sha256": "75ca762c073be3bc67d959a9d03b42f5fda7d75bad89bbed897ea4522c645b16",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:17:34 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  },
+  {
+    "url": "https://www.sgo.fi/Data/licence.php",
+    "status": "200",
+    "bytes": 9292,
+    "sha256": "e9b8b04e466ea1eb603bffd6486eee8e8a749add484ce529ec30a8a496f87934",
+    "headers": {
+      "date": "Sun, 13 Dec 2026 01:17:03 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "last-modified": null,
+      "access-control-allow-origin": null,
+      "x-frame-options": null,
+      "content-security-policy": null
+    }
+  }
+]

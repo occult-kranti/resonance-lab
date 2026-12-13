@@ -5,6 +5,66 @@
   "size": "482.4 kB"
  },
  {
+  "file": "event-summary.csv",
+  "label": "Event comparisons \u00b7 362 choices \u00d7 25 series",
+  "size": "1.8 MB"
+ },
+ {
+  "file": "event-hours.csv",
+  "label": "Timing \u00b7 five outcomes in the event hour",
+  "size": "255.7 kB"
+ },
+ {
+  "file": "missing-at-flags.csv",
+  "label": "Missingness at other stations\u2019 anomaly times",
+  "size": "19.9 kB"
+ },
+ {
+  "file": "missing-at-flags-hours.csv",
+  "label": "Individual overlapping gap and anomaly hours",
+  "size": "13.5 kB"
+ },
+ {
+  "file": "flare-timing.csv",
+  "label": "Solar flare profiles \u00b7 six hours before and after",
+  "size": "17.8 kB"
+ },
+ {
+  "file": "moon-timing.csv",
+  "label": "New Moon checks \u00b7 calendar rotations",
+  "size": "6.3 kB"
+ },
+ {
+  "file": "sky-events.json",
+  "label": "M and X flare candidates and planetary clusters",
+  "size": "2.6 MB"
+ },
+ {
+  "file": "sky-coverage.csv",
+  "label": "NOAA source retrieval and coverage by date",
+  "size": "4.3 MB"
+ },
+ {
+  "file": "lunar-years.csv",
+  "label": "Chinese and Saudi Hijri dates by civil date",
+  "size": "1.1 MB"
+ },
+ {
+  "file": "lunar-holidays.json",
+  "label": "Supplementary lunar calendar labels",
+  "size": "75.3 kB"
+ },
+ {
+  "file": "event-book.json.gz",
+  "label": "Explorer event index (JSON.gz)",
+  "size": "2.9 MB"
+ },
+ {
+  "file": "event-days.json.gz",
+  "label": "Daily data with hourly coverage masks (JSON.gz)",
+  "size": "957.6 kB"
+ },
+ {
   "file": "repeated-context.csv.gz",
   "label": "Repeated dates \u00b7 joined measures and labels (CSV.gz)",
   "size": "146.4 kB"

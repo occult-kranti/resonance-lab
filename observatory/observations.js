@@ -193,7 +193,16 @@ export async function overview(id) {
   render(
     title(
       id === 'overview' ? 'Schumann Resonance' : 'Spectrogram archive',
-      'Historical observations · ' + day(d) + ' UTC',
+      'Historical observations · ' +
+        day(d) +
+        ' UTC' +
+        (id === 'overview'
+          ? '<span class="obs-shortcuts"><a href="#live">' +
+            icon('radio') +
+            ' Live monitor</a><a href="#events">' +
+            icon('calendar-search') +
+            ' Event explorer</a></span>'
+          : ''),
       pick,
     ) +
       (id === 'overview'
