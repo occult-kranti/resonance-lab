@@ -35,7 +35,7 @@ export async function live() {
         icon('calendar-range') +
         ' Yearly charts</a><a href="#timeline">' +
         icon('chart-no-axes-combined') +
-        ' Full timeline</a></span>',
+        ' Full timeline</a><a href="#recent">Station plots since 2021</a><a href="#year-compare">Compare years</a></span>',
       '<div class="live-actions">' +
         btn(
           'fetch-now',

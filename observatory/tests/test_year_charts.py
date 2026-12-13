@@ -19,8 +19,12 @@ VALUES = json.loads((OUT / "values.json").read_text())
 
 
 def test_every_calendar_year_and_download():
-    assert [r["year"] for r in YEARS] == list(range(1993, 2027))
-    assert sum(r["days"] for r in YEARS) == 12418
+    last = date.fromisoformat(INDEX["through"]).year
+    assert [r["year"] for r in YEARS] == list(range(1993, last + 1))
+    assert (
+        sum(r["days"] for r in YEARS) == (date(last + 1, 1, 1) - date(1993, 1, 1)).days
+    )
+    assert sum(r["days"] for r in YEARS if r["year"] <= 2026) == 12418
     assert (OUT / INDEX["archive"]).stat().st_size == INDEX["size"]
     height = sum(h + 3 for _, _, h in INDEX["tracks"].values())
     with ZipFile(OUT / INDEX["archive"]) as z:
@@ -110,7 +114,25 @@ def test_calendar_offsets_not_compressed_across_gaps():
 
 def test_coverage_is_not_signal():
     for y in (2021, 2022):
-        assert set(VALUES[str(y)]) == {"captures", "feed"}
+        record = VALUES[str(y)]
+        assert {
+            "captures",
+            "feed",
+            "fchu",
+            "fchuH",
+            "fchuD",
+            "esk",
+            "ath",
+            "abi",
+            "kil",
+        } <= set(record)
+        assert any(
+            cnt and power is None for cnt, power in zip(record["kil"], record["fchuH"])
+        )
+        assert all(
+            v is None or bool(present)
+            for v, present in zip(record["fchuD"], record["fchu"])
+        )
     feed = [
         x for year in VALUES.values() for x in year.get("feed", []) if x is not None
     ]

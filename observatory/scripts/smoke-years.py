@@ -22,11 +22,23 @@ def run(browser, base, width):
         "response",
         lambda r: errors.append(f"{r.url} {r.status}") if r.status >= 400 else None,
     )
+    page.route(
+        "https://nckobs.hu/**",
+        lambda route: route.fulfill(
+            path=str(ROOT.parent.parent / "mark.svg"), content_type="image/svg+xml"
+        ),
+    )
+    page.route(
+        "https://gifs-api.bgs.ac.uk/**",
+        lambda r: r.fulfill(
+            json={"availability": {}}, headers={"access-control-allow-origin": "*"}
+        ),
+    )
     page.set_default_timeout(12000)
     page.goto(base + "#years")
     page.wait_for_selector("#plate img")
     assert page.locator(".year-list [download]").count() == 34
-    assert page.input_value("#year-picker") == "2020"
+    assert page.input_value("#year-picker") == "2026"
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     for row in INDEX["years"]:
         y = str(row["year"])
@@ -75,7 +87,7 @@ def run(browser, base, width):
     page.click('main a[href="#years/2020"]')
     page.wait_for_selector("#year-picker")
     page.select_option("#year-picker", "2021")
-    assert "No verified signal series" in page.inner_text("#year-summary")
+    assert "Fort Churchill" in page.inner_text("#year-summary")
     page.click("#year-inspect")
     assert page.locator("dialog[open] [data-daily]").count() == 0
     page.keyboard.press("Escape")

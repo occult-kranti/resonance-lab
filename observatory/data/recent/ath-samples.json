@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2021-01-01",
+    "source": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/ATH/2021/FM210101_ATH_spect.html",
+    "jpg": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/gif/ATH/2021/spectra/FM210101_ATH_spect.jpg",
+    "sha256": "24cc7afbb48d435af6251309bc1737889e139261e2c24e1160da0e485735c36e",
+    "size": 322573,
+    "retrieved": "2026-12-13T04:47:50.177023+00:00"
+  },
+  {
+    "date": "2022-01-01",
+    "source": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/ATH/2022/FM220101_ATH_spect.html",
+    "jpg": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/gif/ATH/2022/spectra/FM220101_ATH_spect.jpg",
+    "sha256": "642c0ee3a498e1dc7fa0dd139a173a9a161215ecb1c9f2a339d8238ae396a435",
+    "size": 325170,
+    "retrieved": "2026-12-13T04:47:50.678845+00:00"
+  },
+  {
+    "date": "2023-01-01",
+    "source": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/ATH/2023/FM230101_ATH_spect.html",
+    "jpg": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/gif/ATH/2023/spectra/FM230101_ATH_spect.jpg",
+    "sha256": "6f7f1c28433737b883bbd6ace699f185c9b0bf609165ba03da5c86aeb5dea140",
+    "size": 329981,
+    "retrieved": "2026-12-13T04:47:50.425405+00:00"
+  },
+  {
+    "date": "2024-01-01",
+    "source": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/ATH/2024/FM240101_ATH_spect.html",
+    "jpg": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/gif/ATH/2024/spectra/FM240101_ATH_spect.jpg",
+    "sha256": "d36a0590d182e1b7415b096db1b90fd3b3075e2e0976e5eccd69f3d4133abcad",
+    "size": 361907,
+    "retrieved": "2026-12-13T04:47:50.737726+00:00"
+  },
+  {
+    "date": "2025-01-01",
+    "source": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/ATH/2025/FM250101_ATH_spect.html",
+    "jpg": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/gif/ATH/2025/spectra/FM250101_ATH_spect.jpg",
+    "sha256": "6e811c3220e8914011209b5a149530cfb0099ece6c191a139be46a4c9b1ef89b",
+    "size": 349683,
+    "retrieved": "2026-12-13T04:47:50.984943+00:00"
+  },
+  {
+    "date": "2026-01-01",
+    "source": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/ATH/2026/FM260101_ATH_spect.html",
+    "jpg": "https://stdb2.isee.nagoya-u.ac.jp/magne/induction/gif/ATH/2026/spectra/FM260101_ATH_spect.jpg",
+    "sha256": "7b5e15d7089bd80040ed1ef505304c8eef556a0648595904a8662123ccad316c",
+    "size": 357204,
+    "retrieved": "2026-12-13T04:47:51.255760+00:00"
+  }
+]

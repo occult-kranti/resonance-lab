@@ -1,4 +1,10 @@
 import {
+  annualPanel,
+  followCurrent,
+  watchYear,
+  updatedImage,
+} from './annual-live.js'
+import {
   $,
   $$,
   state,
@@ -28,6 +34,8 @@ const download = (file, caption, id = '') =>
 export async function years(page) {
   const [db, records] = await loads('years/index.json', 'years/values.json')
   const all = db.years
+  const asset = (row, file = row.file) =>
+    dir + file + (db.revalidated ? '?v=' + row.sha256.slice(0, 12) : '')
   const first = all[0].year,
     last = all.at(-1).year
   const begin = start(first),
@@ -44,7 +52,7 @@ export async function years(page) {
     at(target) ||
     at(state.archiveYear) ||
     (continuous && at(2016)) ||
-    all.filter((x) => x.spectra.VER).at(-1)
+    all.at(-1)
   let current = initial
   const opposite = continuous ? 'years' : 'timeline'
   const altTitle = continuous ? 'Yearly charts' : 'Full timeline'
@@ -57,13 +65,15 @@ export async function years(page) {
   render(
     title(
       continuous ? 'Full timeline' : 'Yearly charts',
-      `${range} &nbsp; / &nbsp; ${continuous ? n(duration, 0) + ' calendar days' : all.length + ' calendar years'} &nbsp; · &nbsp; Historical archive`,
+      `${range} &nbsp; / &nbsp; ${continuous ? n(duration, 0) + ' calendar days' : all.length + ' calendar years'} &nbsp; · &nbsp; Through ${day(db.through)}`,
       side,
     ) +
       `<section class="panel year-page">
       <div class="row year-tools">
         <div class="year-actions">${picker}
-        <a class="button" id="other-chart" href="#${opposite}/${current.year}">${icon(continuous ? 'calendar-range' : 'chart-no-axes-combined')}${altTitle}</a></div>
+        <a class="button" id="other-chart" href="#${opposite}/${current.year}">${icon(continuous ? 'calendar-range' : 'chart-no-axes-combined')}${altTitle}</a>
+        <a class="button" id="annual-compare">${icon('columns-2')} Compare years</a>
+        <a class="button" id="annual-recent">${icon('audio-lines')} Station plots</a></div>
         ${
           continuous
             ? `<div class="year-actions"><label for="span-picker" class="sub">Visible span</label>
@@ -85,6 +95,7 @@ export async function years(page) {
           </div><a id="open-png" target="_blank" rel="noopener" class="link" href="${dir + current.file}">Open PNG ${icon('external-link')}</a></div>`
         }
       </div>
+      ${annualPanel()}
       <div id="year-plot"></div>
       <div class="row year-read">
         <div class="year-actions"><label for="year-date" class="sub">Inspect day</label>
@@ -95,7 +106,7 @@ export async function years(page) {
       </div>
       <p class="sub expert">Each polar color column summarizes three hours of chart colors. Each line point is a daily summary. A day can have a frequency estimate without a usable spectrum. SOUSY’s vertical scale shows relative height because the source limits disagree.</p>
     </section>
-    <div class="row year-caption"><span class="sub">The archive is separate from the <a href="#live">live Nagycenk chart</a>. The 2021 and 2022 sheets show only archive coverage.</span><a class="link" href="${dir + db.archive}" download>Download all · ${n(db.size / 1048576, 1)} MB</a></div>
+    <div class="row year-caption"><span class="sub"><a href="#recent">Station plots since 2021</a> · The ZIP holds the published snapshot through ${day(db.through)}. The current page also checks Nagycenk and UK listings.</span><a class="link" href="${dir + db.archive}" download>Download all · ${n(db.size / 1048576, 1)} MB</a></div>
     <section class="panel year-index">
       <div class="row"><h2>Browse by year</h2><button id="gallery-toggle" aria-controls="year-list" aria-expanded="false">${icon('layers')} Scroll all PNGs</button></div>
       <div id="year-list" class="year-list">${all.map((a) => `<div data-row="${a.year}"><button data-year="${a.year}"><b>${a.year}</b><span>${a.kind}</span></button><a href="${dir + a.file}" aria-label="Download ${a.year} PNG" title="Download ${a.year} PNG" download>${icon('download')}</a></div>`).join('')}</div>
@@ -139,7 +150,7 @@ export async function years(page) {
           else if (!target.firstChild) {
             const img = new Image(row.width, row.height)
             img.alt = row.year + ' · ' + row.summary
-            img.src = dir + row.file
+            img.src = asset(row)
             target.append(img)
           }
         }
@@ -154,7 +165,65 @@ export async function years(page) {
       observer.observe(figure)
     }
   }
-  state.clean = () => observer?.disconnect()
+  let stopLive,
+    changes,
+    session = 0
+  const live = $('.year-now')
+  const stopYear = watchYear(() => state.draw())
+  const release = () => {
+    session++
+    stopLive?.()
+    stopLive = null
+    if (changes) {
+      for (const url of Object.values(changes)) URL.revokeObjectURL(url)
+      changes = null
+    }
+  }
+  state.clean = () => {
+    observer?.disconnect()
+    release()
+    stopYear()
+  }
+  let liveValues = null
+  function monitor(row) {
+    if (row.year !== new Date().getUTCFullYear() || !row.listingTop) {
+      if (stopLive) {
+        if (continuous)
+          $('[data-tile="' + last + '"]').src = dir + 'strip-' + last + '.png'
+        release()
+        liveValues = null
+      }
+      return
+    }
+    if (stopLive) return
+    const generation = ++session
+    const raw = records[row.year].esk
+    stopLive = followCurrent(live, row.year, raw, async (next) => {
+      const url = await updatedImage(asset(row), row, db, next)
+      let tile
+      if (continuous)
+        tile = await updatedImage(
+          asset(row, 'strip-' + row.year + '.png'),
+          row,
+          db,
+          next,
+          true,
+        )
+      if (session !== generation) {
+        URL.revokeObjectURL(url)
+        if (tile) URL.revokeObjectURL(tile)
+        return
+      }
+      if (changes)
+        for (const old of Object.values(changes)) URL.revokeObjectURL(old)
+      changes = tile ? { url, tile } : { url }
+      liveValues = next
+      if (continuous) $('[data-tile="' + row.year + '"]').src = tile
+      else $('#open-png').href = $('#plate img').src = url
+      $('#year-png').href = url
+      $('#year-png').download = row.file
+    })
+  }
   toggle.onclick = () => stack(!gallery.classList.contains('stacked'))
   function setYear(row) {
     current = row
@@ -163,8 +232,13 @@ export async function years(page) {
     $('#year-prev').disabled = row.year === first
     $('#year-next').disabled = row.year === last
     $('#other-chart').href = '#' + opposite + '/' + row.year
+    $('#annual-compare').href = '#year-compare/' + Math.min(row.year, last - 1)
+    $('#annual-recent').hidden = row.year < 2021
+    $('#annual-recent').href = '#recent/' + row.year
+    monitor(row)
     const png = $('#year-png')
-    png.href = dir + row.file
+    png.href = changes?.url || asset(row)
+    png.download = row.file
     png.innerHTML = icon('download') + row.year + ' PNG'
     png.title = `Download ${row.year} · ${row.width} × ${row.height} px`
     $('.year-list [aria-current]')?.removeAttribute('aria-current')
@@ -209,7 +283,30 @@ export async function years(page) {
           ? 'GCI · outside archive'
           : 'GCI public rows · ' + value('feed', 0) + ' / 24',
       )
-    if (!sites.length) lines.push('No verified daily spectrogram')
+    if (r.fchu) {
+      lines.push(
+        r.fchu[i] === 1
+          ? 'Fort Churchill · 00:00–00:03 UTC\nH / D · ' +
+              value('fchuH', 2) +
+              ' / ' +
+              value('fchuD', 2) +
+              ' dB · 7–9 Hz'
+          : r.fchu[i] === 0
+            ? 'Fort Churchill · File unavailable at retrieval'
+            : 'Fort Churchill · No sample in this archive',
+      )
+      if (d === '2022-01-15' || d === '2023-09-01')
+        lines.push('Hylaty · two magnetic spectrograms')
+      const named = ['esk', 'kil', 'abi', 'ath'].filter(
+        (k) =>
+          (k === 'esk' && liveValues && y === last ? liveValues : r[k])?.[i] ===
+          1,
+      )
+      lines.push(
+        'Plot listings · ' +
+          (named.length ? named.join(' / ').toUpperCase() : 'none indexed'),
+      )
+    } else if (!sites.length) lines.push('No verified daily spectrogram')
     return { lines, sites }
   }
   function inspect(d) {
@@ -219,7 +316,7 @@ export async function years(page) {
     modal(
       day(d),
       `<div class="year-day">${lines.map((line) => '<p>' + line.replace('\n', '<br>') + '</p>').join('')}
-      <div class="year-actions">${sites.map(([id, label]) => `<a class="button primary" data-daily="${id}" href="#spectrum">${label} spectrogram ${icon('arrow-up-right')}</a>`).join('')}</div>
+      <div class="year-actions">${+d.slice(0, 4) >= 2021 ? `<a class="button primary" href="#recent/${d}">View station plots ${icon('arrow-up-right')}</a>` : ''}${sites.map(([id, label]) => `<a class="button primary" data-daily="${id}" href="#spectrum">${label} spectrogram ${icon('arrow-up-right')}</a>`).join('')}</div>
       <p class="sub">Frequency values are first-mode daily medians. A dash means unavailable. Capture counts and feed rows describe archives. The monthly profiles have no daily reading.</p></div>`,
     )
     for (const a of $$('[data-daily]'))
@@ -272,7 +369,7 @@ export async function years(page) {
       const hit = getDay(e)
       if (!hit) return hide()
       surface.style.setProperty('--guide', hit.x + 'px')
-      surface.classList.add('show-guide')
+      surface.classList.toggle('show-guide', !hit.inset)
       tip(e, day(hit.d) + '\n' + info(hit.d).lines.join('\n'))
     }
     surface.onpointerup = (e) => {
@@ -280,7 +377,10 @@ export async function years(page) {
       const click = down && e.pointerId === down.id && !down.moved && hit
       down = null
       hide()
-      if (click) inspect(hit.d)
+      if (click) {
+        if (hit.inset) location.hash = '#recent/' + hit.d
+        else inspect(hit.d)
+      }
     }
     surface.onpointercancel = () => {
       down = null
@@ -323,6 +423,37 @@ export async function years(page) {
         x = e.clientX - box.left
       const i = Math.floor(((x * current.width) / box.width - db.left) / db.ppd)
       const y = ((e.clientY - box.top) * current.height) / box.height
+      if (
+        current.inset &&
+        y >= current.inset[0] &&
+        y <= current.inset[1] &&
+        i >= 0 &&
+        i < current.days
+      ) {
+        const m =
+          1 +
+          Math.floor(
+            (((x * current.width) / box.width - db.left) * 12) /
+              (current.days * db.ppd),
+          )
+        return {
+          x,
+          d: current.year + '-' + String(m).padStart(2, '0') + '-01',
+          inset: true,
+        }
+      }
+      if (
+        (current.year === 2022 || current.year === 2023) &&
+        y > current.bounds[1] + 148 &&
+        y < current.bounds[1] + 620 &&
+        i >= 0 &&
+        i < current.days
+      )
+        return {
+          x,
+          d: current.year === 2022 ? '2022-01-15' : '2023-09-01',
+          inset: true,
+        }
       return i >= 0 &&
         i < current.days &&
         y >= current.bounds[0] &&
@@ -333,7 +464,7 @@ export async function years(page) {
     return (row, d) => {
       setYear(row)
       $('#year-error').hidden = true
-      $('#open-png').href = img.src = dir + row.file
+      $('#open-png').href = img.src = changes?.url || asset(row)
       img.alt = `${row.year} Schumann resonance · ${row.kind} · ${row.summary}`
       img.width = row.width
       img.height = row.height
@@ -349,8 +480,11 @@ export async function years(page) {
       $('#year-summary').textContent =
         `${row.kind} · ${row.summary} · ${row.width} × ${row.height} px`
       const samples = records[row.year]
-      const dates = samples.sample || samples.NCKEz || samples.HRNEW
-      const firstReading = dates?.findIndex((x) => x != null)
+      const dates =
+        samples.fchuH || samples.sample || samples.NCKEz || samples.HRNEW
+      const firstReading = samples.fchuH
+        ? dates.findLastIndex((x) => x != null)
+        : dates?.findIndex((x) => x != null)
       const index = firstReading >= 0 ? firstReading : Math.floor(row.days / 2)
       dateField.value = d || iso(start(row.year) + index * msDay)
       view.scrollLeft = 0
@@ -378,7 +512,7 @@ export async function years(page) {
         <span><b>NS</b> north–south &nbsp; <em>EW</em> east–west</span>
         <span>Low <span class="ramp"></span> High · relative</span>
         <span>GCI &nbsp;<b>24 rows</b> / <em>0 rows</em></span></div>
-      <p class="sub">VER is Vernadsky and SOU is SOUSY. Lines show first-mode frequency, Nagycenk (NCK) template correlations or Hornsund peaks. The NCK pattern compares January (teal) and July (amber) templates. Its profile shows monthly averages. Tomsk and GCI track archive availability. The amber Tomsk marker identifies the March 2026 sample.</p>`
+      <p class="sub">VER is Vernadsky and SOU is SOUSY. Lines show first-mode frequency, Nagycenk (NCK) template correlations or Hornsund peaks. The NCK pattern compares January (teal) and July (amber) templates. Its profile shows monthly averages. Fort Churchill shows three minutes per sampled day (00:00–00:03 UTC), fixed from −25 to 0 dB re 1 pT²/Hz. The four listing rows refer to the UK, Finland, Sweden and Canada. Tomsk and GCI track archive availability. The amber Tomsk marker identifies the March 2026 sample.</p>`
     const view = $('#time-scroll'),
       film = $('#time-film'),
       slider = $('#time-position'),
@@ -429,7 +563,7 @@ export async function years(page) {
         tile.style.width = right - x + 'px'
         if (!tile.hasAttribute('src')) {
           tile.onerror = () => tile.classList.add('failed-tile')
-          tile.src = dir + 'strip-' + year + '.png'
+          tile.src = asset(all[i], 'strip-' + year + '.png')
         }
         const stride = Math.ceil(58 / (365 * px))
         if (i % stride === 0 && (width - x >= 48 || i === 0))

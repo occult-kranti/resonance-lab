@@ -1,4 +1,6 @@
 {
+  "through": "2026-12-12",
+  "valuesSHA256": "8c943b6aaa8780dbd4f8fdd5d61b7b88b2208ffa3df2c5c5486ad41bf1243963",
   "left": 172,
   "ppd": 8,
   "tracks": {
@@ -56,6 +58,21 @@
       "Hornsund",
       "0–1.8 pT",
       42
+    ],
+    "fh": [
+      "Fort Ch. H",
+      "0–30 Hz",
+      70
+    ],
+    "fd": [
+      "Fort Ch. D",
+      "0–30 Hz",
+      70
+    ],
+    "ext": [
+      "Plot listings",
+      "UK FI SE CA",
+      48
     ],
     "tm": [
       "Tomsk index",
@@ -739,121 +756,169 @@
     {
       "year": 2021,
       "days": 365,
-      "kind": "Archive coverage",
-      "summary": "Image capture dates and feed coverage only. No verified signal series.",
+      "kind": "Magnetic snapshots",
+      "summary": "Fort Churchill · 12 three-minute samples   /   Four station archives",
       "file": "schumann-2021.png",
       "width": 3200,
       "bounds": [
-        422,
+        1154,
+        2576
+      ],
+      "listingTop": 1862,
+      "inset": [
+        371,
         862
       ],
-      "height": 1280,
+      "height": 3237,
       "spectra": {},
       "tracks": [
+        "fh",
+        "fd",
+        "ext",
         "tm",
         "gc"
       ],
-      "sha256": "fec3cf302f0bcfbcbc887872519a57a4d898f6a484f259339f939e92a6e23fd6"
+      "sha256": "c3a91f264ef7d1c755fccf6f2e1b05832874365fda8c1e4b99f7eefe52b8444c"
     },
     {
       "year": 2022,
       "days": 365,
-      "kind": "Archive coverage",
-      "summary": "Image capture dates and feed coverage only. No verified signal series.",
+      "kind": "Magnetic snapshots",
+      "summary": "Fort Churchill · 11 three-minute samples   /   Four station archives",
       "file": "schumann-2022.png",
       "width": 3200,
       "bounds": [
-        422,
+        1154,
+        2576
+      ],
+      "listingTop": 1862,
+      "inset": [
+        371,
         862
       ],
-      "height": 1280,
+      "height": 3991,
       "spectra": {},
       "tracks": [
+        "fh",
+        "fd",
+        "ext",
         "tm",
         "gc"
       ],
-      "sha256": "50611719735d41745178072b5aa6f9a80e7876fcdd37e6ae4194de8c1bc697f2"
+      "sha256": "cbeb3a6d78157e074f3c7a576ef1f344f744517b0c1cb170513b3f855f0ad4e7"
     },
     {
       "year": 2023,
       "days": 365,
-      "kind": "Electric frequency",
-      "summary": "Nagycenk · 10–20 February · half-hour samples",
+      "kind": "Magnetic snapshots",
+      "summary": "Fort Churchill · 12 three-minute samples   /   Four station archives",
       "file": "schumann-2023.png",
       "width": 3200,
       "bounds": [
-        422,
-        1286
+        1154,
+        3000
       ],
-      "height": 1742,
+      "listingTop": 2286,
+      "inset": [
+        371,
+        862
+      ],
+      "height": 4453,
       "spectra": {},
       "tracks": [
         "nf",
+        "fh",
+        "fd",
+        "ext",
         "tm",
         "gc"
       ],
-      "sha256": "97d27ab7a380ef84e6592ebcba9cc3c1417c4be2d6d90af1e3ac70cddec31006"
+      "sha256": "ac21a7f5902e97e5ff577ad0f4cd0e473cbedaed65128b532c2f164ab1e644f8"
     },
     {
       "year": 2024,
       "days": 366,
-      "kind": "Magnetic peaks",
-      "summary": "Hornsund · peak intensity in the 11–19 UT window",
+      "kind": "Magnetic snapshots",
+      "summary": "Fort Churchill · 13 three-minute samples   /   Four station archives",
       "file": "schumann-2024.png",
       "width": 3208,
       "bounds": [
-        422,
-        1336
+        1154,
+        3050
       ],
-      "height": 1792,
+      "listingTop": 2336,
+      "inset": [
+        371,
+        862
+      ],
+      "height": 3749,
       "spectra": {},
       "tracks": [
         "hr",
+        "fh",
+        "fd",
+        "ext",
         "tm",
         "gc"
       ],
-      "sha256": "55054b0209f6ea09c177a4be2495574c4fd0c267ce3502957610ec9bc266bf2f"
+      "sha256": "5bbd8951e5dad1d3e491aed8c46cf36304bf0bbdff9f50d57599b4c76df655ee"
     },
     {
       "year": 2025,
       "days": 365,
-      "kind": "Magnetic peaks",
-      "summary": "Hornsund · peak intensity in the 11–19 UT window",
+      "kind": "Magnetic snapshots",
+      "summary": "Fort Churchill · 13 three-minute samples   /   Four station archives",
       "file": "schumann-2025.png",
       "width": 3200,
       "bounds": [
-        422,
-        1336
+        1154,
+        3050
       ],
-      "height": 1792,
+      "listingTop": 2336,
+      "inset": [
+        371,
+        862
+      ],
+      "height": 3749,
       "spectra": {},
       "tracks": [
         "hr",
+        "fh",
+        "fd",
+        "ext",
         "tm",
         "gc"
       ],
-      "sha256": "4f4105739e91f3b97736ca5946d460debd04a685101bbfeaa16266f366b9d4f4"
+      "sha256": "054b66f5d40cc7f6ffa11c2b6a0726bec2bd53c1ba6706095ed1e6beb4c43f46"
     },
     {
       "year": 2026,
       "days": 365,
-      "kind": "Partial sample",
-      "summary": "Tomsk · 28 March only · mode 1 median 7.865 Hz · 00:00–20:42 station time",
+      "kind": "Magnetic snapshots",
+      "summary": "Fort Churchill · 15 three-minute samples   /   Four station archives",
       "file": "schumann-2026.png",
       "width": 3200,
       "bounds": [
-        422,
+        1154,
+        2576
+      ],
+      "listingTop": 1862,
+      "inset": [
+        371,
         862
       ],
-      "height": 1361,
+      "height": 3318,
       "spectra": {},
       "tracks": [
+        "fh",
+        "fd",
+        "ext",
         "tm",
         "gc"
       ],
-      "sha256": "ce3d06f867b2775f39aa3a8c85fa1856e4a55a02ed03d7d00d07fb937db27f7d"
+      "sha256": "210eee4aeba0bb33c70ba2819da9ad0fd6b92cadf8d3727b014a981444d9063b"
     }
   ],
   "archive": "schumann-year-charts.zip",
-  "size": 18831363
+  "size": 21660819
 }

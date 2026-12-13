@@ -41,6 +41,12 @@ with sync_playwright() as p:
                 content_type="image/svg+xml",
             ),
         )
+        page.route(
+            "https://gifs-api.bgs.ac.uk/**",
+            lambda r: r.fulfill(
+                json={"availability": {}}, headers={"access-control-allow-origin": "*"}
+            ),
+        )
         page.goto(base)
         page.wait_for_selector("main h1", timeout=15000)
         routes = page.locator("nav a").evaluate_all("(links)=>links.map(t=>t.hash)")
