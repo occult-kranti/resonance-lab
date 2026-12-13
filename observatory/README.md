@@ -2,7 +2,7 @@
 
 [Open the observatory](https://occult-kranti.github.io/resonance-lab/observatory/) · [Findings](docs/findings.md) · [Source register](data/source-register.csv) · [Round reports](docs/decisions.md) · [Physics](docs/physics.md) · [Exports](docs/statistical-exports.md)
 
-The [Live monitor](https://occult-kranti.github.io/resonance-lab/observatory/#live) displays a station-hosted Nagycenk chart. Its UTC clock advances each second and it checks the image every ten minutes while visible. Read [the feed notes](docs/live.md) for timing and source limitations. The separate [Event explorer](https://occult-kranti.github.io/resonance-lab/observatory/#events) and the other historical analyses use bundled observations. This noncommercial site needs no credentials or external scripts. From the directory above this one, run `python -m http.server 4191` and open `/observatory/`. The navigation to the parent workbench and Study Atlas requires the full gh-pages site. The main branch keeps the educational simulator separate.
+The [Live monitor](https://occult-kranti.github.io/resonance-lab/observatory/#live) displays a station-hosted Nagycenk chart. Fit today fills the chart with the estimated elapsed reporting window. Follow 10× tracks the latest 144 minutes. Full day shows the original. The UTC clock advances each second and the monitor checks the image every ten minutes while visible. Read [the feed notes](docs/live.md) for timing and source limitations. The separate [Event explorer](https://occult-kranti.github.io/resonance-lab/observatory/#events) and the other historical analyses use bundled observations. This noncommercial site needs no credentials or external scripts. From the directory above this one, run `python -m http.server 4191` and open `/observatory/`. The navigation to the parent workbench and Study Atlas requires the full gh-pages site. The main branch keeps the educational simulator separate.
 
 ## Data products
 
@@ -30,6 +30,7 @@ python scripts/joins.py
 python -m pytest -q tests scripts/test_archives.py
 python scripts/test_culture.py
 node scripts/test-globe.mjs
+node scripts/test-live.mjs
 node scripts/audit-stations.mjs
 ```
 

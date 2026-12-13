@@ -1,14 +1,14 @@
 {
   "schema": "resonance-pages-publication/v1",
-  "generatedAt": "2026-12-13T01:32:00.319698+00:00",
+  "generatedAt": "2026-12-13T01:45:16.607364+00:00",
   "base": "/resonance-lab/",
   "mode": "static-snapshot",
   "packager": {
     "path": "scripts/prepare-pages.mjs",
     "sha256": "0708e481956fb1c5165761ed0dfd9f30d3e850e1ae4d1cf03080e82d1c2362bb"
   },
-  "files": 4480,
-  "totalBytes": 897462256,
+  "files": 4482,
+  "totalBytes": 897479527,
   "bridgeCopies": 13,
   "rebasedTextFiles": 15,
   "adapters": [
@@ -18050,8 +18050,8 @@
     },
     {
       "path": "observatory/README.md",
-      "bytes": 8496,
-      "sha256": "990b4ff10d6af5a6acfb42d3c932fa032caef9d218cb159d79cd7f546ff9be68"
+      "bytes": 8675,
+      "sha256": "7eccde9eebf3331e71f471375484d768754c7e63c4b09b59238e794bbcc664e7"
     },
     {
       "path": "observatory/app.js",
@@ -19085,8 +19085,8 @@
     },
     {
       "path": "observatory/docs/live.md",
-      "bytes": 2090,
-      "sha256": "bf77641ed9eb15121c0d1a9854cbec038d4844e7f299d98b26991f075199ed88"
+      "bytes": 4212,
+      "sha256": "2ccec719be42ea76747e7c1258fff7816d57d476b6cec392a3d38eb28000ccde"
     },
     {
       "path": "observatory/docs/lunar-years.md",
@@ -19174,9 +19174,14 @@
       "sha256": "425e0e74801b6861accc45f7c3322bcb29a7cd042007a44cf60e06aa449dda54"
     },
     {
+      "path": "observatory/live-view.js",
+      "bytes": 4552,
+      "sha256": "211aba236e1fe5b9a66eec26ddff99fd1c96094afbc576687519f20ae04dc353"
+    },
+    {
       "path": "observatory/live.js",
-      "bytes": 6746,
-      "sha256": "f027486f803fbabd3c7b07606a5aaef2168fa174c1936b4232b07569e684a292"
+      "bytes": 10694,
+      "sha256": "ea5897e6a307ad89a369c1bd5a36582734c3797aba5d569628efd86d4876a3ff"
     },
     {
       "path": "observatory/mark.svg",
@@ -19570,8 +19575,8 @@
     },
     {
       "path": "observatory/scripts/smoke-events.py",
-      "bytes": 6122,
-      "sha256": "d9c9ca044bacdd05041baab578c6fdbf549b6c735b2594927914243e5ed268fb"
+      "bytes": 7244,
+      "sha256": "c3ce0583ecad4695dc8b07fcdea9f7679924a3cc6af442c132596f6ae3c9aac1"
     },
     {
       "path": "observatory/scripts/smoke-globe.py",
@@ -19632,6 +19637,11 @@
       "path": "observatory/scripts/test-globe.mjs",
       "bytes": 1089,
       "sha256": "dd738d4212bfe3e8342c33de64a29aa750641a1fb42734fad9848f6e0cd33a90"
+    },
+    {
+      "path": "observatory/scripts/test-live.mjs",
+      "bytes": 1637,
+      "sha256": "4e794151ec05a5221647d5cb44da98f5f0a17056875c283aabac7d90583361bc"
     },
     {
       "path": "observatory/scripts/test_archives.py",
@@ -19780,8 +19790,8 @@
     },
     {
       "path": "observatory/updates.css",
-      "bytes": 4155,
-      "sha256": "fb8287184c6cc4d4ff19a99b66d64fe3c8001894e0730febe003517dae97d5a2"
+      "bytes": 7866,
+      "sha256": "a4fc49cc083b63d22fed558f32296d2c35e78587e6d77088363c66ecbe523699"
     },
     {
       "path": "observatory/vendor/D3.txt",
