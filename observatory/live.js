@@ -30,7 +30,12 @@ export async function live() {
   render(
     title(
       'Live monitor',
-      'Nagycenk, Hungary · Station-hosted daily Schumann resonance chart',
+      'Nagycenk, Hungary · Station-hosted daily Schumann resonance chart' +
+        '<span class="obs-shortcuts"><a href="#years">' +
+        icon('calendar-range') +
+        ' Yearly charts</a><a href="#timeline">' +
+        icon('chart-no-axes-combined') +
+        ' Full timeline</a></span>',
       '<div class="live-actions">' +
         btn(
           'fetch-now',

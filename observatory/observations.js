@@ -201,8 +201,18 @@ export async function overview(id) {
             icon('radio') +
             ' Live monitor</a><a href="#events">' +
             icon('calendar-search') +
-            ' Event explorer</a></span>'
-          : ''),
+            ' Event explorer</a><a href="#years">' +
+            icon('calendar-range') +
+            ' Yearly charts</a></span>'
+          : '<span class="obs-shortcuts"><a href="#years/' +
+            y +
+            '">' +
+            icon('calendar-range') +
+            ' Yearly charts</a><a href="#timeline/' +
+            y +
+            '">' +
+            icon('chart-no-axes-combined') +
+            ' Full timeline</a></span>'),
       pick,
     ) +
       (id === 'overview'
