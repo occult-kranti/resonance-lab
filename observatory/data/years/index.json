@@ -1,6 +1,6 @@
 {
   "through": "2026-12-12",
-  "valuesSHA256": "8c943b6aaa8780dbd4f8fdd5d61b7b88b2208ffa3df2c5c5486ad41bf1243963",
+  "valuesSHA256": "9f04f96711ce324ef44da056d77d0e2bcfa15b7768ed897f33683b636a7567eb",
   "left": 172,
   "ppd": 8,
   "tracks": {
@@ -895,7 +895,7 @@
       "year": 2026,
       "days": 365,
       "kind": "Magnetic snapshots",
-      "summary": "Fort Churchill · 15 three-minute samples   /   Four station archives",
+      "summary": "Fort Churchill · 19 three-minute samples   /   Four station archives",
       "file": "schumann-2026.png",
       "width": 3200,
       "bounds": [
@@ -916,9 +916,9 @@
         "tm",
         "gc"
       ],
-      "sha256": "210eee4aeba0bb33c70ba2819da9ad0fd6b92cadf8d3727b014a981444d9063b"
+      "sha256": "f2e840a7ee1f4dfa701c9f34258e01531f60f8555b2b3a97261ed3c5f3564865"
     }
   ],
   "archive": "schumann-year-charts.zip",
-  "size": 21660819
+  "size": 21666829
 }
