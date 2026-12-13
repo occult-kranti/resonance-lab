@@ -19,7 +19,7 @@
   text-decoration: underline;
 }
 .monitor {
-  grid-template-columns: minmax(0, 1.43fr) minmax(340px, 1fr);
+  grid-template-columns: minmax(0, 2.1fr) minmax(314px, 1fr);
   align-items: start;
 }
 .monitor-info {
@@ -28,13 +28,9 @@
   min-width: 0;
 }
 #live-chart {
-  display: grid;
-  place-items: center;
-  min-height: 300px;
   border-radius: 8px;
   overflow: hidden;
-  background: #091221;
-  margin: 12px 0;
+  margin: 14px 0;
 }
 #live-chart img {
   display: block;
@@ -243,5 +239,214 @@
   }
   .event-inspector .panel:first-child {
     padding: 12px;
+  }
+}
+
+/* The live viewport keeps the station's pixel colors and native mode scales. */
+.monitor > .panel {
+  container-type: inline-size;
+}
+.monitor.wide-chart {
+  grid-template-columns: minmax(0, 1fr);
+}
+.wide-chart .monitor-info {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 0.65fr);
+  align-items: start;
+}
+#live-chart a:has(img) {
+  display: block;
+  max-width: 600px;
+  margin: auto;
+}
+#live-chart .fitted-header {
+  margin: 15px 0 4px;
+  border-top: 1px solid var(--border);
+  padding: 14px 0 2px;
+}
+.fit-clock {
+  font: 500 clamp(18px, 3.8cqi, 24px) var(--mono);
+  color: var(--teal);
+  letter-spacing: -0.6px;
+}
+.fit-clock span {
+  font-size: 13px;
+  letter-spacing: 0;
+}
+.plot-date {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.plot-date canvas {
+  display: block;
+  background: white;
+  border-radius: 4px;
+  width: 114px;
+  height: auto;
+  padding: 2px 0;
+}
+.chart-actions {
+  margin-bottom: 10px;
+}
+.chart-actions .group {
+  flex-wrap: nowrap;
+}
+.chart-actions button {
+  min-height: 36px;
+  padding: 7px 13px;
+}
+#live-chart .field-row {
+  margin: 14px 0 22px;
+}
+#live-chart .field-row h3,
+.mode-title h3 {
+  font-size: 14px;
+  letter-spacing: -0.1px;
+}
+.field-body {
+  display: flex;
+  gap: 9px;
+  margin-top: 10px;
+}
+.field-scale {
+  height: clamp(98px, 19cqi, 166px);
+  position: relative;
+  width: 18px;
+}
+.field-scale span {
+  font: 11px var(--mono);
+  color: #b5c7da;
+  position: absolute;
+  right: 0;
+  transform: translateY(-50%);
+}
+.field-data {
+  flex: 1;
+  min-width: 0;
+}
+.field-data canvas {
+  display: block;
+  width: 100%;
+  height: clamp(98px, 19cqi, 166px);
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border-radius: 3px;
+}
+.live-ticks {
+  position: relative;
+  height: 17px;
+  margin-top: 6px;
+  font: 11px var(--mono);
+  color: #acc0d2;
+}
+.live-ticks span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.live-ticks span:first-child {
+  transform: none;
+}
+.live-ticks span:last-child {
+  transform: translateX(-100%);
+}
+.mode-title {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin: 2px 0 12px;
+}
+.native-mode canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.mode-legend {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.chart-adjust[hidden] {
+  display: none;
+}
+.chart-adjust {
+  justify-content: flex-start;
+  margin-bottom: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.chart-adjust select {
+  min-height: 29px;
+  font-size: 12px;
+  padding: 6px 9px;
+}
+@container (max-width:460px) {
+  .chart-actions .group button {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+  .chart-actions > button {
+    padding: 7px;
+  }
+  .plot-date .sub {
+    display: none;
+  }
+  .plot-date canvas {
+    width: 92px;
+  }
+  .live-ticks {
+    font-size: 10px;
+  }
+  #live-chart .field-row h3 {
+    font-size: 13px;
+  }
+  .mode-axis .live-ticks span:nth-child(even) {
+    display: none;
+  }
+  .mode-legend {
+    font-size: 11px;
+    gap: 8px;
+  }
+}
+@container (max-width:315px) {
+  .chart-actions .group button {
+    font-size: 11px;
+    padding: 5px 6px;
+  }
+  .live-ticks span:nth-child(even) {
+    display: none;
+  }
+  .plot-date canvas {
+    width: 83px;
+  }
+  .fit-clock {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1030px) {
+  .monitor {
+    grid-template-columns: minmax(0, 1.7fr) minmax(272px, 1fr);
+  }
+  .wide-chart .monitor-info {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .monitor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #wide-live {
+    display: none;
+  }
+  .monitor .chart-actions .group {
+    width: 100%;
+  }
+  .monitor .chart-actions .group button {
+    flex: 1;
+  }
+  .monitor .panel {
+    padding: 14px;
   }
 }

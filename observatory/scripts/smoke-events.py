@@ -64,16 +64,37 @@ def run(browser, base, width, payload):
             route.fulfill(body=payload[0], content_type=payload[1])
 
     page.route("https://nckobs.hu/**", relay)
-    page.clock.install()
+    page.clock.install(time="2026-12-13T12:17:00Z")
     visit("live")
     page.get_by_text("Unavailable", exact=True).wait_for()
     assert "does not establish" in text("#feed-status")
     page.click("#fetch-now")
-    show("#live-chart img")
+    show("#live-chart canvas, #live-chart img")
     if payload[1] == "image/png":
+        assert page.locator(".field-data canvas").count() == 3
+        assert "00:00 – 12:10" in text(".fit-clock")
+        assert page.locator(".field-data canvas").first.evaluate(
+            "c=>c.clientWidth>0.85*c.closest('#live-chart').clientWidth"
+        )
+        page.click("#follow")
+        assert "09:46 – 12:10" in text(".fit-clock")
+        change("feed-lag", "1")
+        assert "09:36 – 12:00" in text(".fit-clock")
+        change("feed-lag", "0")
+        if width > 760:
+            page.click("#wide-live")
+            assert page.locator(".wide-chart").count() == 1
+            page.click("#wide-live")
+        page.click("#original")
+        show("#live-chart img")
         assert page.eval_on_selector(
             "#live-chart img", "im=>im.naturalWidth===600&&im.naturalHeight===900"
         )
+        page.click("#fit")
+        show(".field-data canvas")
+    else:
+        assert "layout changed" in text("#feed-status")
+    assert len(calls) == 2
     check()
     page.click("#toggle-auto")
     page.clock.fast_forward(1300000)
@@ -82,10 +103,15 @@ def run(browser, base, width, payload):
     page.click("#toggle-auto")
     page.get_by_text("Stale chart", exact=True).wait_for()
     assert len(calls) == 3
-    show("#live-chart img")
+    show("#live-chart canvas, #live-chart img")
+    if payload[1] == "image/png":
+        assert "12:10" in text(".fit-clock")
     page.clock.fast_forward(603000)
     page.get_by_text("Chart loaded", exact=True).wait_for()
     assert len(calls) == 4
+    if payload[1] == "image/png":
+        assert "12:40" in text(".fit-clock")
+        assert "12:10" not in text(".fit-clock")
     visit("events")
     show("#event-curve svg")
     page.clock.fast_forward(650000)
