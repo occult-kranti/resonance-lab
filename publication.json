@@ -1,14 +1,14 @@
 {
   "schema": "resonance-pages-publication/v1",
-  "generatedAt": "2026-12-13T00:51:08.639217+00:00",
+  "generatedAt": "2026-12-13T01:32:00.319698+00:00",
   "base": "/resonance-lab/",
   "mode": "static-snapshot",
   "packager": {
     "path": "scripts/prepare-pages.mjs",
     "sha256": "0708e481956fb1c5165761ed0dfd9f30d3e850e1ae4d1cf03080e82d1c2362bb"
   },
-  "files": 4409,
-  "totalBytes": 868904092,
+  "files": 4480,
+  "totalBytes": 897462256,
   "bridgeCopies": 13,
   "rebasedTextFiles": 15,
   "adapters": [
@@ -18050,13 +18050,13 @@
     },
     {
       "path": "observatory/README.md",
-      "bytes": 6491,
-      "sha256": "db266d50091d5e5373711cbd88ba0e2d01f5271540c1855e3705bbbbc7b4c015"
+      "bytes": 8496,
+      "sha256": "990b4ff10d6af5a6acfb42d3c932fa032caef9d218cb159d79cd7f546ff9be68"
     },
     {
       "path": "observatory/app.js",
-      "bytes": 5733,
-      "sha256": "9b923dff54fd4add45995050314c86704118ab2efc4f969d951325b9bb87a721"
+      "bytes": 5985,
+      "sha256": "d6ccdba2a4efcbc9974048549a128fa57fa7f2eb69a14f2b23e8da06f8496a5f"
     },
     {
       "path": "observatory/bridge.js",
@@ -18170,8 +18170,8 @@
     },
     {
       "path": "observatory/data/catalog.json",
-      "bytes": 8780,
-      "sha256": "df3b6a92e60bf5a9277b85177d58908063fad7a3045b8fe415f58a9643522830"
+      "bytes": 10188,
+      "sha256": "b33e48d238c4dd06f49eb29c28d7452c8a4b68f4af5b7efc5082500c512198b9"
     },
     {
       "path": "observatory/data/challenge.csv",
@@ -18229,9 +18229,34 @@
       "sha256": "719b2eb2285ddcb1b62acff83b513f671aada350325b740b5345143f4975da07"
     },
     {
+      "path": "observatory/data/event-book.json.gz",
+      "bytes": 2997564,
+      "sha256": "9d85243aa7bdf9ddcccb981c5cacdaefe8229484c6558327ac919e959eae1d9a"
+    },
+    {
       "path": "observatory/data/event-context.csv.gz",
       "bytes": 354765,
       "sha256": "03b66576f232ae5c7dd90f52327633a221d7d420c255225a1d66ab42ead0b261"
+    },
+    {
+      "path": "observatory/data/event-days.json.gz",
+      "bytes": 980605,
+      "sha256": "90cb552ae5c161badfb2dffb057ae22d6e9202f110077b9b4760c9a598beaad7"
+    },
+    {
+      "path": "observatory/data/event-hours.csv",
+      "bytes": 261799,
+      "sha256": "9c9c90ceb08ba9964496a2f70c601e58d64f0930f755b9461c5d100f4f35e063"
+    },
+    {
+      "path": "observatory/data/event-summary.csv",
+      "bytes": 1874518,
+      "sha256": "7a02f2cb4f77ac0442aee35cc1017c8d36af4b7021da0116e884db59c32d017f"
+    },
+    {
+      "path": "observatory/data/flare-timing.csv",
+      "bytes": 18275,
+      "sha256": "1f7699ebbcc02da25cfc4dce4ed48408ed4bed02af6a083e52af0c64ffae477c"
     },
     {
       "path": "observatory/data/flare-x.csv",
@@ -18287,6 +18312,31 @@
       "path": "observatory/data/kp3.json",
       "bytes": 1999263,
       "sha256": "f537348d61f24404ad0243320ae461d29aac5184de66278436a2848bedba871a"
+    },
+    {
+      "path": "observatory/data/lunar-holidays.json",
+      "bytes": 77064,
+      "sha256": "58944e7d2629ea590411bebb3c47b36c3bcff3c1deee6ff56c43e829edd93c36"
+    },
+    {
+      "path": "observatory/data/lunar-years.csv",
+      "bytes": 1140517,
+      "sha256": "d12261611acf7ccb68a923a08ee36e22314506e953ca1e7d88587c6758657cd4"
+    },
+    {
+      "path": "observatory/data/missing-at-flags-hours.csv",
+      "bytes": 13813,
+      "sha256": "439dd1dd1826ad795859383b692aa9a737ca988fb3c1b58ccffb348ee1e3c04f"
+    },
+    {
+      "path": "observatory/data/missing-at-flags.csv",
+      "bytes": 20417,
+      "sha256": "0e148a3c9e8c5dfc0ce5115524c5a5c9e882af400f26b9e329e7553b78c6f826"
+    },
+    {
+      "path": "observatory/data/moon-timing.csv",
+      "bytes": 6485,
+      "sha256": "c242d60e1b20e379764d784ff48d9be91bae694c8f7cff32baec329a8fce790e"
     },
     {
       "path": "observatory/data/nakshatra.csv",
@@ -18472,6 +18522,16 @@
       "path": "observatory/data/simultaneous.csv",
       "bytes": 4862,
       "sha256": "4d85b053e7762261116d965cf22665fa302031a779af2b1370fb6e5725fe8fc6"
+    },
+    {
+      "path": "observatory/data/sky-coverage.csv",
+      "bytes": 4554078,
+      "sha256": "c94ef9ea36965c9f82efd6447203fb0153631c038696874660a269f53d487472"
+    },
+    {
+      "path": "observatory/data/sky-events.json",
+      "bytes": 2754853,
+      "sha256": "4a5a24280db093a4367a7c261b04d69da57040ed62062bd181a4537d1b4d90ad"
     },
     {
       "path": "observatory/data/solar-delay.json",
@@ -18804,6 +18864,131 @@
       "sha256": "4b03cbf0903679ed7c7b044a16791dcc6e48bb6f59c633d2c7b8e86cf613c521"
     },
     {
+      "path": "observatory/data/traces/0.json.gz",
+      "bytes": 738483,
+      "sha256": "73dd428a2a2fa00ba4cba6bdc0fa3e38e1bfaefbe199f843850efc4c50d0d0d2"
+    },
+    {
+      "path": "observatory/data/traces/1.json.gz",
+      "bytes": 735646,
+      "sha256": "461572380e1871c750112162048f5ad02df1eb14926f847271d3fd47071d0324"
+    },
+    {
+      "path": "observatory/data/traces/10.json.gz",
+      "bytes": 7527,
+      "sha256": "618dce4893f5e3d8f501b0a8ebc2595029e6d698dbfc346175bb56cc7fb1bc5d"
+    },
+    {
+      "path": "observatory/data/traces/11.json.gz",
+      "bytes": 208264,
+      "sha256": "c5207239904b5225a27a76adc9c451f14e462cdc6e9bb79909a4c278760dbc45"
+    },
+    {
+      "path": "observatory/data/traces/12.json.gz",
+      "bytes": 257970,
+      "sha256": "493cbeb7758193fe21df990e094b3b46cb0dbe956870b34aa147c238e37af68e"
+    },
+    {
+      "path": "observatory/data/traces/13.json.gz",
+      "bytes": 291565,
+      "sha256": "b3f39558c3015e4ebe001898f04906e129c24afea979e2e6953a5b335869ba09"
+    },
+    {
+      "path": "observatory/data/traces/14.json.gz",
+      "bytes": 806713,
+      "sha256": "0c5a5a06929e8b280db04fd7793c25a1524283345cb0ed33c19e34173fae440a"
+    },
+    {
+      "path": "observatory/data/traces/15.json.gz",
+      "bytes": 804700,
+      "sha256": "fb0021e7d39837b2f0c4354156fc9bddfbcdc951a19d3504e2116e0a1c35ce52"
+    },
+    {
+      "path": "observatory/data/traces/16.json.gz",
+      "bytes": 812394,
+      "sha256": "05655889e91518134a032b6e195b05d9d2a6d22165f34ec692dc43b888cde528"
+    },
+    {
+      "path": "observatory/data/traces/17.json.gz",
+      "bytes": 806724,
+      "sha256": "7180739af61a31a8a474fa2dc0cf5b41ee4645146e897cf80e912b27eb3773d1"
+    },
+    {
+      "path": "observatory/data/traces/18.json.gz",
+      "bytes": 228228,
+      "sha256": "967b7e880664ab75e25b42575496c641ba66a008b91ff164a3660ff18b946f65"
+    },
+    {
+      "path": "observatory/data/traces/19.json.gz",
+      "bytes": 279719,
+      "sha256": "d15c303cb141f26f1e4e02afb059424c6b2fb5848e142aff39493ec8188b7d7e"
+    },
+    {
+      "path": "observatory/data/traces/2.json.gz",
+      "bytes": 2046853,
+      "sha256": "05405359ab2dc9cdf6d6300dccf3d874ff602b14a7177d95ba9ea0cab1071f6e"
+    },
+    {
+      "path": "observatory/data/traces/20.json.gz",
+      "bytes": 342654,
+      "sha256": "f72aa5bb2d64abcc18ebdece9f2abbf38192fe53c4c5e01aa87103169cf4f1db"
+    },
+    {
+      "path": "observatory/data/traces/21.json.gz",
+      "bytes": 787287,
+      "sha256": "05f4c4a3ea4d2da7211c7cc0a03c0b8016a5720235660f9718fc1b552d1a20ed"
+    },
+    {
+      "path": "observatory/data/traces/22.json.gz",
+      "bytes": 784407,
+      "sha256": "2e1290ee3335ca663aa67c10209629a0849d948d975435dee2a1969ef47ae3df"
+    },
+    {
+      "path": "observatory/data/traces/23.json.gz",
+      "bytes": 788169,
+      "sha256": "9c91d0c5c268089379b4b1a06901f5874a018bfe94547b82a43a5661ff8f31a7"
+    },
+    {
+      "path": "observatory/data/traces/24.json.gz",
+      "bytes": 788722,
+      "sha256": "6ac05268fda357baa4d11c87fa7c8e090fe2b267860daef8e0dd48f9eb0a3c93"
+    },
+    {
+      "path": "observatory/data/traces/3.json.gz",
+      "bytes": 2065873,
+      "sha256": "5f518ee32c378b23f6fd96e235625d73753286b682c8c679d6404b4a3bd92e1f"
+    },
+    {
+      "path": "observatory/data/traces/4.json.gz",
+      "bytes": 1096,
+      "sha256": "dceff2ddd746f22fa722c31785035b7c0846bea3a132b0b263621b4da6271cc1"
+    },
+    {
+      "path": "observatory/data/traces/5.json.gz",
+      "bytes": 1321,
+      "sha256": "802e843be0f60a7f5a2a888bb2dbf7a13cf5df27f2616e33c98b176966ae44ce"
+    },
+    {
+      "path": "observatory/data/traces/6.json.gz",
+      "bytes": 917,
+      "sha256": "8069e939d70191aa033ccbdc9522cc2d146a580d6154a972fddc70cc078c0df4"
+    },
+    {
+      "path": "observatory/data/traces/7.json.gz",
+      "bytes": 1273,
+      "sha256": "5f85a48a6083bb4c2fdf15c6255ec0777f5c3058288385bdbd7a3f6db7cb663d"
+    },
+    {
+      "path": "observatory/data/traces/8.json.gz",
+      "bytes": 914,
+      "sha256": "e61bdbf4bfe79218a5a3a81e7a0ec723b489c45b6f320685acba57c124432054"
+    },
+    {
+      "path": "observatory/data/traces/9.json.gz",
+      "bytes": 1266,
+      "sha256": "b0b74f80747262b9fea3a071e0943547c250bd75224c1df35c7f16d437c5ccce"
+    },
+    {
       "path": "observatory/data/ver-timing.svg",
       "bytes": 5272,
       "sha256": "e9ce6e0dbcb63f41cb458f93f8e0bbe262337b3c393d2005b2a07f88b95e2e70"
@@ -18817,6 +19002,16 @@
       "path": "observatory/data/wera-index.csv",
       "bytes": 85796,
       "sha256": "9eca1b989d1959691dd87485df4460ce097943ef100e023c8480bc43d9cf84a0"
+    },
+    {
+      "path": "observatory/dayplot.css",
+      "bytes": 3910,
+      "sha256": "fc542dd487c0b986d7140c670b4953c3c3aaf21399c3d1140ccbf29b3a92a161"
+    },
+    {
+      "path": "observatory/dayplot.js",
+      "bytes": 11208,
+      "sha256": "5b9fb31f05a8597b764f28bacc1e719f0da8cc513e53ca771a4651f54cc844d0"
     },
     {
       "path": "observatory/docs/calendar-alias.svg",
@@ -18864,9 +19059,49 @@
       "sha256": "fc1d453658da7879662236ae305fe8a8b7b537d1b3863204836605d9a74fa227"
     },
     {
+      "path": "observatory/docs/event-hours.md",
+      "bytes": 6124,
+      "sha256": "5b0f575ac850a4fe5e1dec41d1d0907cdd820417c0e672e9be8b661d94119907"
+    },
+    {
+      "path": "observatory/docs/event-review.md",
+      "bytes": 3072,
+      "sha256": "0224f3b0a06bea6582293af78b2542c0e522ea629876f85985ea124fea66d41c"
+    },
+    {
+      "path": "observatory/docs/events.md",
+      "bytes": 7789,
+      "sha256": "730d433be2917ac4f5b96c2f2d55c273e0103bf644ea9c6e96e3ea857c51a4e3"
+    },
+    {
       "path": "observatory/docs/findings.md",
-      "bytes": 5170,
-      "sha256": "9b06f3248f9e64e7299f8046a0a1591ecd7d838612c762615f460f9de8ff04f5"
+      "bytes": 5900,
+      "sha256": "a0c2a5d610ff70259934dc590d737ce59832e3bde4bae72d5a1d3d2b6af89b8f"
+    },
+    {
+      "path": "observatory/docs/flare-timing.md",
+      "bytes": 10153,
+      "sha256": "505eb7581d36cc31554d9cafa07fa847dffb9f0fbe08cae1f02a384cf2925272"
+    },
+    {
+      "path": "observatory/docs/live.md",
+      "bytes": 2090,
+      "sha256": "bf77641ed9eb15121c0d1a9854cbec038d4844e7f299d98b26991f075199ed88"
+    },
+    {
+      "path": "observatory/docs/lunar-years.md",
+      "bytes": 4904,
+      "sha256": "091bc3a526c7f0f10145fc739a9c15d59e57f63c61cae6a8533fe81fce09d05c"
+    },
+    {
+      "path": "observatory/docs/missing-at-flags.md",
+      "bytes": 9929,
+      "sha256": "6615723c0e4ca598801baa755d0b272974023a649461504f7fbad6ee5e4531b1"
+    },
+    {
+      "path": "observatory/docs/moon-timing.md",
+      "bytes": 5901,
+      "sha256": "46e23e2be82b453ec8e64d6bca9eaea1ec892d1c4be73d0900b4c9309aae17a6"
     },
     {
       "path": "observatory/docs/physics.md",
@@ -18889,6 +19124,11 @@
       "sha256": "8cc26cad066b29f506067370eb326f9a92f085260cbe6ed89a3049b551410f8a"
     },
     {
+      "path": "observatory/docs/sky-events.md",
+      "bytes": 8676,
+      "sha256": "84cd2e6d5b1907a2abff1529840e1b96371ce5368aa0b25322356674b76c7f32"
+    },
+    {
       "path": "observatory/docs/statistical-challenge.md",
       "bytes": 1844,
       "sha256": "8d2c9d721aa7c6a5d93b54cb2e36fdd0639f2b2cd309f0decffb86075db64d2f"
@@ -18897,6 +19137,16 @@
       "path": "observatory/docs/statistical-exports.md",
       "bytes": 5850,
       "sha256": "539cd9528abbe3f5a1214d91b0550ab17aeac2cc36821bd9a7e99709f173fb17"
+    },
+    {
+      "path": "observatory/event-model.js",
+      "bytes": 5462,
+      "sha256": "77412fe5fccebc50ef012876eb126ef19b693d888af63ac834e1d00aa2a99dda"
+    },
+    {
+      "path": "observatory/events.js",
+      "bytes": 38228,
+      "sha256": "9b8f0a6fe9fa7eda9494c2589b564ea092d7e02602760252a95beec0c85d1c10"
     },
     {
       "path": "observatory/globe/README.md",
@@ -18915,13 +19165,18 @@
     },
     {
       "path": "observatory/index.html",
-      "bytes": 1419,
-      "sha256": "d4ae8162b9e39b5426d5b171b50fb83aed0db9b20c2ac9e7733a8b670da92700"
+      "bytes": 1539,
+      "sha256": "f46f3be58e24a7b09b3e5595e37cab8ba108b9b845265fbbe4a3d373c4dfaf48"
     },
     {
       "path": "observatory/library.js",
-      "bytes": 9451,
-      "sha256": "1051ee7683908067c6bf43b8a293651de748b5e5a5917bf50dd2c7c3fa3c5f24"
+      "bytes": 10034,
+      "sha256": "425e0e74801b6861accc45f7c3322bcb29a7cd042007a44cf60e06aa449dda54"
+    },
+    {
+      "path": "observatory/live.js",
+      "bytes": 6746,
+      "sha256": "f027486f803fbabd3c7b07606a5aaef2168fa174c1936b4232b07569e684a292"
     },
     {
       "path": "observatory/mark.svg",
@@ -18930,8 +19185,8 @@
     },
     {
       "path": "observatory/observations.js",
-      "bytes": 20498,
-      "sha256": "a8db456fb2bbe8cd6ac359a8bcca918366741e8f4786030e538035cf19b67b25"
+      "bytes": 20779,
+      "sha256": "ee139e18908f0cbb26a9444733713208e1968ac05eeee23c15f220e045b100d6"
     },
     {
       "path": "observatory/reports/1-archives.md",
@@ -19099,6 +19354,11 @@
       "sha256": "4648bdb0a6d571e08886a10424e3f5456edea58dd40f8943c55790489929aa99"
     },
     {
+      "path": "observatory/reports/monitor-inputs.json",
+      "bytes": 6202,
+      "sha256": "d69dcc58e866e5bd219aca3b34e405587ace166b0c952e15ba94998f9baa19cb"
+    },
+    {
       "path": "observatory/requirements.txt",
       "bytes": 368,
       "sha256": "3e59329f5ab357d3dd6a79128ccf59fa098620d2f61dd9b6ee3651eab0ed2be5"
@@ -19140,8 +19400,8 @@
     },
     {
       "path": "observatory/scripts/browser.py",
-      "bytes": 2401,
-      "sha256": "62e6b1bec8b4f1d968f05864385a6f31e4dd0b1104e8cafb608427679c902b3d"
+      "bytes": 2937,
+      "sha256": "337aaa27016d013a2d8fcb5d6ba3d5aa318bdd99aaebc691ea30e76deb3d331b"
     },
     {
       "path": "observatory/scripts/calendar_figure.py",
@@ -19160,8 +19420,8 @@
     },
     {
       "path": "observatory/scripts/catalog.py",
-      "bytes": 2311,
-      "sha256": "442d6e1fcb003f04fc2d6375d6043922e7c3d03308a15563d2577ae150a3161e"
+      "bytes": 3172,
+      "sha256": "ae72bf5e2d5a4a70da6a88d829a6784dcd8b8e8082a58497a3a2b40ea2b344f2"
     },
     {
       "path": "observatory/scripts/challenge_calendar.py",
@@ -19194,9 +19454,34 @@
       "sha256": "7524ad73d2b332870a3473c39cb588aed64596eecbffdb26300d63dc5da42d07"
     },
     {
+      "path": "observatory/scripts/event-summary.mjs",
+      "bytes": 1338,
+      "sha256": "2d60abaabf67fd258d470e0f7211288389361b13d9e522a960d2b128db2638da"
+    },
+    {
+      "path": "observatory/scripts/event_book.py",
+      "bytes": 9336,
+      "sha256": "5a5ea433cba86625d218d4faa29bededcfb2885f986369fd97f5dd1aabcf2bf3"
+    },
+    {
+      "path": "observatory/scripts/event_hours.py",
+      "bytes": 5442,
+      "sha256": "6caabcd93c4b14797347ea0c5fc35782946e47ccf297bfed2c144d4ddfa04e9a"
+    },
+    {
+      "path": "observatory/scripts/flare_timing.py",
+      "bytes": 8242,
+      "sha256": "e0f47d89ef310d09960aea5853240e34407b255fb99ebce1aa28eedc834f7bcf"
+    },
+    {
       "path": "observatory/scripts/granada.py",
       "bytes": 3132,
       "sha256": "f382afaccd0e72c70ecc1555282b299cd3cb91099c611fdee7869c18524a02f6"
+    },
+    {
+      "path": "observatory/scripts/hourly_profiles.py",
+      "bytes": 3666,
+      "sha256": "cd930831662699bd8fae5a58353da5987d5fd21ad4518ab5179af93fa67e5004"
     },
     {
       "path": "observatory/scripts/integrity.py",
@@ -19207,6 +19492,21 @@
       "path": "observatory/scripts/joins.py",
       "bytes": 4355,
       "sha256": "33b75e903c9187b0cec8d48c3816d0ad965d3215dc77c49f3c0fa88e2c2a541a"
+    },
+    {
+      "path": "observatory/scripts/lunar_years.py",
+      "bytes": 9735,
+      "sha256": "ef03a9d1782c8d719ee0c35218a586b4ea016811d203c45361e384fa747279b0"
+    },
+    {
+      "path": "observatory/scripts/missing_at_flags.py",
+      "bytes": 8098,
+      "sha256": "c1874f3d3a83c3f496a26712bf59060cd78d95974edb3be97f84fcfb74fbbff0"
+    },
+    {
+      "path": "observatory/scripts/moon_timing.py",
+      "bytes": 10387,
+      "sha256": "9f0427a4e8b6048db24ea56aaaa937ccb42efe91ee3cc8fa21dce1738bcc151b"
     },
     {
       "path": "observatory/scripts/physics_challenge.py",
@@ -19262,6 +19562,16 @@
       "path": "observatory/scripts/site.py",
       "bytes": 1966,
       "sha256": "3f8824fe3e3ae78c1347623b6161a8bc1a65d171c37ad2c5ac5821ae926a00c1"
+    },
+    {
+      "path": "observatory/scripts/sky_events.py",
+      "bytes": 15737,
+      "sha256": "4ba36178a8db44939bc5b8a4929cc5da4ce8f1963fc0bb402b6a706c752b18bc"
+    },
+    {
+      "path": "observatory/scripts/smoke-events.py",
+      "bytes": 6122,
+      "sha256": "d9c9ca044bacdd05041baab578c6fdbf549b6c735b2594927914243e5ed268fb"
     },
     {
       "path": "observatory/scripts/smoke-globe.py",
@@ -19384,14 +19694,54 @@
       "sha256": "d47eb5b14bd0b87c3947be9d253b21d26ed777267e6970788e259691359cf43b"
     },
     {
+      "path": "observatory/tests/test_event_hours.py",
+      "bytes": 3947,
+      "sha256": "fa0c6fb7aaa7d1ff7a2b4168d32fb5f010fe4e3e36ffc2c9be22176aa5115bd1"
+    },
+    {
+      "path": "observatory/tests/test_event_replication.py",
+      "bytes": 11045,
+      "sha256": "7781ce15df7043d8655a8919719a7ce0d467ff223be29a551b8ac2249edb4b50"
+    },
+    {
+      "path": "observatory/tests/test_flare_timing.py",
+      "bytes": 4687,
+      "sha256": "3584e2b315d0fe4476f8760f6f78c4b9467f6ca1e8255eac360b3a9f771797d7"
+    },
+    {
+      "path": "observatory/tests/test_hourly_profiles.py",
+      "bytes": 7354,
+      "sha256": "995119d423d36389fe1c3f966774c52a0f5d51ebb7b4e0eb5ed350b85084406d"
+    },
+    {
+      "path": "observatory/tests/test_lunar_years.py",
+      "bytes": 5402,
+      "sha256": "90ce997373b92c889c85973e71ad43bac99a17df046c393c7860879712b75cbc"
+    },
+    {
       "path": "observatory/tests/test_matching.py",
       "bytes": 2153,
       "sha256": "d4c3551b9d104357c65d298c583a4de9cfa942f1f2340c03fcbccc2b55ad749e"
     },
     {
+      "path": "observatory/tests/test_missing_at_flags.py",
+      "bytes": 8585,
+      "sha256": "4c38ab00aef4690cc32ab2a8de01d4a7ad8dc17cd789d359ac95f77bbe857af2"
+    },
+    {
+      "path": "observatory/tests/test_moon_timing.py",
+      "bytes": 4515,
+      "sha256": "88aa91c4b291fe44fc6c2c36daecf744277f7e34912f30ce1c769beacded0109"
+    },
+    {
       "path": "observatory/tests/test_sierra.py",
       "bytes": 4195,
       "sha256": "4c41877e1af1954341eaa0c0a60ae09daeae48d2600d1d1a0e0d68aa828c8c7b"
+    },
+    {
+      "path": "observatory/tests/test_sky_events.py",
+      "bytes": 4528,
+      "sha256": "41bc011530dc54cbf9087b4793de77ef242c55f1be0b0b5d0205b3e0096da065"
     },
     {
       "path": "observatory/tests/test_space_context.py",
@@ -19427,6 +19777,11 @@
       "path": "observatory/ui.js",
       "bytes": 10043,
       "sha256": "949fa605669912f94c78d8906f850b9e1d6227fcde1cc65e419510b8444e81df"
+    },
+    {
+      "path": "observatory/updates.css",
+      "bytes": 4155,
+      "sha256": "fb8287184c6cc4d4ff19a99b66d64fe3c8001894e0730febe003517dae97d5a2"
     },
     {
       "path": "observatory/vendor/D3.txt",

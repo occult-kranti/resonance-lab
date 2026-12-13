@@ -2,10 +2,11 @@
 
 [Open the observatory](https://occult-kranti.github.io/resonance-lab/observatory/) · [Findings](docs/findings.md) · [Source register](data/source-register.csv) · [Round reports](docs/decisions.md) · [Physics](docs/physics.md) · [Exports](docs/statistical-exports.md)
 
-This static, noncommercial research snapshot uses independent navigation and local assets. All interactive analyses use bundled data. No server credentials, external scripts or live readings are needed. From the directory above this one, run `python -m http.server 4191` and open `/observatory/`. The navigation to the parent workbench and Study Atlas requires the full gh-pages site. The main branch keeps the educational simulator separate.
+The [Live monitor](https://occult-kranti.github.io/resonance-lab/observatory/#live) displays a station-hosted Nagycenk chart. Its UTC clock advances each second and it checks the image every ten minutes while visible. Read [the feed notes](docs/live.md) for timing and source limitations. The separate [Event explorer](https://occult-kranti.github.io/resonance-lab/observatory/#events) and the other historical analyses use bundled observations. This noncommercial site needs no credentials or external scripts. From the directory above this one, run `python -m http.server 4191` and open `/observatory/`. The navigation to the parent workbench and Study Atlas requires the full gh-pages site. The main branch keeps the educational simulator separate.
 
 ## Data products
 
+- [Event exploration](docs/events.md) includes a [daily summary](data/event-summary.csv) for every event and series, [hourly contrasts](data/event-hours.csv), [flare timing](docs/flare-timing.md), [lunar robust checks](docs/moon-timing.md), [lunar calendars](docs/lunar-years.md) and [missing readings at other stations’ flags](docs/missing-at-flags.md). The [independent review](docs/event-review.md) compares the daily explorer with the original tests. See [NOAA report coverage](data/sky-coverage.csv) and the [monitor probe ledger](reports/monitor-inputs.json) for additional sources.
 - [Daily statistics](data/days.json) and the [complete comparison table](data/contrasts.csv) describe 25 analysis series. Read [the protocol](docs/protocol.md) before interpreting small p-values.
 - [Repeated dates with joined context](data/repeated-context.csv.gz) has one row per series, recurring date and year within that series’ calendar span. [Interval context](data/event-context.csv.gz) links 11,993 analysis runs and 6,862 Spanish native runs by ID. A cell’s date labels may occur anywhere on that date. Native links to polar hours count readable slots intersecting nominal date intervals. Avoid double-counting overlapping modes or rows.
 - [Source processing](docs/reconstruction.md) explains image estimates, range verification, censoring and incompatible measurement types. The source ledger includes redirects, failed probes and overlapping metadata entries. Its row count is not a count of independent studies.
@@ -32,6 +33,23 @@ node scripts/test-globe.mjs
 node scripts/audit-stations.mjs
 ```
 
+For the event extension, the following steps use the released daily inputs and indexed sources. The sky supplement builder in [its guide](docs/sky-events.md) is optional for offline users. Its online rebuild needs the original space cache, including kernels, annual reports and the daily SWPC files.
+
+```sh
+python scripts/lunar_years.py
+python -m scripts.hourly_profiles
+python -m scripts.missing_at_flags
+python -m scripts.event_book
+node scripts/event-summary.mjs
+python -m scripts.event_hours
+python scripts/flare_timing.py
+python scripts/moon_timing.py
+python scripts/catalog.py
+python scripts/smoke-events.py URL --network
+```
+
+Use the served observatory URL with trailing slash for the browser check. The network option fetches the current station image over verified HTTPS once and tests its display inside Chromium. The script exercises errors and refresh intervals with a controlled test clock. Omit the option for an offline icon fixture.
+
 For raw-to-display reconstruction, use these steps ahead of the offline build.
 
 1. [Native tables](reports/5-physics.md) include primary and alternative Spanish processing. Run `python scripts/granada.py ../raw/director` before `physics_challenge.py`. The catalogue downloads only central-directory ranges. The independent annual archive is optional for verification.
@@ -55,4 +73,4 @@ python scripts/review.py ../raw/director
 
 Source terms govern reuse. [Station authors and licenses](data/station-sources.json), [Zenodo deposits](data/deposits.json), [Sierra Nevada](data/sierra-source.json), [alternative fits](data/sierra-fit-source.json), [space inputs](reports/2-space-inputs.csv), [calendar sources](docs/calendar-sources.md), [map credit](globe/README.md). Sierra Nevada fitted tables and adapted products credit Jesús Rodríguez-Camacho and Alfonso Salinas Extremera, [78099](https://doi.org/10.30827/digibug.78099) and [78098](https://doi.org/10.30827/digibug.78098), under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Sunspot numbers credit WDC–SILSO, Royal Observatory of Belgium, Brussels, via GFZ under the same noncommercial terms. The archived CC BY-NC-ND file is inventory-only. Tomsk, WERA and HeartMath source media are not republished. Adaptations include time normalization, summaries, quality screens, plotting, controls and joins. No endorsement is implied.
 
-Frontend dependencies are vendored with license notices under vendor. D3 comes from the existing atlas. Other assets are Manrope (Fontsource 5.3.2), IBM Plex Mono (Fontsource 5.3.2), Lucide Static 1.91.0 and Marked 18.4.1. Only local repository-authored Markdown is rendered. Do not substitute untrusted HTML.
+Frontend dependencies are vendored with license notices under vendor. D3 comes from the existing atlas. Other assets are Manrope (Fontsource 5.3.2), IBM Plex Mono (Fontsource 5.3.2), Lucide Static 1.91.0 and Marked 18.4.1. Only local repository-authored Markdown is rendered. The monitor contacts Nagycenk directly only while that view is open. Rights to the displayed chart remain with Széchenyi István Geophysical Observatory. Do not substitute untrusted HTML.

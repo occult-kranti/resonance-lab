@@ -23,3 +23,7 @@ An apparent lunar-eclipse association with chart readability failed its stronger
 ## Boundaries
 
 The screen is retrospective. Analysis definitions were filed locally before inspecting primary outcomes. Reviews reused the same data and AI model family. Independent code paths can catch implementation mistakes, without supplying independent instrument calibration, human review or a prospective sample. Selected follow-ups remain exploratory. Nominal pointwise intervals are distinct from adjusted tests. Do not combine data across stations, modes or calendars without reviewing units and exposure support.
+
+## Event follow-up
+
+The [expanded daily explorer](events.md) treats the inability to obtain a usable reading as a separate outcome. In [cross-station comparisons](missing-at-flags.md), missingness was higher during flags in six directions and lower in six. Several overlaps fall within a few gaps. The [hourly study](event-hours.md) found an increase in first-mode frequency around M/X flare peaks at Vernadsky. The [complete-window check](flare-timing.md) shows smaller differences after accounting for pre-peak conditions. An apparent reduction in flags at New Moon was sensitive to [control timing](moon-timing.md). These exploratory checks use the existing station archive. The [live chart](live.md) is displayed separately.

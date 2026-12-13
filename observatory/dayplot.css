@@ -1,0 +1,245 @@
+.sr-dayplot {
+  --dp-accent: #cab0fc;
+  position: relative;
+  min-width: 0;
+  margin: 0;
+}
+
+.sr-dayplot figcaption,
+.sr-dayplot figcaption > span {
+  display: flex;
+  align-items: center;
+}
+
+.sr-dayplot figcaption {
+  flex-wrap: wrap;
+  gap: 7px 18px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #c2d2e4;
+}
+
+.sr-dayplot figcaption > span {
+  gap: 8px;
+}
+
+.sr-dayplot .dp-zone {
+  margin-left: auto;
+  font: 11px var(--mono);
+  color: var(--muted);
+}
+
+.sr-dayplot figcaption i {
+  display: block;
+  width: 17px;
+  flex: none;
+}
+
+.sr-dayplot i.dp-value {
+  border-top: 2px solid var(--teal);
+  position: relative;
+}
+
+.sr-dayplot i.dp-value::after {
+  position: absolute;
+  content: '';
+  top: -4px;
+  left: 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+.sr-dayplot i.dp-base {
+  border-top: 2px dashed var(--blue);
+}
+
+.sr-dayplot i.dp-flag {
+  width: 8px;
+  height: 8px;
+  margin: 0 2px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+.sr-dayplot i.dp-gap {
+  width: 12px;
+  height: 12px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #8397ae 0 1px,
+    transparent 1px 4px
+  );
+}
+
+.sr-dayplot i.dp-event {
+  width: 1px;
+  height: 13px;
+  margin: 0 4px;
+  border-left: 2px dotted var(--dp-accent);
+}
+
+.sr-dayplot svg {
+  display: block;
+  overflow: visible;
+  width: 100%;
+  touch-action: pan-y pinch-zoom;
+  cursor: crosshair;
+}
+
+.sr-dayplot .dp-axis text {
+  fill: #aebed1;
+  font: 11px var(--mono);
+}
+
+.sr-dayplot .dp-axis path {
+  display: none;
+}
+
+.sr-dayplot .dp-axis line {
+  stroke: #28394c;
+}
+
+.sr-dayplot .dp-hatch {
+  stroke: #93a9be;
+  stroke-opacity: 0.34;
+}
+
+.sr-dayplot .dp-value {
+  color: var(--teal);
+}
+
+.sr-dayplot .dp-base {
+  color: var(--blue);
+}
+
+.sr-dayplot .dp-line {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.sr-dayplot .dp-line.dp-base {
+  stroke-width: 1.6;
+  stroke-dasharray: 5 5;
+  opacity: 0.86;
+}
+
+.sr-dayplot .dp-point,
+.sr-dayplot .dp-data {
+  fill: currentColor;
+}
+
+.sr-dayplot .dp-point.dp-value {
+  stroke: var(--panel);
+  stroke-width: 1;
+}
+
+.sr-dayplot .dp-data {
+  font: 13px var(--mono);
+  paint-order: stroke;
+  stroke: var(--panel);
+  stroke-width: 4px;
+}
+
+.sr-dayplot .dp-anomaly {
+  fill: var(--gold);
+  stroke: var(--panel);
+  stroke-width: 1.5;
+}
+
+.sr-dayplot .dp-time {
+  stroke: var(--dp-accent);
+  stroke-width: 1.6;
+  stroke-dasharray: 2 3;
+}
+
+.sr-dayplot .dp-pin {
+  fill: var(--dp-accent);
+}
+
+.sr-dayplot .dp-cursor line {
+  stroke: var(--fg);
+  opacity: 0.64;
+}
+
+.sr-dayplot .dp-cursor circle {
+  stroke: var(--fg);
+  stroke-width: 1.5;
+  fill: none;
+}
+
+.sr-dayplot .dp-tip {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: max-content;
+  max-width: 100%;
+  pointer-events: none;
+  z-index: 2;
+  border-radius: 8px;
+  border: 1px solid #425870;
+  background: #07111cf5;
+  box-shadow: 0 4px 16px #0004;
+  color: var(--fg);
+  padding: 10px 13px;
+  font: 12px/1.7 var(--mono);
+}
+
+.sr-dayplot .dp-tip strong {
+  display: block;
+  font-weight: 400;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+}
+
+.sr-dayplot .dp-tip div {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 18px;
+  color: var(--muted);
+}
+
+.sr-dayplot .dp-tip b {
+  color: var(--fg);
+  font-weight: 400;
+}
+
+.sr-dayplot .dp-tip .dp-hot {
+  color: var(--gold);
+}
+
+.sr-dayplot .dp-empty {
+  padding: 26px 0;
+}
+
+@media (forced-colors: active) {
+  .sr-dayplot .dp-axis text,
+  .sr-dayplot .dp-point,
+  .sr-dayplot .dp-data,
+  .sr-dayplot .dp-anomaly,
+  .sr-dayplot .dp-pin {
+    fill: CanvasText;
+  }
+
+  .sr-dayplot .dp-axis line {
+    stroke: GrayText;
+    opacity: 0.45;
+  }
+
+  .sr-dayplot .dp-line,
+  .sr-dayplot .dp-time,
+  .sr-dayplot .dp-hatch {
+    stroke: CanvasText;
+  }
+
+  .sr-dayplot i.dp-flag {
+    border: 1px solid CanvasText;
+  }
+}
