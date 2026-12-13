@@ -1,0 +1,344 @@
+.year-page {
+  scroll-margin-top: 14px;
+}
+.year-actions,
+.time-note,
+.year-hatch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.year-actions .link {
+  margin-left: 6px;
+}
+.year-nav select {
+  font: 16px var(--mono);
+  text-align: center;
+  padding: 6px 14px;
+  min-height: 40px;
+  color: var(--teal);
+}
+.year-page .year-tools {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.year-instructions {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 4px 0 14px;
+}
+.year-hatch::before {
+  content: '';
+  width: 21px;
+  height: 12px;
+  border-radius: 2px;
+  border: 1px solid #466078;
+  background: repeating-linear-gradient(
+    -45deg,
+    #192738,
+    #192738 3px,
+    #52677f 3px,
+    #52677f 4px
+  );
+}
+.plate-scroll,
+#time-scroll {
+  min-width: 0;
+  overflow: auto hidden;
+  scrollbar-color: #58758c var(--bg);
+  overscroll-behavior-x: contain;
+}
+#plate,
+#time-film {
+  position: relative;
+  cursor: crosshair;
+  user-select: none;
+  overflow: hidden;
+  touch-action: pan-x pan-y pinch-zoom;
+}
+#plate[data-zoom='read'] {
+  width: max(135%, 1040px);
+}
+#plate[data-zoom='native'] {
+  width: var(--native);
+}
+#plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+#year-plot img {
+  pointer-events: none;
+}
+#year-plot .show-guide > i {
+  position: absolute;
+  top: var(--top, 32px);
+  bottom: var(--bottom, 0);
+  left: var(--guide);
+  border-left: 1px solid #fff;
+  box-shadow: 0 0 3px 1px #0006;
+  pointer-events: none;
+}
+#year-summary {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+#year-error {
+  color: var(--gold);
+}
+.year-read {
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+}
+.year-read + p {
+  margin-top: 12px;
+}
+.year-day p {
+  margin: 10px 0;
+  color: #d6e4f5;
+  font: 14px/1.7 var(--mono);
+}
+.year-day .sub {
+  font:
+    13px/1.55 Manrope,
+    sans-serif;
+  color: var(--muted);
+}
+.year-day .year-actions {
+  margin: 16px 0;
+}
+.year-caption {
+  margin: 0 2px 20px;
+}
+.year-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(222px, 100%), 1fr));
+  gap: 0 22px;
+}
+.year-list > div {
+  display: flex;
+  border-top: 1px solid var(--border);
+  align-items: center;
+  min-width: 0;
+}
+.year-list button {
+  flex: 1;
+  justify-content: flex-start;
+  border: 0;
+  padding: 10px 6px;
+  background: none;
+  font-size: 12px;
+  color: var(--muted);
+}
+.year-list button b {
+  color: var(--fg);
+  font: 15px var(--mono);
+}
+.year-list button:hover,
+.year-list button[aria-current] {
+  background: #153233;
+  color: var(--teal);
+}
+.year-list a {
+  display: flex;
+  padding: 12px;
+}
+#span-dates {
+  font: 13px var(--mono);
+  color: var(--teal);
+}
+.time-jump {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 6px;
+  align-items: center;
+}
+.time-jump button {
+  font: 13px var(--mono);
+  padding: 6px 0;
+}
+.time-jump input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  cursor: pointer;
+  accent-color: var(--teal);
+  min-height: 24px;
+}
+.time-mosaic {
+  display: grid;
+  grid-template-columns: 124px 1fr;
+}
+.time-labels {
+  color: var(--fg);
+  font-size: 12px;
+}
+.time-labels div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 4px;
+  margin-bottom: 3px;
+  background: #142435;
+}
+.time-labels span {
+  font: 11px var(--mono);
+  color: var(--muted);
+}
+.time-labels > div:first-child {
+  height: 32px;
+  margin: 0;
+  color: var(--muted);
+  background: none;
+}
+#time-film {
+  background: repeating-linear-gradient(
+    -45deg,
+    #172636,
+    #172636 6px,
+    #24394d 6px,
+    #24394d 7px
+  );
+}
+#time-ruler {
+  background: #132331;
+  height: 32px;
+}
+#time-film::after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  left: var(--cursor);
+  transform: translateX(-50%);
+  border-top: 7px solid var(--teal);
+  border-right: 5px solid transparent;
+  border-left: 5px solid transparent;
+  z-index: 2;
+}
+#time-scroll:focus-visible #time-film::after {
+  border: 0;
+  top: 32px;
+  height: 100%;
+  width: 1px;
+  background: white;
+}
+#time-film img {
+  position: absolute;
+  top: 32px;
+  max-width: none;
+}
+#time-film img.failed-tile {
+  background: #59382c;
+  color: white;
+  padding: 12px;
+}
+#time-ruler span {
+  position: absolute;
+  z-index: 1;
+  padding: 7px;
+  font: 12px var(--mono);
+  color: #c2d6ee;
+  border-left: 1px solid #415468;
+}
+#time-ruler .major {
+  color: var(--teal);
+  height: 100%;
+  border-left-color: #80b2c380;
+}
+.time-note {
+  gap: 8px 23px;
+  margin: 16px 0 9px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.time-note b {
+  color: var(--teal);
+}
+.time-note em {
+  color: var(--gold);
+  font-weight: 700;
+  font-style: normal;
+}
+.time-note .ramp {
+  display: inline-block;
+  margin: 0 5px;
+}
+@media (max-width: 640px) {
+  .year-page {
+    padding: 12px;
+  }
+  .time-mosaic {
+    grid-template-columns: 89px 1fr;
+  }
+  .time-labels {
+    font-size: 11px;
+  }
+  .time-labels span {
+    font-size: 10px;
+  }
+  .year-actions {
+    gap: 6px;
+  }
+  .year-actions .button,
+  .year-actions button,
+  .year-actions select {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .year-actions input {
+    font-size: 14px;
+    padding: 7px;
+  }
+  .year-actions .link {
+    margin-left: 0;
+  }
+  .year-nav select {
+    font-size: 16px;
+  }
+  .year-actions .group button {
+    padding: 8px;
+  }
+  .year-actions .group {
+    flex-shrink: 0;
+  }
+  .year-instructions {
+    margin-bottom: 10px;
+  }
+  .year-read label {
+    width: 100%;
+  }
+}
+.gallery-link {
+  color: var(--teal);
+  padding: 2px;
+  min-height: 26px;
+  font-size: 12px;
+}
+.year-list.stacked {
+  display: block;
+}
+.year-list.stacked > div {
+  flex-wrap: wrap;
+  padding: 12px 0 24px;
+}
+.year-list.stacked button {
+  font-size: 14px;
+}
+.year-list.stacked b {
+  font-size: 22px;
+}
+.stacked figure {
+  flex-basis: 100%;
+  width: 100%;
+  margin-top: 10px;
+  background: var(--bg);
+  overflow: hidden;
+}
+.stacked img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

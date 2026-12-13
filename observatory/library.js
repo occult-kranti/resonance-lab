@@ -111,6 +111,7 @@ export async function learn() {
 }
 const reading = [
   ['docs/findings', 'Principal findings and limits'],
+  ['docs/years', 'Yearly charts and continuous timeline'],
   ['docs/live', 'Nagycenk monitor and update timing'],
   ['docs/events', 'Event explorer and worked examples'],
   ['docs/event-review', 'Control comparisons and data availability'],

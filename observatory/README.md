@@ -4,6 +4,20 @@
 
 The [Live monitor](https://occult-kranti.github.io/resonance-lab/observatory/#live) displays a station-hosted Nagycenk chart. Fit today fills the chart with the estimated elapsed reporting window. Follow 10× tracks the latest 144 minutes. Full day shows the original. The UTC clock advances each second and the monitor checks the image every ten minutes while visible. Read [the feed notes](docs/live.md) for timing and source limitations. The separate [Event explorer](https://occult-kranti.github.io/resonance-lab/observatory/#events) and the other historical analyses use bundled observations. This noncommercial site needs no credentials or external scripts. From the directory above this one, run `python -m http.server 4191` and open `/observatory/`. The navigation to the parent workbench and Study Atlas requires the full gh-pages site. The main branch keeps the educational simulator separate.
 
+## Yearly archive
+
+[Yearly charts](https://occult-kranti.github.io/resonance-lab/observatory/#years) provides 34 full calendar PNGs from 1993 to 2026. Select a year, enlarge the image, or use **Scroll all PNGs** for a vertical gallery. [Download every year](data/years/schumann-year-charts.zip) with source credits and methods. [Full timeline](https://occult-kranti.github.io/resonance-lab/observatory/#timeline) supports horizontal scroll, mouse dragging, touch, a position slider and zoom from 30 days to all years. A year can be linked directly, for example [2016](https://occult-kranti.github.io/resonance-lab/observatory/#years/2016). Choose a day to inspect spectra, first-mode summaries and missing records.
+
+The display uses 8,676 accepted polar station-days in 2002–2020. Other periods have different products, including Nagycenk pattern correlations and Hornsund peaks. The 2021 and 2022 charts show archive coverage only. The March 2026 Tomsk sample is partial. The archive does not collect live station images. [Sources, units and limitations](docs/years.md).
+
+Rebuild with DejaVu Sans and DejaVu Sans Mono installed, after producing the reviewed daily inputs. The following checks are offline and use a local HTTP mount for the browser.
+
+```sh
+python scripts/year_charts.py
+python -m pytest -q tests/test_year_charts.py
+python scripts/smoke-years.py URL
+```
+
 ## Data products
 
 - [Event exploration](docs/events.md) includes a [daily summary](data/event-summary.csv) for every event and series, [hourly contrasts](data/event-hours.csv), [flare timing](docs/flare-timing.md), [lunar robust checks](docs/moon-timing.md), [lunar calendars](docs/lunar-years.md) and [missing readings at other stations’ flags](docs/missing-at-flags.md). The [independent review](docs/event-review.md) compares the daily explorer with the original tests. See [NOAA report coverage](data/sky-coverage.csv) and the [monitor probe ledger](reports/monitor-inputs.json) for additional sources.
