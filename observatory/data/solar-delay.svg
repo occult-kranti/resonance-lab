@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 438" role="img" aria-labelledby="title description">
+<title id="title">Geomagnetic storm-day probability relative to matched dates</title>
+<desc id="description">The largest contrast occurs three days after a remote halo coronal mass ejection report, and on the day of a recorded near-Earth plasma arrival. Whiskers show pointwise 95% intervals.</desc>
+<rect width="800" height="438" rx="12" fill="#0e1926"/>
+<g font-family="system-ui,sans-serif" fill="#f1f5f9">
+<text x="29" y="35" font-weight="700" font-size="20">Excess probability of a storm day (Kp ≥ 5)</text>
+<text x="29" y="60" font-size="14" fill="#a0b1c4">Percentage points above matched dates  ·  Pointwise 95% intervals</text>
+<path d="M76 355.0H764" stroke="#7a90a4"/>
+<text x="58" y="360.0" text-anchor="end" fill="#a0b1c4" font-size="14">0</text>
+<path d="M76 294.0H764" stroke="#304153"/>
+<text x="58" y="299.0" text-anchor="end" fill="#a0b1c4" font-size="14">10</text>
+<path d="M76 233.0H764" stroke="#304153"/>
+<text x="58" y="238.0" text-anchor="end" fill="#a0b1c4" font-size="14">20</text>
+<path d="M76 172.0H764" stroke="#304153"/>
+<text x="58" y="177.0" text-anchor="end" fill="#a0b1c4" font-size="14">30</text>
+<path d="M76 111.0H764" stroke="#304153"/>
+<text x="58" y="116.0" text-anchor="end" fill="#a0b1c4" font-size="14">40</text>
+<text x="112" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">-4</text>
+<text x="189" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">-3</text>
+<text x="266" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">-2</text>
+<text x="343" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">-1</text>
+<text x="420" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">0</text>
+<text x="497" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">+1</text>
+<text x="574" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">+2</text>
+<text x="651" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">+3</text>
+<text x="728" y="397" text-anchor="middle" fill="#a0b1c4" font-size="14">+4</text>
+<text x="84" y="89" fill="#ffc174" font-size="14">●  Remote halo CME report  ·  909 days</text>
+<path d="M103 350.7V371.7m-4 0h8M99 350.7h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="103" cy="361.0" r="4.5" fill="#ffc174"/>
+<path d="M180 331.0V365.5m-4 0h8M176 331.0h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="180" cy="349.4" r="4.5" fill="#ffc174"/>
+<path d="M257 312.7V345.0m-4 0h8M253 312.7h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="257" cy="329.1" r="4.5" fill="#ffc174"/>
+<path d="M334 328.6V363.2m-4 0h8M330 328.6h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="334" cy="345.8" r="4.5" fill="#ffc174"/>
+<path d="M411 324.7V362.4m-4 0h8M407 324.7h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="411" cy="344.5" r="4.5" fill="#ffc174"/>
+<path d="M488 304.4V335.7m-4 0h8M484 304.4h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="488" cy="320.3" r="4.5" fill="#ffc174"/>
+<path d="M565 264.8V309.6m-4 0h8M561 264.8h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="565" cy="288.4" r="4.5" fill="#ffc174"/>
+<path d="M642 255.4V296.2m-4 0h8M638 255.4h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="642" cy="276.2" r="4.5" fill="#ffc174"/>
+<path d="M719 278.6V321.9m-4 0h8M715 278.6h8" stroke="#ffc174" stroke-width="1.8" fill="none"/>
+<circle cx="719" cy="302.3" r="4.5" fill="#ffc174"/>
+<text x="436" y="89" fill="#66e2bf" font-size="14">■  Near-Earth plasma onset  ·  634 days</text>
+<path d="M121 329.7V362.4m-4 0h8M117 329.7h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="117" y="341.7" width="8" height="8" fill="#66e2bf"/>
+<path d="M198 337.7V363.5m-4 0h8M194 337.7h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="194" y="346.6" width="8" height="8" fill="#66e2bf"/>
+<path d="M275 322.8V354.1m-4 0h8M271 322.8h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="271" y="334.2" width="8" height="8" fill="#66e2bf"/>
+<path d="M352 290.3V317.3m-4 0h8M348 290.3h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="348" y="299.6" width="8" height="8" fill="#66e2bf"/>
+<path d="M429 125.2V183.4m-4 0h8M425 125.2h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="425" y="148.9" width="8" height="8" fill="#66e2bf"/>
+<path d="M506 204.2V241.3m-4 0h8M502 204.2h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="502" y="217.5" width="8" height="8" fill="#66e2bf"/>
+<path d="M583 298.2V335.0m-4 0h8M579 298.2h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="579" y="313.5" width="8" height="8" fill="#66e2bf"/>
+<path d="M660 319.3V362.6m-4 0h8M656 319.3h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="656" y="338.5" width="8" height="8" fill="#66e2bf"/>
+<path d="M737 351.2V381.6m-4 0h8M733 351.2h8" stroke="#66e2bf" stroke-width="1.8" fill="none"/>
+<rect x="733" y="362.3" width="8" height="8" fill="#66e2bf"/>
+<text x="420" y="423" text-anchor="middle" font-size="14">UTC days relative to the catalog date</text>
+</g></svg>

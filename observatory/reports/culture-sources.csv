@@ -1,0 +1,46 @@
+url,retrieved_utc_date,http,bytes,sha256,purpose,reuse
+https://www.hebcal.com/home/195/jewish-calendar-rest-api,2026-12-13,200,50874,f9f7aa4e41688042502f37856ea4492636a5c8dbe3b4fb2126dcdb6c49336a8c,reference,no page redistribution
+https://www.hebcal.com/holidays/2024,2026-12-13,200,84292,f696928df7ac73b381c12d86f1676d5d9601690626eae2724984b506d7d59fb9,reference,no page redistribution
+https://hijridate.readthedocs.io/en/stable/,2026-12-13,200,21686,4af5d35bdb8c067213476e8b01bc5ac9bb650dcb4777c9e53e0e567c1b8eb701,reference,no page redistribution
+https://pypi.org/pypi/pyswisseph/json,2026-12-13,200,128550,d1420357ac2bc0a77cfb640fc3fdf8de46700a9afdd3900d1e6c78db6922db1f,package metadata,no page redistribution
+https://pypi.org/pypi/holidays/json,2026-12-13,200,689134,900e107e081bbbe1691d5393a4950f317c8a9b6bb084adf4e204f8a04d941906,package metadata,no page redistribution
+https://pypi.org/pypi/convertdate/json,2026-12-13,200,39670,790d3dc244962604d044ec6b46e7bf8fc626a7cbe32d7188336acbbdb61d7ca4,package metadata,no page redistribution
+https://www.astro.com/swisseph/swephprg.htm,2026-12-13,200,490608,5d3d7574d63f8d1ca37a01195471463dc85658966ca8f728fa96056741dd5dc1,reference,no page redistribution
+https://dateutil.readthedocs.io/en/stable/easter.html,2026-12-13,200,8470,5efb94f8a5159951552530ef49486d303564308fdc3787581535d31ba2c03d2c,reference,no page redistribution
+https://www.hko.gov.hk/en/gts/time/conversion.htm,2026-12-13,200,46069,a3b1a96465876ff4bbeb5218d21009ec61cbe1da57e063fbad972a501a0f2a71,reference,no page redistribution
+https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2024,2026-12-13,403,199,5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10,blocked,no page redistribution
+https://www.un.org/en/observances/vesak-day,2026-12-13,403,919,3264a6c6da20a547749725a328bf828727b0ec82028613642c16f4d2e7ced7a2,blocked,no page redistribution
+https://www.gov.uk/bank-holidays.json,2026-12-13,200,20070,d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c,reference,no page redistribution
+https://pypi.org/pypi/astronomy-engine/json,2026-12-13,200,223142,35334008c56f40dca49c0ac7564fec8f717b0dbe2eb41a46386e263e8f1acd4c,package metadata,no page redistribution
+https://raw.githubusercontent.com/vacanza/holidays/dev/holidays/countries/india.py,2026-12-13,200,79750,ab7aabbea41c7d111ac32906a9384fb627bce4eeaec8e3fe6467789988869aab,reference,no page redistribution
+https://raw.githubusercontent.com/vacanza/holidays/dev/holidays/calendars/hindu.py,2026-12-13,200,95049,a6be6c58e05449d1b979cee914b1f6b45f7906f34da08217dd1cf3dbc51f8055,reference,no page redistribution
+https://raw.githubusercontent.com/vacanza/holidays/dev/holidays/calendars/buddhist.py,2026-12-13,200,11368,ef56411dee81d9c2b5f5a9ad5b75b845acacef41c05fb0049f471d0ff924ecbf,reference,no page redistribution
+https://raw.githubusercontent.com/vacanza/holidays/dev/holidays/countries/nepal.py,2026-12-13,200,14802,71cd9f0a9bb2e736499720fca289949f9dff2fefa39dce030a4098640211d1f4,reference,no page redistribution
+https://raw.githubusercontent.com/vacanza/holidays/dev/holidays/countries/bhutan.py,2026-12-13,200,10810,7eb60450f0b8bdba35dc633dd4bc813f4a9b5d26ab6c5526a44031020926a57f,reference,no page redistribution
+https://raw.githubusercontent.com/vacanza/holidays/dev/holidays/countries/sri_lanka.py,2026-12-13,200,19695,503ca44abe82138b3aa159170ca45e38a9e100dc1f74695a1a90fc8235bf77b6,reference,no page redistribution
+https://raw.githubusercontent.com/vacanza/holidays/dev/holidays/countries/singapore.py,2026-12-13,200,9180,b8f1cbbd714f0a5323ce7e353b73313415613f7cd17b45fe44bca6ff09e16654,reference,no page redistribution
+https://pypi.org/pypi/jyotisha/json,2026-12-13,200,14226,a12c35312e186437b0f8b062ba747260bdd6372a42d66001b488b7815cfd05cc,package metadata,no page redistribution
+https://pypi.org/pypi/lunardate/json,2026-12-13,200,26165,3f9fe903a9368dc925400855bedbe8a8cf6f5b3c2244ab68f906958ac10eb724,package metadata,no page redistribution
+https://mahakumbh.in/maha-kumbh-mela-2025-important-bathing-dates/,2026-12-13,404,99057,9601379735b4e28893fe6832f1a4bdf4537dfce3cad5ea2ccd1385c4c809eec7,unavailable,no page redistribution
+https://kumbh.gov.in/en/,2026-12-13,503,91,2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6,unavailable,no page redistribution
+https://www.pib.gov.in/PressReleasePage.aspx?PRID=2091575,2026-12-13,200,207347,8795c385ef819c32568d7c818d743dcc6db620b688e54f7a72a1d87d9ba63463,unrelated,no page redistribution
+https://www.pib.gov.in/PressReleasePage.aspx?PRID=2092074,2026-12-13,200,92673,3a9e8961478a78f8de35811c0b0c3810fe85049ea6eff7af275f0a4356f7a8ef,unrelated,no page redistribution
+https://prayagraj.nic.in/event/mahakumbh-2025/,2026-12-13,404,121903,3e3fc62f081d3da8cec01d359ddc9fe43375a0adafa4dbddc1249e18aabdf66a,unavailable,no page redistribution
+https://www.islamic-relief.org.uk/giving/islamic-giving/ramadan/laylatul-qadr/,2026-12-13,403,5992,0543afd2f4731585032da78502dfd6463a3bfbe331f5abdb7d8900ab72d8d637,unavailable,no page redistribution
+https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2024e.pdf,2026-12-13,200,257876,d79232c648b6db862df8bdc620bba738c69c8658daa197775f8b670d9b496256,reference,no page redistribution
+https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt,2026-12-13,200,28701,81f8fba2c809d5dcea5c63699e843b82e29318553cb5de7bbf053aa66d068fdc,reference,no page redistribution
+https://www.astro.com/swisseph/swephinfo_e.htm,2026-12-13,200,60720,7f46f7570451c8899cd5c907e269aa4df54aa302b80ab18b62fcb02bad7a47e3,reference,no page redistribution
+https://en.wikipedia.org/wiki/2025_Prayag_Maha_Kumbh_Mela,2026-12-13,200,970343,01cabd6f1d256f1381d0bb9f1384ff26bdc715642cc16f51126e93f85b7ae228,reference,no page redistribution
+https://en.wikipedia.org/wiki/2025_Maha_Kumbh_Mela,2026-12-13,200,970724,675fed25fa767a09c108723bfb6fa7705a8ab0e06dcaaa226141695accc74e62,reference,no page redistribution
+https://www.britannica.com/topic/Kumbh-Mela,2026-12-13,200,125277,1bd4d8d7c7bd902dc1364213413c5d36577b02154d7724c6e83da57dfa7556d9,reference,no page redistribution
+https://www.timeanddate.com/holidays/saudi-arabia/laylat-al-qadr,2026-12-13,404,33291,c642bf50eaf9eb3b19db4186ea31a5c4bd6b5542980c8a0ff640142c31841005,unavailable,no page redistribution
+https://www.timeanddate.com/holidays/pakistan/laylatul-qadr,2026-12-13,404,32908,1d8980d6cf797ae47755fa8e21b472c5a02e92a5f4741f8aad3ec31ff7912c7a,unavailable,no page redistribution
+https://www.timeanddate.com/holidays/bangladesh/shab-e-qadr,2026-12-13,200,40781,82fb324be935f70d1f2a685a77683d6f164edfc3ec891a9243c85cff62f99019,reference,no page redistribution
+https://www.timeanddate.com/holidays/bangladesh/2024,2026-12-13,200,68229,b5c59749c846dac0a3a7ac7cb36b126083f4527f581048fa6cf6f762f0c5f6fe,reference,no page redistribution
+https://ddnews.gov.in/en/maha-kumbh-2025-breaks-records-with-10-crore-visitors/,2026-12-13,503,98,33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909,unavailable,no page redistribution
+https://indianexpress.com/article/lifestyle/destination-of-the-week/why-is-maha-kumbh-mela-2025-special-9771438/,2026-12-13,200,704933,195c15f7a8945bc4b58be90174e10234cd5470f81225997fbbaa041fb41f35ce,reference,no page redistribution
+https://indianexpress.com/article/explained/explained-culture/kumbh-mela-explained-its-mythology-history-astrology-appeal-9775169/,2026-12-13,200,817331,9b87ffce47ed409e9ff394ed5467d4f67144fafbcd47f3930e995738c162df64,reference,no page redistribution
+https://indianexpress.com/article/india/maha-kumbh-mela-2025-live-updates-prayagraj-uttar-pradesh-yogi-adityanath-9774779/,2026-12-13,200,899762,66c5bc92740035c3c4de64f19f653632cd6967e520f519072f1492844da14e04,reference,no page redistribution
+https://eclipse.gsfc.nasa.gov/SEhelp/moonorbit.html,2026-12-13,200,37543,cb099cdd104ced40d97c71d74df0960615c3adedb00080811e4d142c573aef1a,reference,no page redistribution
+https://eclipse.gsfc.nasa.gov/SEhelp/calendar.html,2026-12-13,200,4530,854a30121d8982ae6f58e8d3cef846093acd405c692386305e14f7ae68f35cd3,reference,no page redistribution
+https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html,2026-12-13,200,71414,0567d7bcd0db1181d89d55fc2934e9a1d224bc967a2d9d6fc57f87c8f87c93ad,reference,no page redistribution

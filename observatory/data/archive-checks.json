@@ -1,0 +1,868 @@
+{
+  "afq": {
+    "start": "2026-03-28T00:00:00",
+    "last": "2026-03-28T20:42:00",
+    "rows": 415,
+    "interval_seconds": 180,
+    "fields": 4980,
+    "full_day_slots": 480,
+    "time_zone": "unresolved",
+    "status": "truncated example"
+  },
+  "hylaty": {
+    "start_utc": "2014-07-10T14:00:00Z",
+    "end_utc": "2014-07-10T14:05:00Z",
+    "rows": {
+      "elf60": 52787,
+      "elf300": 266335
+    },
+    "sample_hz": {
+      "elf60": 175.95666666666668,
+      "elf300": 887.7833333333333
+    },
+    "status": "two receivers at one site, ADC counts"
+  },
+  "gci": {
+    "first_utc": "2018-12-30T00:00:00Z",
+    "last_utc": "2026-12-10T23:00:00Z",
+    "rows": 63984,
+    "duplicates": 7,
+    "empty_requests": [
+      "gci2008",
+      "gci2009",
+      "gci2010",
+      "gci2011",
+      "gci2012",
+      "gci2013",
+      "gci2014",
+      "gci2015",
+      "gci2016",
+      "gci2017"
+    ],
+    "zeroes_per_channel": [
+      2796,
+      42768,
+      3176,
+      10946,
+      13182,
+      28117
+    ],
+    "gaps": [
+      {
+        "id": "GCI-feed-2020-03-04T00",
+        "start_utc": "2020-03-04T00:00:00Z",
+        "end_utc": "2020-05-05T00:00:00Z",
+        "seconds": 5356800,
+        "minutes": 89280,
+        "hours": 1488,
+        "days": 62.0,
+        "previous_row": "2020-03-03T23:00:00Z",
+        "next_row": "2020-05-05T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2020"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2020-08-18T00",
+        "start_utc": "2020-08-18T00:00:00Z",
+        "end_utc": "2020-09-09T00:00:00Z",
+        "seconds": 1900800,
+        "minutes": 31680,
+        "hours": 528,
+        "days": 22.0,
+        "previous_row": "2020-08-17T23:00:00Z",
+        "next_row": "2020-09-09T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2020"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2020-09-12T00",
+        "start_utc": "2020-09-12T00:00:00Z",
+        "end_utc": "2020-09-25T00:00:00Z",
+        "seconds": 1123200,
+        "minutes": 18720,
+        "hours": 312,
+        "days": 13.0,
+        "previous_row": "2020-09-11T23:00:00Z",
+        "next_row": "2020-09-25T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2020"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2020-10-08T00",
+        "start_utc": "2020-10-08T00:00:00Z",
+        "end_utc": "2020-10-09T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2020-10-07T23:00:00Z",
+        "next_row": "2020-10-09T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2020"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2020-10-27T00",
+        "start_utc": "2020-10-27T00:00:00Z",
+        "end_utc": "2020-10-28T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2020-10-26T23:00:00Z",
+        "next_row": "2020-10-28T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2020"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-02-07T00",
+        "start_utc": "2024-02-07T00:00:00Z",
+        "end_utc": "2024-02-09T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2024-02-06T23:00:00Z",
+        "next_row": "2024-02-09T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-02-15T00",
+        "start_utc": "2024-02-15T00:00:00Z",
+        "end_utc": "2024-02-23T00:00:00Z",
+        "seconds": 691200,
+        "minutes": 11520,
+        "hours": 192,
+        "days": 8.0,
+        "previous_row": "2024-02-14T23:00:00Z",
+        "next_row": "2024-02-23T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-03-02T00",
+        "start_utc": "2024-03-02T00:00:00Z",
+        "end_utc": "2024-03-03T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2024-03-01T23:00:00Z",
+        "next_row": "2024-03-03T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-03-05T00",
+        "start_utc": "2024-03-05T00:00:00Z",
+        "end_utc": "2024-03-08T00:00:00Z",
+        "seconds": 259200,
+        "minutes": 4320,
+        "hours": 72,
+        "days": 3.0,
+        "previous_row": "2024-03-04T23:00:00Z",
+        "next_row": "2024-03-08T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-03-26T00",
+        "start_utc": "2024-03-26T00:00:00Z",
+        "end_utc": "2024-03-29T00:00:00Z",
+        "seconds": 259200,
+        "minutes": 4320,
+        "hours": 72,
+        "days": 3.0,
+        "previous_row": "2024-03-25T23:00:00Z",
+        "next_row": "2024-03-29T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-04-04T00",
+        "start_utc": "2024-04-04T00:00:00Z",
+        "end_utc": "2024-04-05T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2024-04-03T23:00:00Z",
+        "next_row": "2024-04-05T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-04-16T00",
+        "start_utc": "2024-04-16T00:00:00Z",
+        "end_utc": "2024-04-26T00:00:00Z",
+        "seconds": 864000,
+        "minutes": 14400,
+        "hours": 240,
+        "days": 10.0,
+        "previous_row": "2024-04-15T23:00:00Z",
+        "next_row": "2024-04-26T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-08-29T00",
+        "start_utc": "2024-08-29T00:00:00Z",
+        "end_utc": "2024-09-10T00:00:00Z",
+        "seconds": 1036800,
+        "minutes": 17280,
+        "hours": 288,
+        "days": 12.0,
+        "previous_row": "2024-08-28T23:00:00Z",
+        "next_row": "2024-09-10T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2024-11-27T00",
+        "start_utc": "2024-11-27T00:00:00Z",
+        "end_utc": "2024-11-29T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2024-11-26T23:00:00Z",
+        "next_row": "2024-11-29T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2024"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2025-01-29T00",
+        "start_utc": "2025-01-29T00:00:00Z",
+        "end_utc": "2025-01-30T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2025-01-28T23:00:00Z",
+        "next_row": "2025-01-30T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2025"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2025-06-23T00",
+        "start_utc": "2025-06-23T00:00:00Z",
+        "end_utc": "2025-06-27T00:00:00Z",
+        "seconds": 345600,
+        "minutes": 5760,
+        "hours": 96,
+        "days": 4.0,
+        "previous_row": "2025-06-22T23:00:00Z",
+        "next_row": "2025-06-27T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2025"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2025-07-10T00",
+        "start_utc": "2025-07-10T00:00:00Z",
+        "end_utc": "2025-07-11T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2025-07-09T23:00:00Z",
+        "next_row": "2025-07-11T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2025"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2025-11-05T00",
+        "start_utc": "2025-11-05T00:00:00Z",
+        "end_utc": "2025-11-07T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2025-11-04T23:00:00Z",
+        "next_row": "2025-11-07T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2025"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2025-12-16T00",
+        "start_utc": "2025-12-16T00:00:00Z",
+        "end_utc": "2025-12-19T00:00:00Z",
+        "seconds": 259200,
+        "minutes": 4320,
+        "hours": 72,
+        "days": 3.0,
+        "previous_row": "2025-12-15T23:00:00Z",
+        "next_row": "2025-12-19T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2025"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2025-12-23T00",
+        "start_utc": "2025-12-23T00:00:00Z",
+        "end_utc": "2025-12-24T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2025-12-22T23:00:00Z",
+        "next_row": "2025-12-24T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2025"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-01-01T00",
+        "start_utc": "2026-01-01T00:00:00Z",
+        "end_utc": "2026-01-02T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2025-12-31T23:00:00Z",
+        "next_row": "2026-01-02T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2025",
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-02-03T00",
+        "start_utc": "2026-02-03T00:00:00Z",
+        "end_utc": "2026-02-05T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2026-02-02T23:00:00Z",
+        "next_row": "2026-02-05T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-02-11T00",
+        "start_utc": "2026-02-11T00:00:00Z",
+        "end_utc": "2026-02-13T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2026-02-10T23:00:00Z",
+        "next_row": "2026-02-13T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-02-15T00",
+        "start_utc": "2026-02-15T00:00:00Z",
+        "end_utc": "2026-02-17T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2026-02-14T23:00:00Z",
+        "next_row": "2026-02-17T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-02-23T00",
+        "start_utc": "2026-02-23T00:00:00Z",
+        "end_utc": "2026-02-25T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2026-02-22T23:00:00Z",
+        "next_row": "2026-02-25T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-03-19T00",
+        "start_utc": "2026-03-19T00:00:00Z",
+        "end_utc": "2026-03-20T00:00:00Z",
+        "seconds": 86400,
+        "minutes": 1440,
+        "hours": 24,
+        "days": 1.0,
+        "previous_row": "2026-03-18T23:00:00Z",
+        "next_row": "2026-03-20T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-03-29T00",
+        "start_utc": "2026-03-29T00:00:00Z",
+        "end_utc": "2026-04-03T00:00:00Z",
+        "seconds": 432000,
+        "minutes": 7200,
+        "hours": 120,
+        "days": 5.0,
+        "previous_row": "2026-03-28T23:00:00Z",
+        "next_row": "2026-04-03T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-06-24T00",
+        "start_utc": "2026-06-24T00:00:00Z",
+        "end_utc": "2026-08-27T00:00:00Z",
+        "seconds": 5529600,
+        "minutes": 92160,
+        "hours": 1536,
+        "days": 64.0,
+        "previous_row": "2026-06-23T23:00:00Z",
+        "next_row": "2026-08-27T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-11-15T00",
+        "start_utc": "2026-11-15T00:00:00Z",
+        "end_utc": "2026-11-17T00:00:00Z",
+        "seconds": 172800,
+        "minutes": 2880,
+        "hours": 48,
+        "days": 2.0,
+        "previous_row": "2026-11-14T23:00:00Z",
+        "next_row": "2026-11-17T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      },
+      {
+        "id": "GCI-feed-2026-12-03T00",
+        "start_utc": "2026-12-03T00:00:00Z",
+        "end_utc": "2026-12-06T00:00:00Z",
+        "seconds": 259200,
+        "minutes": 4320,
+        "hours": 72,
+        "days": 3.0,
+        "previous_row": "2026-12-02T23:00:00Z",
+        "next_row": "2026-12-06T00:00:00Z",
+        "channels": "all six",
+        "status": "GCI feed missing rows, inferred hourly cadence",
+        "confidence": "high for feed only",
+        "evidence": [
+          "gci2026"
+        ],
+        "possible_causes": "export, processing or monitoring coverage unknown"
+      }
+    ],
+    "missing_hours": 5688
+  },
+  "tomsk_images": [
+    {
+      "key": "replay-ia-20121111102409",
+      "sha256": "0f89e3bd932f48b654db88970f050da977d2e4991a377fca807f70d52d206b32",
+      "box_xyxy": [
+        60,
+        30,
+        1500,
+        430
+      ],
+      "date_ocr": "9.11.2012 10.11.2012 11.11.2012",
+      "frequency_ticks": [
+        "0.0",
+        "4.0",
+        "8.0",
+        "12.0",
+        "16.0",
+        "20.0",
+        "24.0",
+        "28.0",
+        "32.0",
+        "36.0",
+        "40.0"
+      ],
+      "hour_similarity": 0.996,
+      "colorbar": "not detected",
+      "flags": [
+        {
+          "x": [
+            1301,
+            1440
+          ],
+          "flag": "trailing blank, possibly future",
+          "wall_time_candidate": [
+            "2012-11-11T17:03:00",
+            "2012-11-12T00:00:00"
+          ]
+        }
+      ],
+      "edge_precision_minutes": "nominal 3 per pixel, plus unknown chart processing error",
+      "status": "axis checks passed",
+      "station_wall_time_candidate": [
+        "2012-11-09T00:00:00",
+        "2012-11-12T00:00:00"
+      ],
+      "zone_assumption": "Asia/Tomsk, clock convention unverified",
+      "zone_offsets_minutes": [
+        420
+      ],
+      "overlaps": []
+    },
+    {
+      "key": "replay-ia-20131023151951",
+      "sha256": "a77fff6fe6090e5783dc4d07db647f835d832007a7f2744c756236a867dd5e8d",
+      "box_xyxy": [
+        60,
+        30,
+        1500,
+        430
+      ],
+      "date_ocr": "21.10.2013 22.10.2013 23.10.2013",
+      "frequency_ticks": [
+        "0.0",
+        "4.0",
+        "8.0",
+        "12.0",
+        "16.0",
+        "20.0",
+        "24.0",
+        "28.0",
+        "32.0",
+        "36.0",
+        "40.0"
+      ],
+      "hour_similarity": 0.996,
+      "colorbar": "not detected",
+      "flags": [
+        {
+          "x": [
+            298,
+            306
+          ],
+          "flag": "whiteout candidate",
+          "wall_time_candidate": [
+            "2013-10-21T14:54:00",
+            "2013-10-21T15:18:00"
+          ]
+        },
+        {
+          "x": [
+            1408,
+            1440
+          ],
+          "flag": "trailing blank, possibly future",
+          "wall_time_candidate": [
+            "2013-10-23T22:24:00",
+            "2013-10-24T00:00:00"
+          ]
+        }
+      ],
+      "edge_precision_minutes": "nominal 3 per pixel, plus unknown chart processing error",
+      "status": "axis checks passed",
+      "station_wall_time_candidate": [
+        "2013-10-21T00:00:00",
+        "2013-10-24T00:00:00"
+      ],
+      "zone_assumption": "Asia/Tomsk, clock convention unverified",
+      "zone_offsets_minutes": [
+        420
+      ],
+      "overlaps": []
+    },
+    {
+      "key": "sample",
+      "sha256": "0f89e3bd932f48b654db88970f050da977d2e4991a377fca807f70d52d206b32",
+      "duplicate_of": "replay-ia-20121111102409"
+    },
+    {
+      "key": "sample2",
+      "sha256": "6b98038cc8850512174336ea657ca1836d75e68bda1d94339a64aa97d06f49f6",
+      "box_xyxy": [
+        60,
+        30,
+        1500,
+        430
+      ],
+      "date_ocr": "18.06.2023 13.06.2023 20.06.2023",
+      "frequency_ticks": [
+        "0.0",
+        "4.0",
+        "8.0",
+        "12.0",
+        "16.0",
+        "20.0",
+        "24.0",
+        "28.0",
+        "32.0",
+        "36.0",
+        "40.0"
+      ],
+      "hour_similarity": 0.486,
+      "colorbar": "not detected",
+      "flags": [
+        {
+          "x": [
+            0,
+            1306
+          ],
+          "flag": "leading blank, boundary truncated"
+        },
+        {
+          "x": [
+            1308,
+            1440
+          ],
+          "flag": "trailing blank, possibly future"
+        }
+      ],
+      "edge_precision_minutes": "nominal 3 per pixel, plus unknown chart processing error",
+      "status": "manual axis review needed"
+    },
+    {
+      "key": "shm",
+      "sha256": "132ebe869ed0a0e0edf066489a7e7313b87c27b9ed75da64de4aa976c3806ec9",
+      "box_xyxy": [
+        60,
+        30,
+        1500,
+        430
+      ],
+      "date_ocr": "30.08.2025 31.08.2025 1.09.2025",
+      "frequency_ticks": [
+        "0.0",
+        "4.0",
+        "8.0",
+        "12.0",
+        "16.0",
+        "20.0",
+        "24.0",
+        "28.0",
+        "32.0",
+        "36.0",
+        "40.0"
+      ],
+      "hour_similarity": 1.0,
+      "colorbar": "relative only",
+      "flags": [
+        {
+          "x": [
+            877,
+            902
+          ],
+          "flag": "whiteout candidate",
+          "wall_time_candidate": [
+            "2025-08-31T19:51:00",
+            "2025-08-31T21:06:00"
+          ]
+        },
+        {
+          "x": [
+            1188,
+            1440
+          ],
+          "flag": "trailing blank, possibly future",
+          "wall_time_candidate": [
+            "2025-09-01T11:24:00",
+            "2025-09-02T00:00:00"
+          ]
+        }
+      ],
+      "edge_precision_minutes": "nominal 3 per pixel, plus unknown chart processing error",
+      "status": "axis checks passed",
+      "station_wall_time_candidate": [
+        "2025-08-30T00:00:00",
+        "2025-09-02T00:00:00"
+      ],
+      "zone_assumption": "Asia/Tomsk, clock convention unverified",
+      "zone_offsets_minutes": [
+        420
+      ],
+      "overlaps": []
+    },
+    {
+      "key": "sshm",
+      "sha256": "c3e17daeab85ec827bf556c8519339500bc865b7debe27e99e943c0156055587",
+      "box_xyxy": [
+        60,
+        30,
+        1500,
+        430
+      ],
+      "date_ocr": "11.12.2026 12.12.2026 13.12.2026",
+      "frequency_ticks": [
+        "0.0",
+        "4.0",
+        "8.0",
+        "12.0",
+        "16.0",
+        "20.0",
+        "24.0",
+        "28.0",
+        "32.0",
+        "36.0",
+        "40.0"
+      ],
+      "hour_similarity": 1.0,
+      "colorbar": "relative only",
+      "flags": [
+        {
+          "x": [
+            1107,
+            1440
+          ],
+          "flag": "trailing blank, possibly future",
+          "wall_time_candidate": [
+            "2026-12-13T07:21:00",
+            "2026-12-14T00:00:00"
+          ]
+        }
+      ],
+      "edge_precision_minutes": "nominal 3 per pixel, plus unknown chart processing error",
+      "status": "axis checks passed",
+      "station_wall_time_candidate": [
+        "2026-12-11T00:00:00",
+        "2026-12-14T00:00:00"
+      ],
+      "zone_assumption": "Asia/Tomsk, clock convention unverified",
+      "zone_offsets_minutes": [
+        420
+      ],
+      "overlaps": []
+    }
+  ]
+}

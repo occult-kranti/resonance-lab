@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Schumann Resonance · Research Observatory</title>
+    <meta
+      name="description"
+      content="Explore archived Schumann resonance observations, station coverage and independent calendar tests."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="vendor/d3.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a href="#content" class="skip">Skip to data</a>
+    <div id="shade"></div>
+    <aside id="rail">
+      <a class="brand" href="#overview"
+        ><img src="mark.svg" alt="" />
+        <div>Resonance<span>OBSERVATORY</span></div></a
+      >
+      <nav aria-label="Research views"></nav>
+      <a class="back" href="../">← &nbsp; Resonance Lab</a>
+    </aside>
+    <div id="work">
+      <header></header>
+      <main id="content" tabindex="-1">
+        <p role="status">Reading the station archive…</p>
+      </main>
+      <footer>
+        Schumann Resonance Research Observatory &nbsp; / &nbsp;
+        <a href="#library">Sources and methods</a> &nbsp; / &nbsp;
+        <a href="../study-atlas/">Study Atlas</a>
+      </footer>
+    </div>
+    <dialog id="dialog"><div id="detail"></div></dialog>
+    <div id="tip" hidden></div>
+  </body>
+</html>

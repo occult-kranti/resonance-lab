@@ -1,0 +1,472 @@
+[
+ {
+  "file": "source-register.csv",
+  "label": "Source register \u00b7 SHA-256 and permissions",
+  "size": "482.4 kB"
+ },
+ {
+  "file": "repeated-context.csv.gz",
+  "label": "Repeated dates \u00b7 joined measures and labels (CSV.gz)",
+  "size": "146.4 kB"
+ },
+ {
+  "file": "event-context.csv.gz",
+  "label": "All intervals \u00b7 linked date context (CSV.gz)",
+  "size": "346.5 kB"
+ },
+ {
+  "file": "reliability.csv",
+  "label": "Recoverability and missing hours by series",
+  "size": "3.5 kB"
+ },
+ {
+  "file": "sierra-fit-daily.csv",
+  "label": "Spain \u00b7 alternate fit Q and saturation",
+  "size": "776.5 kB"
+ },
+ {
+  "file": "review.json",
+  "label": "Independent numerical checks",
+  "size": "0.4 kB"
+ },
+ {
+  "file": "days.json",
+  "label": "Daily summaries \u00b7 all analysis series",
+  "size": "3.5 MB"
+ },
+ {
+  "file": "repeated.json",
+  "label": "Repeated dates \u00b7 controls and differences",
+  "size": "932.3 kB"
+ },
+ {
+  "file": "episodes.csv",
+  "label": "Analysis intervals \u00b7 missing and flagged",
+  "size": "3.8 MB"
+ },
+ {
+  "file": "contrasts.csv",
+  "label": "All comparisons and adjustments",
+  "size": "2.9 MB"
+ },
+ {
+  "file": "sierra.csv.gz",
+  "label": "Spain \u00b7 ten-minute measurements (CSV.gz, BY-NC)",
+  "size": "21.4 MB"
+ },
+ {
+  "file": "sierra-gaps.csv",
+  "label": "Spain \u00b7 ten-minute gaps and overlap",
+  "size": "2.0 MB"
+ },
+ {
+  "file": "polar.csv",
+  "label": "Polar chart estimates \u00b7 hourly",
+  "size": "21.8 MB"
+ },
+ {
+  "file": "polar-images.csv",
+  "label": "Polar image register \u00b7 original file checksums",
+  "size": "2.2 MB"
+ },
+ {
+  "file": "simultaneous.csv",
+  "label": "Simultaneous station flags and gaps",
+  "size": "4.7 kB"
+ },
+ {
+  "file": "availability.csv",
+  "label": "Coverage \u00b7 station, month, year, hour",
+  "size": "140.9 kB"
+ },
+ {
+  "file": "tomsk-index.csv",
+  "label": "Tomsk \u00b7 archived image index",
+  "size": "339.4 kB"
+ },
+ {
+  "file": "wera-index.csv",
+  "label": "WERA \u00b7 chart inventory",
+  "size": "83.8 kB"
+ },
+ {
+  "file": "scores.csv",
+  "label": "Robust scores \u00b7 all flags",
+  "size": "1.0 MB"
+ },
+ {
+  "file": "deposits.json",
+  "label": "Zenodo sources \u00b7 authors, rights and hashes",
+  "size": "25.7 kB"
+ },
+ {
+  "file": "station-sources.json",
+  "label": "Native station sources",
+  "size": "11.4 kB"
+ },
+ {
+  "file": "sierra-source.json",
+  "label": "Sierra Nevada primary series",
+  "size": "1.5 kB"
+ },
+ {
+  "file": "profiles.json",
+  "label": "Monthly diurnal profiles \u00b7 six stations",
+  "size": "254.4 kB"
+ },
+ {
+  "file": "archive-challenge.json",
+  "label": "archive-challenge.json",
+  "size": "20.8 kB"
+ },
+ {
+  "file": "archive-checks.json",
+  "label": "archive-checks.json",
+  "size": "25.1 kB"
+ },
+ {
+  "file": "archive-discovery.json",
+  "label": "archive-discovery.json",
+  "size": "52.5 kB"
+ },
+ {
+  "file": "archive-methods.json",
+  "label": "archive-methods.json",
+  "size": "4.3 kB"
+ },
+ {
+  "file": "archive-summary.json",
+  "label": "archive-summary.json",
+  "size": "16.5 kB"
+ },
+ {
+  "file": "astro.json",
+  "label": "astro.json",
+  "size": "1.9 MB"
+ },
+ {
+  "file": "calendar-alias.csv",
+  "label": "calendar-alias.csv",
+  "size": "0.6 kB"
+ },
+ {
+  "file": "calendar-coincidences.csv",
+  "label": "calendar-coincidences.csv",
+  "size": "147.4 kB"
+ },
+ {
+  "file": "calendar-midnight.csv",
+  "label": "calendar-midnight.csv",
+  "size": "0.5 kB"
+ },
+ {
+  "file": "calendar-numerics.csv",
+  "label": "calendar-numerics.csv",
+  "size": "3.3 kB"
+ },
+ {
+  "file": "calendar-pairs.csv",
+  "label": "calendar-pairs.csv",
+  "size": "473.9 kB"
+ },
+ {
+  "file": "calendar-repeated.csv",
+  "label": "calendar-repeated.csv",
+  "size": "102.5 kB"
+ },
+ {
+  "file": "calendar-root-alias.csv",
+  "label": "calendar-root-alias.csv",
+  "size": "1.1 kB"
+ },
+ {
+  "file": "calendar-shifts.csv",
+  "label": "calendar-shifts.csv",
+  "size": "0.8 kB"
+ },
+ {
+  "file": "calendar-sierra.csv",
+  "label": "calendar-sierra.csv",
+  "size": "3.3 kB"
+ },
+ {
+  "file": "calendar-sunrise.csv",
+  "label": "calendar-sunrise.csv",
+  "size": "0.4 kB"
+ },
+ {
+  "file": "calendar-tithi.csv",
+  "label": "calendar-tithi.csv",
+  "size": "1.6 kB"
+ },
+ {
+  "file": "calendar-zones.csv",
+  "label": "calendar-zones.csv",
+  "size": "1.8 kB"
+ },
+ {
+  "file": "calendar.json",
+  "label": "calendar.json",
+  "size": "10.4 kB"
+ },
+ {
+  "file": "challenge.csv",
+  "label": "challenge.csv",
+  "size": "0.7 kB"
+ },
+ {
+  "file": "chart-coverage.csv",
+  "label": "chart-coverage.csv",
+  "size": "15.8 kB"
+ },
+ {
+  "file": "context-challenge.json",
+  "label": "context-challenge.json",
+  "size": "23.7 kB"
+ },
+ {
+  "file": "culture-flags.csv",
+  "label": "culture-flags.csv",
+  "size": "3.6 MB"
+ },
+ {
+  "file": "culture.json",
+  "label": "culture.json",
+  "size": "2.7 MB"
+ },
+ {
+  "file": "dates.json",
+  "label": "dates.json",
+  "size": "111.1 kB"
+ },
+ {
+  "file": "detection.csv",
+  "label": "detection.csv",
+  "size": "10.6 kB"
+ },
+ {
+  "file": "flare-x.csv",
+  "label": "flare-x.csv",
+  "size": "26.8 kB"
+ },
+ {
+  "file": "flare-y.csv",
+  "label": "flare-y.csv",
+  "size": "27.2 kB"
+ },
+ {
+  "file": "gci-coverage.csv",
+  "label": "gci-coverage.csv",
+  "size": "20.7 kB"
+ },
+ {
+  "file": "gci-gaps.csv",
+  "label": "gci-gaps.csv",
+  "size": "21.4 kB"
+ },
+ {
+  "file": "granada-counts.csv",
+  "label": "granada-counts.csv",
+  "size": "23.8 kB"
+ },
+ {
+  "file": "granada.csv",
+  "label": "granada.csv",
+  "size": "9.1 MB"
+ },
+ {
+  "file": "hrn.csv",
+  "label": "hrn.csv",
+  "size": "44.6 kB"
+ },
+ {
+  "file": "intensity.csv",
+  "label": "intensity.csv",
+  "size": "0.5 kB"
+ },
+ {
+  "file": "kp-lags.csv",
+  "label": "kp-lags.csv",
+  "size": "4.8 kB"
+ },
+ {
+  "file": "kp-regression.csv",
+  "label": "kp-regression.csv",
+  "size": "1.2 kB"
+ },
+ {
+  "file": "kp3.json",
+  "label": "kp3.json",
+  "size": "1.9 MB"
+ },
+ {
+  "file": "nakshatra.csv",
+  "label": "nakshatra.csv",
+  "size": "1.0 MB"
+ },
+ {
+  "file": "nck-1996.csv",
+  "label": "nck-1996.csv",
+  "size": "48.1 kB"
+ },
+ {
+  "file": "nck-dpfv-availability.csv",
+  "label": "nck-dpfv-availability.csv",
+  "size": "15.9 kB"
+ },
+ {
+  "file": "nck-dpfv-gaps.csv",
+  "label": "nck-dpfv-gaps.csv",
+  "size": "13.0 kB"
+ },
+ {
+  "file": "nck-dpfv.csv",
+  "label": "nck-dpfv.csv",
+  "size": "428.5 kB"
+ },
+ {
+  "file": "nck-enso.csv",
+  "label": "nck-enso.csv",
+  "size": "1.4 kB"
+ },
+ {
+  "file": "nck-monthly.csv",
+  "label": "nck-monthly.csv",
+  "size": "144.9 kB"
+ },
+ {
+  "file": "nck.csv",
+  "label": "nck.csv",
+  "size": "29.0 kB"
+ },
+ {
+  "file": "network.json",
+  "label": "network.json",
+  "size": "2.4 kB"
+ },
+ {
+  "file": "overlap-ranked.csv",
+  "label": "overlap-ranked.csv",
+  "size": "0.5 kB"
+ },
+ {
+  "file": "overlap.csv",
+  "label": "overlap.csv",
+  "size": "1.6 kB"
+ },
+ {
+  "file": "papers.json",
+  "label": "papers.json",
+  "size": "6.4 kB"
+ },
+ {
+  "file": "phase-checks.csv",
+  "label": "phase-checks.csv",
+  "size": "129.6 kB"
+ },
+ {
+  "file": "physics-challenge.json",
+  "label": "physics-challenge.json",
+  "size": "5.2 kB"
+ },
+ {
+  "file": "physics-study.json",
+  "label": "physics-study.json",
+  "size": "3.6 kB"
+ },
+ {
+  "file": "ranges.csv",
+  "label": "ranges.csv",
+  "size": "0.8 kB"
+ },
+ {
+  "file": "retrograde.csv",
+  "label": "retrograde.csv",
+  "size": "40.3 kB"
+ },
+ {
+  "file": "segment.csv",
+  "label": "segment.csv",
+  "size": "2.4 kB"
+ },
+ {
+  "file": "sierra-archive-comparison.csv",
+  "label": "sierra-archive-comparison.csv",
+  "size": "42.0 kB"
+ },
+ {
+  "file": "sierra-archive.json",
+  "label": "sierra-archive.json",
+  "size": "1.0 kB"
+ },
+ {
+  "file": "sierra-fit-missing.csv",
+  "label": "sierra-fit-missing.csv",
+  "size": "14.9 kB"
+ },
+ {
+  "file": "sierra-fit-source.json",
+  "label": "sierra-fit-source.json",
+  "size": "2.6 kB"
+ },
+ {
+  "file": "sierra-hourly.csv",
+  "label": "sierra-hourly.csv",
+  "size": "7.1 MB"
+ },
+ {
+  "file": "sierra-missing.csv",
+  "label": "sierra-missing.csv",
+  "size": "46.1 kB"
+ },
+ {
+  "file": "solar-delay.json",
+  "label": "solar-delay.json",
+  "size": "23.8 kB"
+ },
+ {
+  "file": "solar-delay.svg",
+  "label": "solar-delay.svg",
+  "size": "5.1 kB"
+ },
+ {
+  "file": "space-flags.csv",
+  "label": "space-flags.csv",
+  "size": "1.6 MB"
+ },
+ {
+  "file": "space.json",
+  "label": "space.json",
+  "size": "3.0 MB"
+ },
+ {
+  "file": "spectrum-exclusions.json",
+  "label": "spectrum-exclusions.json",
+  "size": "3.0 kB"
+ },
+ {
+  "file": "station-candidates.json",
+  "label": "station-candidates.json",
+  "size": "2.4 kB"
+ },
+ {
+  "file": "stations.json",
+  "label": "stations.json",
+  "size": "5.6 kB"
+ },
+ {
+  "file": "sunspot-nc.json",
+  "label": "sunspot-nc.json",
+  "size": "822.3 kB"
+ },
+ {
+  "file": "ver-timing.svg",
+  "label": "ver-timing.svg",
+  "size": "5.1 kB"
+ },
+ {
+  "file": "welch.csv",
+  "label": "welch.csv",
+  "size": "81.0 kB"
+ }
+]

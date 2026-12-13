@@ -1,0 +1,143 @@
+{
+  "hrn": {
+    "MTG_max_flash": {
+      "pairs": 357,
+      "missing": 8,
+      "raw": {
+        "r": 0.7492355310557258,
+        "low": 0.684177540311712,
+        "high": 0.8034118587089806
+      },
+      "month_centered": {
+        "r": 0.7170897351829152,
+        "low": 0.6552078359795248,
+        "high": 0.7823262579758978
+      },
+      "same_bin": 40,
+      "within_60_min": 248,
+      "median_abs_minutes": 36.0,
+      "median_signed_minutes": -24.0,
+      "q25_signed_minutes": -72.0,
+      "q75_signed_minutes": 12.0,
+      "centered_spearman": 0.7259402285802904
+    },
+    "MTG_max_group": {
+      "pairs": 358,
+      "missing": 7,
+      "raw": {
+        "r": 0.687112819295894,
+        "low": 0.576685323522731,
+        "high": 0.7736864732805895
+      },
+      "month_centered": {
+        "r": 0.6241590891583183,
+        "low": 0.5110057872338251,
+        "high": 0.72788033358156
+      },
+      "same_bin": 2,
+      "within_60_min": 67,
+      "median_abs_minutes": 108.0,
+      "median_signed_minutes": -108.0,
+      "q25_signed_minutes": -156.0,
+      "q75_signed_minutes": -72.0,
+      "centered_spearman": 0.658843223257464
+    },
+    "WWLLN_max": {
+      "pairs": 364,
+      "missing": 1,
+      "raw": {
+        "r": 0.14419193463018565,
+        "low": -0.04383351948420673,
+        "high": 0.3052912546758336
+      },
+      "month_centered": {
+        "r": 0.15835441531721334,
+        "low": 0.0636938420195308,
+        "high": 0.2768767256978778
+      },
+      "same_bin": 21,
+      "within_60_min": 139,
+      "median_abs_minutes": 96.0,
+      "median_signed_minutes": -84.0,
+      "q25_signed_minutes": -144.0,
+      "q75_signed_minutes": -24.0,
+      "centered_spearman": 0.2035380075235022
+    }
+  },
+  "nck": [
+    {
+      "mode": 1,
+      "pairs": 525,
+      "missing": 3,
+      "median_hz": 7.91,
+      "min_hz": 7.725,
+      "max_hz": 8.042,
+      "amplitude_median": 2.57,
+      "amplitude_min": 1.628,
+      "amplitude_max": 6.273,
+      "peak_frequency_times": [
+        "2023-02-11 13:00:00+00:00"
+      ],
+      "peak_amplitude_times": [
+        "2023-02-19 19:30:00+00:00"
+      ],
+      "hz_at_max_amplitude": [
+        7.744
+      ],
+      "r": -0.2338080529231659,
+      "day_centered_r": -0.15183588260946757
+    },
+    {
+      "mode": 2,
+      "pairs": 525,
+      "missing": 3,
+      "median_hz": 14.18,
+      "min_hz": 13.81,
+      "max_hz": 14.46,
+      "amplitude_median": 2.439,
+      "amplitude_min": 1.731,
+      "amplitude_max": 4.122,
+      "peak_frequency_times": [
+        "2023-02-13 03:00:00+00:00",
+        "2023-02-20 02:00:00+00:00"
+      ],
+      "peak_amplitude_times": [
+        "2023-02-19 15:00:00+00:00"
+      ],
+      "hz_at_max_amplitude": [
+        13.96
+      ],
+      "r": -0.7150584951181788,
+      "day_centered_r": -0.753481608008284
+    },
+    {
+      "mode": 3,
+      "pairs": 525,
+      "missing": 3,
+      "median_hz": 19.83,
+      "min_hz": 19.33,
+      "max_hz": 20.07,
+      "amplitude_median": 2.323,
+      "amplitude_min": 1.658,
+      "amplitude_max": 4.0,
+      "peak_frequency_times": [
+        "2023-02-19 08:00:00+00:00",
+        "2023-02-20 20:30:00+00:00"
+      ],
+      "peak_amplitude_times": [
+        "2023-02-19 15:00:00+00:00"
+      ],
+      "hz_at_max_amplitude": [
+        19.85
+      ],
+      "r": 0.5378288559569278,
+      "day_centered_r": 0.6119603980090412
+    }
+  ],
+  "dpfv": {
+    "both_missing": 382,
+    "either_missing": 407
+  },
+  "uncertainty": "HRN descriptive 95% paired moving-block percentiles, 7 days, 5000 draws, seed 7301. Month means refitted. No significance tests.",
+  "lag_minutes": "HRN peak time minus lightning peak time, UT"
+}

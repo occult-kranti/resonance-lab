@@ -1,0 +1,17 @@
+cohort,lag,pairs,comparisons,mean_degrees,near_same_15,near_opposite_15
+replication,5,779,1558,61.022,0,0
+replication,7,779,1558,85.409,0,0
+replication,11,779,1558,134.134,0,0
+replication,14,779,1558,169.499,0,1014
+replication,17,779,1558,152.835,0,132
+replication,21,778,1556,104.104,0,0
+replication,23,778,1556,79.712,0,0
+replication,28,778,1556,18.68,0,0
+extended,5,1138,2276,60.987,0,0
+extended,7,1138,2276,85.37,0,0
+extended,11,1138,2276,134.108,0,0
+extended,14,1138,2276,169.514,0,1484
+extended,17,1138,2276,152.808,0,189
+extended,21,1138,2276,104.063,0,0
+extended,23,1138,2276,79.676,0,0
+extended,28,1138,2276,18.681,0,0

@@ -1,0 +1,71 @@
+{
+  "url": "https://digibug.ugr.es/bitstream/10481/78098/1/Study_of_Anomalies.zip",
+  "doi": "10.30827/Digibug.78098",
+  "license": "CC BY-NC 4.0",
+  "authors": "Jesús Rodríguez-Camacho and Alfonso Salinas Extremera",
+  "title": "Notebooks to study the anomalies detected in the Schumann resonances at the Sierra Nevada ELF station",
+  "station": "SN",
+  "period": "2013-03-01 to 2019-01-01",
+  "cadence": "10 min",
+  "timestamp": "Nominal UTC midpoint labels, timestamps checked against sensor array",
+  "sha256": "6ec8f0e6c5fb80b88fe855a69d6dbebe284d538521813bba1ec489cdbdc0beb7",
+  "bytes": 602339037,
+  "retrieved": "2026-12-13",
+  "status": "Verified archive, selected Series arrays read",
+  "units": "f and fp in Hz, p in pT/√Hz, s in Hz (half width at half amplitude), psi in pT² by dimensions. Q_isolated is a dimensionless derived single-component half-power ratio, median of positive fits.",
+  "changes": "Counts, daily medians and gap audit. Alternate processing of same station, keep separate.",
+  "NS": {
+    "width_tests": [
+      {
+        "mode": 1,
+        "half_width_median_absolute_error": 3.125935899017662e-10,
+        "full_width_median_absolute_error": 0.006244814106587365
+      },
+      {
+        "mode": 2,
+        "half_width_median_absolute_error": 3.359647282596967e-10,
+        "full_width_median_absolute_error": 0.017744183414394918
+      },
+      {
+        "mode": 3,
+        "half_width_median_absolute_error": 3.295494155342027e-10,
+        "full_width_median_absolute_error": 0.007826139237099211
+      }
+    ],
+    "accepted": 278004,
+    "masked_present": 11176,
+    "any_saturation": 76160,
+    "labels_error_gt_300s": 0,
+    "missing_in_both": 16989,
+    "primary_empty_supplement_present": 3603,
+    "jointly_accepted": 264903,
+    "median_abs_f1_discrepancy_hz": 0.05238010872295629
+  },
+  "EW": {
+    "width_tests": [
+      {
+        "mode": 1,
+        "half_width_median_absolute_error": 3.749433263866564e-10,
+        "full_width_median_absolute_error": 0.010448092003264908
+      },
+      {
+        "mode": 2,
+        "half_width_median_absolute_error": 4.173167922338905e-10,
+        "full_width_median_absolute_error": 0.020814962188535013
+      },
+      {
+        "mode": 3,
+        "half_width_median_absolute_error": 4.195366831716285e-10,
+        "full_width_median_absolute_error": 0.010363253655224641
+      }
+    ],
+    "accepted": 271763,
+    "masked_present": 17417,
+    "any_saturation": 50821,
+    "labels_error_gt_300s": 0,
+    "missing_in_both": 16989,
+    "primary_empty_supplement_present": 14039,
+    "jointly_accepted": 249190,
+    "median_abs_f1_discrepancy_hz": 0.0702512422562025
+  }
+}

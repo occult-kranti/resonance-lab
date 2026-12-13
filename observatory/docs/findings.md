@@ -1,0 +1,25 @@
+# What the records show
+
+Research snapshot, 13 December 2026 UTC. This release covers 11 locations at different resolutions. Only products with dated, interpretable samples enter the time-series screen. The polar record extends back to 2002. Nagycenk has a separate derived series reaching 1993. No measurement coverage is implied by the 1932 start of the calendar calculations.
+
+## The most informative interruption
+
+From **26 February 2017 21:50 to 30 March 2017 12:30 UTC**, the Sierra Nevada main processing has 4,552 consecutive ten-minute labels missing in both channels. That is **31 days, 14 hours, 40 minutes** by the nominal grid. Labels are rounded interval midpoints. The thesis mentions a technical failure, with imprecise dates. Processing masks can also remove values. At the hourly support threshold this becomes 758 hours. SOUSY EW was readable for all 758 and Vernadsky EW for 734. See [native intervals](../data/sierra-gaps.csv), [independent products](../reports/4-physics.md) and [overlap checks](../reports/4-stats.md). No evidence here establishes global loss of the resonance.
+
+Across 25 analytical series we identified **6,869 missing runs** and **5,124 high or low runs** involving 8,621 flagged slots. Series can share a source, gap and instrument. These are counts of runs by observable. For common hourly first-mode frequencies, 18 of 262,663 jointly scored station-pair/component hours showed same-direction flags and five showed opposite flags. No triple event was identified. Shifted controls also produced coincidences. Use the [time register](../data/simultaneous.csv) and [signed score table](../data/scores.csv) to investigate individual dates.
+
+## Do dates predict the signal?
+
+No eligible calendar number, astrological or cultural contrast crossed 0.05 after correction in the specified screen. At Vernadsky, north–south first-mode daily medians on repeated dates were **+0.00134 Hz** from weekly controls, with nominal 95% interval −0.00167 to +0.00425 Hz, 209 matched targets of 225, 754 symmetric pairs, Holm-adjusted p = 1. East–west was −0.00198 Hz, interval −0.00596 to +0.00219 Hz, 210 targets, Holm p = 1. Shorter Spanish and Arctic series support descriptive comparisons. No complete minute-resolution panel supports the repeating clock tests. Lack of evidence does not exclude a small effect. [Full screen](../reports/3-stats.md) · [Time-zone and digital-root controls](../reports/4-culture.md).
+
+The 1961–2025 **calendar alone** gives 29 new and 27 full moons on 780 repeated dates. JPL and Swiss calculations agree on all 4,698 phase dates in the wider record. At 23:58:09 UTC, the 9 October 1984 full moon misses 10/10. Western Easter falls on 4 April in 1999, 2010 and 2021. Explicit matching yields 779 eligible dates and 3,114 weekly pairs, 7.06% against 6.92%, Holm p = 1. The earlier 776 and 3,022 cannot be reconstructed from the exclusion details supplied. Through 12 December 2026, starting in 1932, 84 of 1,140 repeated dates have a new or full moon. A [constant lunar clock](../reports/3-culture.md) recreates much of the digital-root concentration without any Earth measurements.
+
+## A lead worth testing
+
+On dates with at least one three-hour **Kp ≥ 5**, the Vernadsky north–south daily median was **+0.00924 Hz** above weekly controls. Of 594 target dates, 563 had plots, 556 were eligible and 523 matched. The nominal 95% year-block interval is +0.00687 to +0.01222 Hz across 19 years. Holm p = 0.02949 in the 984-test family. An independent estimator reproduced the point estimate. SOUSY and Sierra Nevada north–south estimates share the sign, with too few years for the same inference. The east–west result differs. Phase matching attenuates the Vernadsky estimate to +0.00571 Hz, Holm p = 0.541. Elevation before the first Kp threshold crossing and sensitivity to season weaken a direct causal reading. A new study should freeze an onset window, stratify by illumination and lightning, record instrument changes and reserve fresh independent stations. [Challenge](../reports/4-stats.md) · [Time alignment](../reports/4-space.md).
+
+An apparent lunar-eclipse association with chart readability failed its stronger negative control. All 43 targets had zero missing hours. Within-year rotations were at least this extreme in 856 of 4,999 draws. That asymmetric pattern undermines the sign-flip assumption. At Hornsund, paired peak intensity and lightning flash counts showed a month-centered correlation of 0.717 (357 pairs, moving-week 95% interval 0.655–0.782), but only 40 peaks shared the same twelve-minute bin. [Replication](../reports/4-physics.md).
+
+## Boundaries
+
+The screen is retrospective. Analysis definitions were filed locally before inspecting primary outcomes. Reviews reused the same data and AI model family. Independent code paths can catch implementation mistakes, without supplying independent instrument calibration, human review or a prospective sample. Selected follow-ups remain exploratory. Nominal pointwise intervals are distinct from adjusted tests. Do not combine data across stations, modes or calendars without reviewing units and exposure support.
