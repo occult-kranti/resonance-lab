@@ -1,0 +1,44 @@
+name: Refresh Schumann station records
+on:
+  schedule:
+    - cron: '27 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: schumann-annual
+  cancel-in-progress: false
+jobs:
+  station-data:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the existing publication
+        run: python observatory/scripts/integrity.py .
+      - name: Update station samples, calendars and annual charts
+        working-directory: observatory
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 requests==2.34.2 pillow==13.0.0 pytest==9.2.0
+          python scripts/refresh_year.py "$RUNNER_TEMP/schumann"
+          python -m pytest -q tests/test_fchu_daily.py tests/test_year_charts.py tests/test_recent.py
+      - name: Publish only a checked change to the station data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- observatory/data/recent observatory/data/years
+          if git diff --cached --quiet; then exit 0; fi
+          python observatory/scripts/integrity.py . --update
+          python observatory/scripts/integrity.py .
+          git add -- publication.json
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config user.name 'github-actions[bot]'
+          git commit -m "Update Schumann station observations and annual charts"
+          git push origin HEAD:gh-pages
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
