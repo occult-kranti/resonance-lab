@@ -3,6 +3,8 @@ import { overview, stations, signals, compare } from './observations.js'
 import { episodes, matrix, tests } from './research.js'
 import { lunar, weather, calendar } from './context.js'
 import { learn, library, graph } from './library.js'
+import { recent } from './recent.js'
+import { yearCompare } from './year-compare.js'
 import { years } from './years.js'
 import { live } from './live.js'
 import { events } from './events.js'
@@ -12,6 +14,8 @@ const groups = [
     ['overview', 'Overview', 'layout-dashboard', overview],
     ['live', 'Live monitor', 'radio', live],
     ['years', 'Yearly charts', 'calendar-range', years],
+    ['recent', 'Station plots', 'audio-lines', recent],
+    ['year-compare', 'Compare years', 'columns-2', yearCompare],
     ['timeline', 'Full timeline', 'chart-no-axes-combined', years],
     ['stations', 'Station network', 'globe', stations],
     ['spectrum', 'Spectrograms', 'audio-lines', overview],
@@ -96,7 +100,7 @@ async function draw() {
   $('#help').onclick = () =>
     modal(
       'Using the observatory',
-      `<article class="prose"><p>The Yearly charts page offers one downloadable PNG per calendar year. Open Full timeline to scroll across years, or select a date to check for daily spectrograms. Choose an archived day, then move over a chart to read individual values. On line charts use the left and right arrow keys. Toggle Expert mode for processing details, source fields and mathematical notes.</p><p>Measurements come from different studies and instruments. A missing record, a blank plot and a low reading have different meanings. Times are UTC where supported. Intervals include the start and exclude the end.</p><p>The repeated-date matrix uses only supported cells. Calendar coincidences can be viewed separately for years outside station records. A dash means the value is unknown or inapplicable.</p><p>Use the research library to download source registers, audit reports and data. The Live monitor requests the current plot directly from Nagycenk. The Event explorer analyzes the separate, dated research archive.</p></article>`,
+      `<article class="prose"><p>The Yearly charts page offers one downloadable PNG per calendar year. Use Station plots for the 2021–2026 archive and Compare years for consecutive pairs. Open Full timeline to scroll across years, or select a date to check for daily spectrograms. Choose an archived day, then move over a chart to read individual values. On line charts use the left and right arrow keys. Toggle Expert mode for processing details, source fields and mathematical notes.</p><p>Measurements come from different studies and instruments. A missing record, a blank plot and a low reading have different meanings. Times are UTC where supported. Intervals include the start and exclude the end.</p><p>The repeated-date matrix uses only supported cells. Calendar coincidences can be viewed separately for years outside station records. A dash means the value is unknown or inapplicable.</p><p>Use the research library to download source registers, audit reports and data. The Live monitor requests the current plot directly from Nagycenk. The Event explorer analyzes the separate, dated research archive.</p></article>`,
     )
   const timer = setTimeout(() => {
     $('main').innerHTML = '<p role="status">Loading archived records…</p>'

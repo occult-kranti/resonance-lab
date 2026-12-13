@@ -203,7 +203,7 @@ export async function overview(id) {
             icon('calendar-search') +
             ' Event explorer</a><a href="#years">' +
             icon('calendar-range') +
-            ' Yearly charts</a></span>'
+            ' Yearly charts</a><a href="#recent">Station plots since 2021</a></span>'
           : '<span class="obs-shortcuts"><a href="#years/' +
             y +
             '">' +
@@ -212,7 +212,7 @@ export async function overview(id) {
             y +
             '">' +
             icon('chart-no-axes-combined') +
-            ' Full timeline</a></span>'),
+            ' Full timeline</a><a href="#recent">Station plots since 2021</a><a href="#year-compare">Compare years</a></span>'),
       pick,
     ) +
       (id === 'overview'

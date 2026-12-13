@@ -80,6 +80,12 @@ export const click = (id, fn) => {
   $('#' + id).onclick = fn
 }
 const cache = new Map()
+export function refreshArchive(index, values) {
+  for (const key of cache.keys())
+    if (key.startsWith('recent/')) cache.delete(key)
+  cache.set('years/index.json', Promise.resolve(index))
+  cache.set('years/values.json', Promise.resolve(values))
+}
 export function load(file) {
   if (!cache.has(file))
     cache.set(

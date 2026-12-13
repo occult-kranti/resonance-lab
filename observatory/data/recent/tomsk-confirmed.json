@@ -1,0 +1,118 @@
+{
+  "verification": "Printed dates checked visually, hours across and 0 to 40 Hz down. Chart dates only, no UTC conversion or calibrated values. Bytes and SHA256 refer to fetched JPEG, including previews linked via public posts.",
+  "rights": "External links only. See https://sos70.ru/?page_id=1331 for reuse restrictions.",
+  "examples": [
+    {
+      "year": 2021,
+      "station": "Tomsk",
+      "url": "https://schumann-resonance.earth/Data/Archive/2021/05/05/main.jpg",
+      "printedDates": [
+        "2021-05-03",
+        "2021-05-04",
+        "2021-05-05"
+      ],
+      "publishedUtc": null,
+      "retrievedUtc": "2026-12-13T04:44:58.533022+00:00",
+      "bytes": 357392,
+      "sha256": "c587a2a66716e08508986f7cba607de669b90f92c40b40ef669cd68bcb5bf6d4",
+      "mutable": false,
+      "note": "Dated mirror"
+    },
+    {
+      "year": 2022,
+      "station": "Tomsk",
+      "url": "https://schumann-resonance.earth/Data/Archive/2022/05/07/main.jpg",
+      "printedDates": [
+        "2022-05-05",
+        "2022-05-06",
+        "2022-05-07"
+      ],
+      "publishedUtc": null,
+      "retrievedUtc": "2026-12-13T04:45:03.388994+00:00",
+      "bytes": 368478,
+      "sha256": "f39b43ce0b390112950e9b83ef387d0db2b717ee622ee22c1a80e29eb0fc6194",
+      "mutable": false,
+      "note": "Dated mirror"
+    },
+    {
+      "year": 2023,
+      "station": "Tomsk",
+      "url": "https://schumann-resonance.earth/Data/Archive/2023/05/26/main.jpg",
+      "printedDates": [
+        "2023-05-24",
+        "2023-05-25",
+        "2023-05-26"
+      ],
+      "publishedUtc": null,
+      "retrievedUtc": "2026-12-13T04:45:07.818136+00:00",
+      "bytes": 352111,
+      "sha256": "c8cfa685b886d1bbd5de2ff87859a2fa2181cdfcdbf33a50481108338571f6f4",
+      "mutable": false,
+      "note": "Dated mirror"
+    },
+    {
+      "year": 2024,
+      "station": "Tomsk",
+      "url": "https://t.me/schumannresonanzfrequenz/1398",
+      "printedDates": [
+        "2024-02-25",
+        "2024-02-26",
+        "2024-02-27"
+      ],
+      "publishedUtc": "2024-02-27T06:05:46+00:00",
+      "retrievedUtc": "2026-12-13T04:47:54.786733+00:00",
+      "bytes": 142956,
+      "sha256": "8a4efe7d7391a36e052bc07d77346154df5a6e5dfd3322697e62b0f5779bc8e2",
+      "mutable": false,
+      "note": "Public repost. Cropped composite with incomplete final day."
+    },
+    {
+      "year": 2025,
+      "station": "Tomsk",
+      "url": "https://t.me/schumannresonanzfrequenz/1739",
+      "printedDates": [
+        "2025-01-21",
+        "2025-01-22",
+        "2025-01-23"
+      ],
+      "publishedUtc": "2025-01-23T07:48:41+00:00",
+      "retrievedUtc": "2026-12-13T04:48:24.559582+00:00",
+      "bytes": 165341,
+      "sha256": "92195075a6640ef1a6a28a9f62af295ce68b48fce1f5e5290305222cee653ec1",
+      "mutable": false,
+      "note": "Public repost. Printed start is Jan 21 despite caption Jan 20. Cropped, incomplete final day."
+    },
+    {
+      "year": 2025,
+      "station": "Tomsk",
+      "url": "https://sosrff.tsu.ru/new/shm.jpg",
+      "printedDates": [
+        "2025-08-30",
+        "2025-08-31",
+        "2025-09-01"
+      ],
+      "publishedUtc": null,
+      "retrievedUtc": "2026-12-13T04:46:28.358196+00:00",
+      "bytes": 300594,
+      "sha256": "132ebe869ed0a0e0edf066489a7e7313b87c27b9ed75da64de4aa976c3806ec9",
+      "mutable": true,
+      "note": "Legacy mutable URL served stale chart at retrieval."
+    },
+    {
+      "year": 2026,
+      "station": "Tomsk",
+      "url": "https://sos70.ru/provider.php?file=shm.jpg",
+      "printedDates": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "publishedUtc": null,
+      "retrievedUtc": "2026-12-13T04:43:50.849197+00:00",
+      "bytes": 288784,
+      "sha256": "ad14b99ac7c4bd396c7f84a97f4e85dbcb2d6a182eb20ceacfc4bb9511e8fdc6",
+      "mutable": true,
+      "note": "Rolling URL. Incomplete final day. Source changes."
+    }
+  ]
+}

@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '27 8 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['observatory/scripts/refresh_year.py']
 permissions:
   contents: write
   pages: write

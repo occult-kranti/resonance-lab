@@ -20,6 +20,11 @@ from zipfile import ZIP_STORED, ZipFile, ZipInfo
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
 
+if __package__:
+    from .recent_data import band, catalog
+else:
+    from recent_data import band, catalog
+
 DATA = Path("data")
 OUTPUT = DATA / "years"
 PPD = 8  # integer columns per day, each containing 18 ten-minute image bins
@@ -65,10 +70,17 @@ TRACKS = {
     "nc": ("NCK pattern", "r · −1 to 1", 46),
     "np": ("NCK profile", "24 UT hours", 36),
     "hr": ("Hornsund", "0–1.8 pT", 42),
+    "fh": ("Fort Ch. H", "0–30 Hz", 70),
+    "fd": ("Fort Ch. D", "0–30 Hz", 70),
+    "ext": ("Plot listings", "UK FI SE CA", 48),
     "tm": ("Tomsk index", "captures", 30),
     "gc": ("GCI feed", "rows / day", 20),
 }
 CREDITS = {
+    "fh": "The authors thank I.R. Mann, D.K. Milling and the rest of the CARISMA team for data.",
+    "fd": "CARISMA is operated by the University of Alberta, funded by the Canadian Space Agency.   ·   Mann et al. (2008), doi:10.1007/s11214-008-9457-6",
+    "ext": "Daily listings   ·   BGS ©NERC 2026   /   SGO, University of Oulu   /   ISEE, Nagoya University",
+    "hy": "Hylaty, J. Kubisz & J. Młynarczyk   ·   doi:10.57903/UJ/NSRSLE and 10.57903/UJ/LOGPP8   ·   CC0 1.0",
     "polar": "Koloskov, Nickolaenko, Yampolsky & Budanov  ·  doi:10.5281/zenodo.5919944  ·  CC BY 4.0",
     "sp": "Rodríguez-Camacho & Salinas Extremera  ·  doi:10.30827/digibug.78099  ·  CC BY-NC 4.0",
     "nc": "Tacza, Bozóki, Sátori & Bór  ·  doi:10.5281/zenodo.19386232  ·  CC BY 4.0",
@@ -173,6 +185,7 @@ def inputs():
             a += timedelta(days=1)
     assert sum(counts.values()) == feed["rows"]
     values["feed"] = counts
+    values["recent"] = catalog()
     return values, approved, read("spectra/index.json")
 
 
@@ -312,6 +325,75 @@ class Plate:
             source,
         )
 
+    def recent(self):
+        if self.year < 2021:
+            return
+        listing, samples, _through = self.values["recent"]
+        absent = read("recent/unavailable.json")
+        self.details["fchu"] = [
+            int(any(samples[d]["windows"].values()))
+            if d in samples
+            else 0
+            if d in absent
+            else None
+            for d in self.dates
+        ]
+        count = self.details["fchu"].count(1)
+        # Keep the original horizontal calendar scale on annual and timeline products.
+        for channel in ("H", "D"):
+            h = 240
+            plot = hatch(self.width, h)
+            daily = []
+            for i, d in enumerate(self.dates):
+                series = samples.get(d, {}).get(channel)
+                daily.append(band(series))
+                if not series:
+                    continue
+                data = np.asarray(series[::-1], float)
+                valid = np.isfinite(data)
+                idx = np.rint(1 + 39 * np.clip((data[valid] + 25) / 25, 0, 1)).astype(
+                    int
+                )
+                bars = np.array(plot.crop((PPD * i, 0, PPD * (i + 1), h)))
+                bars[np.repeat(valid, 2), :, :] = np.repeat(COLORS[idx], 2, axis=0)[
+                    :, None, :
+                ]
+                plot.paste(Image.fromarray(bars), (i * PPD, 0))
+            self.details["fchu" + channel] = daily
+            key = "f" + channel.lower()
+            self.register(
+                key,
+                "Fort Churchill   /   " + channel + "   ·   00:00–00:03 UTC only",
+                "−25 to 0 dB re 1 pT²/Hz",
+                plot,
+                ["30 Hz", "15", "0"],
+                source=key,
+            )
+        listings = hatch(self.width, 160)
+        pen = ImageDraw.Draw(listings)
+        for j, key in enumerate(("esk", "kil", "abi", "ath")):
+            last = max(listing[key])
+            self.details[key] = [
+                int(d in listing[key]) if d <= last else None for d in self.dates
+            ]
+            for i, v in enumerate(self.details[key]):
+                if v is not None:
+                    pen.rectangle(
+                        (i * PPD, 40 * j, (i + 1) * PPD - 1, 40 * j + 34),
+                        fill=BLUE if v else SURFACE,
+                    )
+        self.register(
+            "ext",
+            "Daily spectrogram listings   /   UK, Finland, Sweden, Canada",
+            "Blue = plot listed",
+            listings,
+            source="ext",
+        )
+        self.kind = "Magnetic snapshots"
+        self.summary = (
+            f"Fort Churchill · {count} three-minute samples   /   Four station archives"
+        )
+
     def other(self):
         self.curve(
             "sp",
@@ -381,6 +463,7 @@ class Plate:
                 "profile",
                 "np",
             )
+        self.recent()
         hits = self.series("captures")
         feed = self.series("feed")
         if any(hits):
@@ -439,6 +522,9 @@ class Plate:
                 for s, name in (("VER", "Vernadsky"), ("SOU", "SOUSY"))
                 if s in self.sites
             )
+        elif "fh" in self.tracks:
+            if "sample" in self.details:
+                self.sources.append("tom")
         elif "nf" in self.tracks:
             self.kind = "Electric frequency"
             self.summary = (
@@ -500,6 +586,13 @@ class Plate:
 
     def plate(self):
         notes = []
+        self.listing_top = None
+        if "fh" in self.tracks:
+            notes += [
+                "Fort Churchill (Canada) · H and D induction coils · Each colored day column represents three minutes at midnight only.",
+                "Median Welch power spectral density in 0.25 Hz bands. Fixed display limits. Instrument response and noise can influence the bands.",
+                "ESK, KIL, ABI and ATH mark dated entries at Eskdalemuir, Kilpisjärvi, Abisko and Athabasca. Listed images may be blank.",
+            ]
         if self.sites:
             notes += [
                 "Each column averages three hours of chart colors. Source scales vary. Brightness cannot measure field strength.",
@@ -530,8 +623,14 @@ class Plate:
             ]
         headers = 334
         h = headers + sum(track[2].height + 114 for track in self.tracks.values())
+        inset = 0
+        if "fh" in self.tracks:
+            inset += 732
+        if self.year in (2022, 2023):
+            inset += 716
+            self.sources.append("hy")
         footer = 230 + 43 * len(notes) + 38 * len(self.sources)
-        out = Image.new("RGB", (LEFT + self.width + RIGHT, h + footer), PAPER)
+        out = Image.new("RGB", (LEFT + self.width + RIGHT, h + footer + inset), PAPER)
         pen = ImageDraw.Draw(out)
         end = LEFT + self.width
         text(out, LEFT, 69, str(self.year), 82, TEAL, "Mono-Bold")
@@ -547,12 +646,94 @@ class Plate:
             "rm",
         )
         text(out, LEFT, 160, self.kind + "    /    " + self.summary, 38)
+        if "fh" in self.tracks:
+            text(out, end - 430, 158, "−25", 32, MUTED, "", "rm")
+            ramp(out, end - 395, 158, 280)
+            text(out, end, 158, "0 dB", 32, MUTED, "", "rm")
         if self.sites:
             text(out, end - 430, 158, "Low", 32, MUTED, "", "rm")
             ramp(out, end - 395, 158, 280)
             text(out, end, 158, "High", 32, MUTED, "", "rm")
         pen.line((LEFT, 221, end, 221), fill=LINE, width=3)
-        self.months(out, 278)
+        if "fh" in self.tracks:
+            # Separate, explicitly labelled insets. The calendar below remains unwarped.
+            y = 241
+            text(
+                out,
+                LEFT,
+                y + 28,
+                "First of each month   /   Fort Churchill",
+                39,
+                INK,
+                "-Bold",
+            )
+            text(
+                out,
+                end,
+                y + 28,
+                "Up to 17 windows  ·  00:00–00:03 UTC",
+                32,
+                MUTED,
+                "Mono",
+                "rm",
+            )
+            for m in range(12):
+                x = LEFT + round(self.width * m / 12)
+                w = round(self.width * (m + 1) / 12) - round(self.width * m / 12) - 10
+                text(
+                    out,
+                    x + w // 2,
+                    y + 94,
+                    "01 " + calendar.month_abbr[m + 1].upper(),
+                    31,
+                    MUTED,
+                    "Mono",
+                    "mm",
+                )
+                d = f"{self.year}-{m + 1:02d}-01"
+                for j, ch in enumerate("HD"):
+                    top = y + 130 + j * 251
+                    if m == 0:
+                        for vt, label in enumerate(("30 Hz", ch, "0")):
+                            text(
+                                out,
+                                LEFT - 24,
+                                top + 15 + 105 * vt,
+                                label,
+                                31,
+                                MUTED,
+                                "Mono",
+                                "rm",
+                            )
+                    picture = hatch(w, 240)
+                    item = self.values["recent"][1].get(d)
+                    if item:
+                        a = np.array(item[ch + "map"][::-1], float)
+                        valid = np.isfinite(a)
+                        color = COLORS[
+                            np.rint(
+                                1 + 39 * np.clip((np.nan_to_num(a) + 25) / 25, 0, 1)
+                            ).astype(int)
+                        ]
+                        resize_method = Image.Resampling.NEAREST
+                        picture.paste(
+                            Image.fromarray(color).resize((w, 240), resize_method),
+                            (0, 0),
+                            Image.fromarray(valid.astype("u1") * 255).resize(
+                                (w, 240), resize_method
+                            ),
+                        )
+                    out.paste(picture, (x, top))
+            text(
+                out,
+                LEFT,
+                y + 669,
+                "Each panel magnifies a single three-minute sample. Time runs left to right in 10-second steps. Frequency increases upwards.",
+                31,
+            )
+            headers += 732
+            h += 732
+        self.months(out, headers - 56)
         y = headers
         self.bounds = [y + 88, h - 26]
         for k, (label, extra, plot, ticks, style) in self.tracks.items():
@@ -571,6 +752,19 @@ class Plate:
             text(out, end, y + 37, extra, 32, MUTED, "Mono", "rm")
             y += 88
             out.paste(plot, (LEFT, y))
+            if k == "ext":
+                self.listing_top = y
+                for j, station in enumerate(("ESK", "KIL", "ABI", "ATH")):
+                    text(
+                        out,
+                        LEFT - 24,
+                        y + 17 + 40 * j,
+                        station,
+                        28,
+                        MUTED,
+                        "Mono",
+                        "rm",
+                    )
             if ticks:
                 for i, tick in enumerate(ticks):
                     text(
@@ -588,6 +782,69 @@ class Plate:
             y += plot.height + 26
         assert y == h
         self.months(out, y + 22)
+        if self.year in (2022, 2023):
+            d = {2022: "2022-01-15", 2023: "2023-09-01"}[self.year]
+            sample = read("recent/" + d + ".json")
+            text(
+                out,
+                LEFT,
+                y + 74,
+                "Hylaty, Poland   /   " + d + " only",
+                39,
+                INK,
+                "-Bold",
+            )
+            ramp(out, end - 999, y + 74, 280)
+            text(out, end, y + 74, "4 to 23 dB re 1 count²/Hz", 32, MUTED, "Mono", "rm")
+            for j, ch in enumerate(("NS", "EW")):
+                top = y + 131 + j * 236
+                for vt, label in enumerate(("40 Hz", ch, "0")):
+                    text(
+                        out,
+                        LEFT - 24,
+                        top + 15 + 95 * vt,
+                        label,
+                        31,
+                        MUTED,
+                        "Mono",
+                        "rm",
+                    )
+                a = np.array(sample[ch][::-1], float)
+                assert a.shape == (80, 144) and np.isfinite(a).all()
+                color = COLORS[
+                    np.rint(1 + 39 * np.clip((a - 4) / 19, 0, 1)).astype(int)
+                ]
+                out.paste(
+                    Image.fromarray(color).resize(
+                        (self.width, 220), Image.Resampling.NEAREST
+                    ),
+                    (LEFT, top),
+                )
+            for hr in range(0, 25, 2):
+                text(
+                    out,
+                    LEFT + round(self.width * hr / 24),
+                    y + 618,
+                    f"{hr:02d}",
+                    30,
+                    MUTED,
+                    "Mono",
+                    "mm",
+                )
+            exposure = (
+                "First 20 seconds every ten minutes"
+                if self.year == 2022
+                else "All ten minutes per column"
+            )
+            text(
+                out,
+                LEFT,
+                y + 676,
+                exposure
+                + " · Assumed UT hours · Uncalibrated counts · Different scale from Fort Churchill",
+                31,
+            )
+            y += 716
         pen.line((LEFT, y + 78, end, y + 78), fill=LINE, width=3)
         text(
             out,
@@ -631,6 +888,24 @@ class Plate:
         filename = f"schumann-{self.year}.png"
         out.save(folder / filename, pnginfo=meta, dpi=(300, 300))
         self.tile().save(folder / f"strip-{self.year}.png", transparency=255)
+        if self.listing_top:
+            # Same 17x120 observed bins per month used by the magnified insets.
+            bands = Image.new("RGBA", (216, 240))
+            for m in range(12):
+                x = LEFT + round(self.width * m / 12)
+                stop = LEFT + round(self.width * (m + 1) / 12) - 10
+                sample = self.values["recent"][1].get(f"{self.year}-{m + 1:02}-01")
+                if not sample:
+                    continue
+                for j, ch in enumerate(("H", "D")):
+                    if not sample["windows"][ch]:
+                        continue
+                    top = 371 + 251 * j
+                    block = out.crop((x, top, stop, top + 240)).resize(
+                        (17, 120), Image.Resampling.NEAREST
+                    )
+                    bands.paste(block, (18 * m, 120 * j))
+            bands.save(folder / f"months-{self.year}.png")
         return {
             "year": self.year,
             "days": len(self.dates),
@@ -639,6 +914,11 @@ class Plate:
             "file": filename,
             "width": out.width,
             "bounds": self.bounds,
+            **(
+                {"listingTop": self.listing_top, "inset": [371, 862]}
+                if self.listing_top
+                else {}
+            ),
             "height": out.height,
             "spectra": self.sites,
             "tracks": list(self.tracks),
@@ -664,13 +944,21 @@ def build_year(year, values, approved, order):
     return plate
 
 
-def main():
+def main(since=None):
     values, approved, order = inputs()
-    first, last = min(values["jan1"]), max(values["feed"])
+    first, last = min(values["jan1"]), max(max(values["feed"]), values["recent"][2])
     OUTPUT.mkdir(exist_ok=True)
     charts = []
     daily = {}
-    for year in range(int(first[:4]), int(last[:4]) + 1):
+    if since:
+        charts = [
+            row for row in read("years/index.json")["years"] if row["year"] < since
+        ]
+        daily = {
+            int(y): v for y, v in read("years/values.json").items() if int(y) < since
+        }
+        assert len(charts) == len(daily) == since - int(first[:4])
+    for year in range(since or int(first[:4]), int(last[:4]) + 1):
         plate = build_year(year, values, approved, order)
         row = plate.publish(OUTPUT)
         print(year, row["kind"], row["summary"], flush=True)
@@ -688,6 +976,10 @@ def main():
             ZipInfo("sources-and-methods.md"), Path("docs/years.md").read_bytes()
         )
     info = {
+        "through": values["recent"][2],
+        "valuesSHA256": hashlib.sha256(
+            (OUTPUT / "values.json").read_bytes()
+        ).hexdigest(),
         "left": LEFT,
         "ppd": PPD,
         "tracks": TRACKS,
