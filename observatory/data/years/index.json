@@ -1,6 +1,6 @@
 {
-  "through": "2026-12-20",
-  "valuesSHA256": "21ff32eeb514794c7718b8de18ae697f79b0f2b97712cb5909f059c5d18670a8",
+  "through": "2026-12-21",
+  "valuesSHA256": "0527b50f25526ea919cb24b6ccc95783c02ef18ef4eb07a390f5ca0b10564cc1",
   "left": 172,
   "ppd": 8,
   "tracks": {
@@ -916,9 +916,9 @@
         "tm",
         "gc"
       ],
-      "sha256": "5530f39b3e488da4891fdfee0a2ebf9bdc19a804eb103d6e0fa6ddc4dadb7167"
+      "sha256": "7074edce251e591ab0c4ce9c0f758a30e5c173367c361e8dce955f62d06d12ba"
     }
   ],
   "archive": "schumann-year-charts.zip",
-  "size": 21666758
+  "size": 21666762
 }
