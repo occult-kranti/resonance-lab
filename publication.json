@@ -1,6 +1,6 @@
 {
   "schema": "resonance-pages-publication/v1",
-  "generatedAt": "2026-12-23T15:54:40.749990+00:00",
+  "generatedAt": "2026-12-24T15:48:25.775169+00:00",
   "base": "/resonance-lab/",
   "mode": "static-snapshot",
   "packager": {
@@ -8,7 +8,7 @@
     "sha256": "0708e481956fb1c5165761ed0dfd9f30d3e850e1ae4d1cf03080e82d1c2362bb"
   },
   "files": 4678,
-  "totalBytes": 950776665,
+  "totalBytes": 950776931,
   "bridgeCopies": 13,
   "rebasedTextFiles": 15,
   "adapters": [
@@ -18856,7 +18856,7 @@
     {
       "path": "observatory/data/recent/bgs-proof.json",
       "bytes": 7040,
-      "sha256": "84577cc4ca7eec43d54a563436f2969a63c1840a76227181da5cb8ba5db72e0f"
+      "sha256": "50caaca2d18c4884d7a18035592faa60adf29d58e1f5f4aa56c64cbe41ee9f02"
     },
     {
       "path": "observatory/data/recent/fchu-index.json",
@@ -18870,8 +18870,8 @@
     },
     {
       "path": "observatory/data/recent/isee-index.json",
-      "bytes": 310786,
-      "sha256": "3161eaf06b7709d8a058b50c7203eba1587b5a88c1ea08da8f79924a74b56b60"
+      "bytes": 310916,
+      "sha256": "5b3b91fc8fbba1d8ae1e91a82ac4ed3edaeb9d44e5599c7353d22e55e9e79d51"
     },
     {
       "path": "observatory/data/recent/sgo-index.json",
@@ -18885,8 +18885,8 @@
     },
     {
       "path": "observatory/data/recent/unavailable.json",
-      "bytes": 2761,
-      "sha256": "42fc05281a7928a5f81fbc767f4e09102bfb47d3aed4c6157ef81d186a892c14"
+      "bytes": 3037,
+      "sha256": "43f349f039b7753ea8c6cd603997c98344b3968da962353351a15621c2ae075e"
     },
     {
       "path": "observatory/data/reliability.csv",
@@ -19461,7 +19461,7 @@
     {
       "path": "observatory/data/years/index.json",
       "bytes": 28887,
-      "sha256": "adf955803443a02285cc900679b9253abc173cd2b3da16b25f8d44077d36339d"
+      "sha256": "86220d229fa73061cb3007669546d63724ad515e38f14c6fd225f03f6a42ec4d"
     },
     {
       "path": "observatory/data/years/months-2021.png",
@@ -19660,13 +19660,13 @@
     },
     {
       "path": "observatory/data/years/schumann-2026.png",
-      "bytes": 636074,
-      "sha256": "24a6249830bfc76384f20f5695ef4f83c2dcaf12f3d26945a2e1a6a85e76e566"
+      "bytes": 636003,
+      "sha256": "f21b60a7965e08fee653456a5515b1735aa7ed3516937ffac44187402e7f543c"
     },
     {
       "path": "observatory/data/years/schumann-year-charts.zip",
-      "bytes": 21666756,
-      "sha256": "fd31fd7ef037e1b5b8e1c6b09523b2a1405dd36877234c78d597607b0aebfb20"
+      "bytes": 21666685,
+      "sha256": "a8df9e368d380ba011d46c044093bc7ff4998511d4e7972bbd231833153d0438"
     },
     {
       "path": "observatory/data/years/strip-1993.png",
@@ -19835,13 +19835,13 @@
     },
     {
       "path": "observatory/data/years/strip-2026.png",
-      "bytes": 22269,
-      "sha256": "23b73461c9b6c8ca1d06af87b30460f4c461c40767e81ae77f0562a8043a182f"
+      "bytes": 22280,
+      "sha256": "9d34b09d57104bc8a517440298305d6610c138a69fc1bb419a44a8c597c8ed99"
     },
     {
       "path": "observatory/data/years/values.json",
-      "bytes": 457053,
-      "sha256": "561c8116f3d982411c2706bee0114e449e4b65b59851c2daa8b839568acf15c4"
+      "bytes": 457044,
+      "sha256": "f6b46a22ddaa7170b36ad4b3459522ff503e329643aca308a6a00adc6c295f7c"
     },
     {
       "path": "observatory/dayplot.css",
